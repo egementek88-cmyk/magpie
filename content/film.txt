@@ -1,0 +1,39 @@
+== Directors
+pair 1 | Match the director to the film | Steven Spielberg=Jaws; James Cameron=Titanic; Ridley Scott=Gladiator; Peter Jackson=The Lord of the Rings | The mechanical shark kept breaking, so Spielberg hardly showed it. | Film director
+mc 1 | Who directed Psycho and Vertigo? | Alfred Hitchcock; Orson Welles; Billy Wilder; Stanley Kubrick | He appears briefly in most of his own films. | Alfred Hitchcock
+mc 2 | Which Japanese director made Seven Samurai? | Akira Kurosawa; Yasujirō Ozu; Hayao Miyazaki; Kenji Mizoguchi | Hollywood remade it as The Magnificent Seven. | Seven Samurai
+sort 2 | Who directed it? | Christopher Nolan: Memento, Inception, Interstellar / Quentin Tarantino: Pulp Fiction, Kill Bill, Django Unchained | Nolan shot parts of Interstellar with physicist Kip Thorne advising. | Film director
+mc 2 | Which studio did Hayao Miyazaki co-found? | Studio Ghibli; Toei Animation; Madhouse; Kyoto Animation | Its name comes from an Italian word for a hot desert wind. | Studio Ghibli
+mc 3 | Which Turkish director won the Palme d'Or for Winter Sleep in 2014? | Nuri Bilge Ceylan; Fatih Akın; Zeki Demirkubuz; Ferzan Özpetek | It was filmed in Cappadocia and runs for over three hours. | Winter Sleep (film)
+mc 3 | Which Hungarian director made the seven-hour film Sátántangó? | Béla Tarr; István Szabó; Miklós Jancsó; László Nemes | It has only about 150 shots. | Sátántangó
+== Classics
+ord 2 | Put these films in order of release | Metropolis; Casablanca; Psycho; Star Wars; The Matrix | They run 1927, 1942, 1960, 1977 and 1999. | History of film | Earliest; Latest
+mc 1 | In which film does a cyborg say "I'll be back"? | The Terminator; RoboCop; Blade Runner; Total Recall | Schwarzenegger wanted to say "I will be back" instead. | The Terminator
+mc 2 | What was the first feature-length film with synchronised speech, in 1927? | The Jazz Singer; Metropolis; Wings; City Lights | Most of it is still silent, with a few talking scenes. | The Jazz Singer
+mc 2 | What is Rosebud in Citizen Kane? | A sledge; A boat; A horse; A song | The film's secret is one of cinema's most famous. | Citizen Kane
+clue 2 | Name the film | The Godfather; Goodfellas; Scarface; Casino | The studio did not want its lead actor / A horse's head appears in it / It is based on a Mario Puzo novel / It opens at a wedding in 1945 | The cat in the opening scene was a stray found on the lot. | The Godfather
+mc 2 | What was the first full-length film made entirely with computer animation? | Toy Story; Shrek; A Bug's Life; Tron | Pixar released it in 1995. | Toy Story
+sl 2 | In what year was Star Wars first released? | 1977; 1950; 2000; 1;  | Few cinemas wanted it: only 32 US cinemas opened it on the first day. | Star Wars (film)
+mc 3 | Which technique cuts between two scenes happening at the same time? | Cross-cutting; Jump cut; Dissolve; Match cut | The baptism scene in The Godfather is a famous example. | Cross-cutting
+== Series
+mc 1 | In Breaking Bad, what subject does Walter White teach? | Chemistry; Physics; Biology; Maths | The drug scenes were checked by a real chemistry professor. | Breaking Bad
+mc 1 | In Friends, what is the name of the coffee house? | Central Perk; Café Nervosa; Monk's Café; MacLaren's | Café Nervosa is in Frasier and Monk's in Seinfeld. | Friends
+pair 2 | Match the series to its setting | Peaky Blinders=Birmingham; The Wire=Baltimore; Chernobyl=Soviet Ukraine; Money Heist=Madrid | The Peaky Blinders were a real gang in the 1890s. | Television show
+mc 2 | Which country made the original Squid Game? | South Korea; Japan; China; Thailand | Its writer spent about ten years being turned down. | Squid Game
+mc 2 | What are the first names of the three dragons in Game of Thrones? | Drogon, Rhaegal, Viserion; Smaug, Drogon, Balerion; Vhagar, Meraxes, Syrax; Rhaegal, Vhagar, Caraxes | They are named after Daenerys's husband and two brothers. | Game of Thrones
+tf 2 | The Simpsons is the longest-running American scripted prime-time series. | T | It has been on air since December 1989. | The Simpsons
+== Awards
+multi 3 | Which films won 11 Oscars? | +Ben-Hur; +Titanic; +The Return of the King; -Avatar; -Gladiator; -Schindler's List | The Return of the King won in every category it was nominated for. | List of Academy Award–winning films
+mc 2 | What was the first film not in English to win the Oscar for Best Picture? | Parasite; Roma; Crouching Tiger, Hidden Dragon; Life Is Beautiful | Bong Joon Ho's film won in 2020. | Parasite (2019 film)
+mc 2 | What is the top prize at the Cannes Film Festival? | Palme d'Or; Golden Lion; Golden Bear; César | The Golden Lion is Venice's and the Golden Bear is Berlin's. | Palme d'Or
+== More screen
+sort 2 | Which studio made it? | Pixar: Ratatouille, Up, Finding Nemo / Studio Ghibli: Spirited Away, Ponyo, Totoro | Spirited Away won the Oscar for best animated film in 2003. | Animated film
+clue 2 | Name the film | Jurassic Park; Jaws; King Kong; Avatar | It has only about six minutes of computer animation / It came out in 1993 / Its sound team mixed animal calls for the monsters / Dinosaurs escape in it | The Tyrannosaurus roar includes a baby elephant. | Jurassic Park (film)
+pair 2 | Match the actor to the role | Heath Ledger=The Joker; Johnny Depp=Jack Sparrow; Ian McKellen=Gandalf; Sigourney Weaver=Ellen Ripley | Ledger won his Oscar after his death. | Actor
+mc 2 | What does a film's cinematographer do? | Runs camera and lighting; Writes the script; Edits the film; Picks the actors | Also called the director of photography. | Cinematographer
+mc 2 | How many frames per second has cinema traditionally used? | 24; 12; 60; 100 | It was the cheapest rate that gave good sound on film. | Frame rate
+odd 2 | Which one is not a film by Stanley Kubrick? | Alien; The Shining; A Clockwork Orange; 2001: A Space Odyssey | Alien is by Ridley Scott. | Stanley Kubrick
+ord 2 | Order these by first release | Snow White and the Seven Dwarfs; The Lion King; Finding Nemo; Frozen; Inside Out 2 | They run 1937, 1994, 2003, 2013 and 2024. | List of animated feature films | Earliest; Latest
+mc 2 | Which country's film industry is nicknamed Nollywood? | Nigeria; Norway; Nepal; Netherlands | It makes thousands of films a year, second only to India by some counts. | Cinema of Nigeria
+mc 1 | What is the name of Homer Simpson's home town? | Springfield; South Park; Quahog; Bedrock | Many US states have a Springfield, so nobody can say which it is. | Springfield (The Simpsons)
+pin 3 | Where was much of Star Wars' desert planet Tatooine filmed? | 33.4,9.0; Southern Tunisia | The name comes from the Tunisian town of Tataouine. | Tatooine

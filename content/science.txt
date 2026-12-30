@@ -1,0 +1,38 @@
+== Physics
+mc 1 | What does E stand for in E = mc²? | Energy; Electricity; Entropy; Expansion | A tiny mass holds huge energy because the speed of light is squared. | Mass–energy equivalence
+mc 2 | What is the SI unit of force? | Newton; Joule; Pascal; Watt | One newton accelerates one kilogram by one metre per second, every second. | Newton (unit)
+mc 2 | In a vacuum, a feather and a hammer are dropped together. Which lands first? | They land together; The hammer; The feather; It depends on height | Apollo 15's David Scott showed this on the Moon in 1971. | Equations for a falling body
+sl 2 | How fast does sound travel in air at 20 °C? | 343; 100; 1000; 1; m/s | That is why thunder lags lightning by roughly three seconds per kilometre. | Speed of sound
+pair 2 | Match the quantity to its unit | Resistance=Ohm; Power=Watt; Frequency=Hertz; Pressure=Pascal | Each unit is named after a scientist: Ohm, Watt, Hertz and Pascal. | International System of Units
+mc 3 | Which principle says you cannot know a particle's exact position and momentum at once? | Heisenberg's uncertainty principle; Pauli exclusion principle; Archimedes' principle; Equivalence principle | It is a property of nature, not a limit of our instruments. | Uncertainty principle
+tap 2 | Tap the band with the most energetic waves | spectrum:gamma | Shorter wavelength means more energy, so gamma rays top the scale. | Electromagnetic spectrum
+tap 2 | Tap the band your eyes can see | spectrum:visible | Visible light is a sliver of the spectrum, from about 380 to 750 nanometres. | Visible spectrum
+ord 2 | Order these waves by wavelength | Gamma rays; X-rays; Visible light; Microwaves; Radio waves | Radio waves can be longer than a football pitch. | Electromagnetic spectrum | Shortest; Longest
+tf 2 | Glass is a slow-flowing liquid, which is why old windows are thicker at the bottom. | F | Glass is an amorphous solid. Old panes were uneven because of how they were made. | Glass
+== Chemistry
+mc 1 | What is the chemical symbol for gold? | Au; Ag; Go; Gd | Au comes from the Latin aurum. | Gold
+tap 1 | Tap where hydrogen sits in the periodic table | ptable:1 | It is element 1, with one proton, and makes up about three quarters of the ordinary matter in the universe by mass. | Hydrogen
+tap 2 | Tap the position of helium | ptable:2 | Helium tops the noble gases on the far right because its outer shell is full. | Helium
+tap 3 | Tap the position of iron | ptable:26 | Iron's symbol Fe comes from the Latin ferrum. | Iron
+tap 3 | Tap the position of gold | ptable:79 | Gold sits below copper and silver, the other traditional coinage metals. | Gold
+mc 2 | What is the pH of pure water at 25 °C? | 7; 0; 1; 14 | Below 7 is acidic, above 7 is alkaline, and each step is a factor of ten. | PH
+mc 2 | Which gas makes up most of Earth's atmosphere? | Nitrogen; Oxygen; Carbon dioxide; Argon | Air is about 78% nitrogen and 21% oxygen. | Atmosphere of Earth
+sort 2 | Metal or non-metal? | Metal: Mercury, Sodium, Tungsten / Non-metal: Iodine, Sulfur, Bromine | Mercury and bromine are the only two elements that are liquid at room temperature. | Periodic table
+mc 3 | What type of bond involves sharing electrons? | Covalent; Ionic; Metallic; Hydrogen | Water and methane are held together this way. Table salt is ionic. | Covalent bond
+odd 2 | Which one is not a noble gas? | Nitrogen; Neon; Argon; Krypton | Nitrogen is unreactive as N₂, but it forms many compounds. | Noble gas
+mc 2 | Diamond and graphite are both forms of which element? | Carbon; Silicon; Boron; Sulfur | The atoms are the same. Only their arrangement differs. | Allotropes of carbon
+== Earth science
+tap 1 | Tap the inner core | earth:innercore | It is solid despite being about as hot as the Sun's surface, because of the pressure. | Earth's inner core
+tap 2 | Tap the thickest layer of the Earth | earth:mantle | The mantle is about 2,900 km thick and makes up about 84% of Earth's volume. | Earth's mantle
+sort 2 | Which type of rock? | Igneous: Granite, Basalt, Obsidian / Sedimentary: Limestone, Sandstone, Chalk | Igneous rock cools from melt. Sedimentary rock builds up in layers. | Rock (geology)
+sl 3 | How old is the Earth, in billions of years? | 4.5; 0; 14; 0.1; billion years | The figure comes from radiometric dating of meteorites and the oldest minerals. | Age of Earth
+mc 3 | Which scale is now used by scientists for earthquake size? | Moment magnitude scale; Richter scale; Beaufort scale; Mohs scale | It replaced Richter's 1935 scale, which underestimates very large quakes. | Moment magnitude scale
+== Biology
+mc 1 | What process do plants use to make food from light? | Photosynthesis; Respiration; Fermentation; Osmosis | It turns carbon dioxide and water into sugar, and releases oxygen. | Photosynthesis
+tap 2 | Tap the nucleus | cell:nucleus | It holds most of the cell's DNA. | Cell nucleus
+tap 2 | Tap a chloroplast | cell:chloroplast | Chloroplasts carry out photosynthesis and have their own small DNA. | Chloroplast
+mc 2 | What shape is a DNA molecule? | Double helix; Single ring; Flat sheet; Triple coil | Watson and Crick published it in 1953, relying on Rosalind Franklin's X-ray image. | DNA
+== Famous experiments
+pair 3 | Match the scientist to the discovery | Marie Curie=Radium; Alexander Fleming=Penicillin; Ernest Rutherford=Atomic nucleus; J. J. Thomson=Electron | Curie remains the only person to win Nobel Prizes in two different sciences. | Marie Curie
+mc 2 | What did Gregor Mendel use to study inheritance? | Pea plants; Fruit flies; Mice; Orchids | He grew about 28,000 plants. His work was ignored until 1900. | Gregor Mendel
+clue 2 | Name the scientist | Galileo Galilei; Isaac Newton; Johannes Kepler; Tycho Brahe | He studied falling bodies / He was born in Pisa / He spotted four moons of Jupiter / The Church put him under house arrest in 1633 | The Catholic Church formally acknowledged its error in 1992. | Galileo Galilei

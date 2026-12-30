@@ -1,0 +1,36 @@
+== Ancient world
+mc 1 | Which river did ancient Egyptian civilisation grow up along? | Nile; Tigris; Indus; Jordan | The Nile's yearly flood left fertile silt that made large-scale farming possible in a desert. | Ancient Egypt
+mc 2 | What was the main purpose of the Rosetta Stone's text when it was carved? | A priestly decree about King Ptolemy V; A peace treaty; A law code; A medical guide | It repeats one decree in three scripts, which let Champollion crack hieroglyphs in 1822. | Rosetta Stone
+mc 2 | Who led the Carthaginian army that crossed the Alps with elephants? | Hannibal; Hamilcar; Scipio; Hasdrubal | Hannibal crossed in 218 BC during the Second Punic War and beat Rome at Cannae two years later. | Hannibal
+ord 2 | Put these ancient rulers in order | Hammurabi; Tutankhamun; Alexander the Great; Cleopatra VII; Marcus Aurelius | Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. | Ancient history | Earliest; Latest
+sl 3 | In what year was Julius Caesar assassinated? (BC) | 44; 0; 200; 1; BC | He was stabbed on the Ides of March, 15 March 44 BC, by a group of about 60 senators. | Assassination of Julius Caesar
+sort 2 | Greek or Roman? | Greek: Pericles, Solon, Leonidas / Roman: Cicero, Sulla, Nero | Leonidas was king of Sparta, Solon reformed Athens' laws, and Sulla marched his own army on Rome. | Classical antiquity
+clue 2 | Name the ancient city | Pompeii; Carthage; Troy; Ephesus | Its people wrote election slogans on walls / It stood in southern Italy / It was rediscovered in the 1500s and dug from 1748 / A volcano buried it in AD 79 | Vesuvius killed the town but preserved bread, paint and graffiti under metres of ash. | Pompeii
+== Medieval
+mc 1 | In which year was the Battle of Hastings? | 1066; 1215; 1099; 1348 | William of Normandy beat Harold Godwinson, and French reshaped the English language. | Battle of Hastings
+mc 2 | What did Magna Carta (1215) mainly do? | Limit the king's power; Abolish slavery; Create Parliament; Unite England and Scotland | It established that the king was subject to the law, though it mostly protected barons at first. | Magna Carta
+pin 2 | Where was Constantinople? | 41.01,28.98; Istanbul, Türkiye | It controlled the strait linking the Black Sea and the Mediterranean, and with it the trade. | Constantinople
+sl 2 | In what year did Constantinople fall to the Ottomans? | 1453; 1200; 1700; 1;  | Mehmed II, aged 21, took it after a 53-day siege using enormous cannons. | Fall of Constantinople
+mc 2 | Roughly what share of Europe's population is thought to have died in the Black Death? | Around a third to a half; Around 5%; Around 10%; Around 80% | Estimates vary, but the labour shortage afterwards pushed up wages for surviving peasants. | Black Death
+pair 3 | Match the ruler to the realm | Charlemagne=Frankish Empire; Genghis Khan=Mongol Empire; Saladin=Ayyubid Sultanate; Mansa Musa=Mali Empire | Mansa Musa's gold spending in Cairo in 1324 is said to have depressed the price of gold for years. | Mansa Musa
+tf 2 | Vikings reached North America about 500 years before Columbus. | T | Remains at L'Anse aux Meadows in Newfoundland date to around the year 1000. | L'Anse aux Meadows
+mc 3 | Which dynasty ruled China when Marco Polo is said to have visited? | Yuan; Ming; Tang; Song | Kublai Khan, a grandson of Genghis Khan, founded the Yuan dynasty in 1271. | Yuan dynasty
+== Early modern
+ord 2 | Put these events in order | Gutenberg's printing press; Columbus reaches the Americas; Luther's Ninety-five Theses; Spanish Armada defeated; Thirty Years' War begins | The press (c. 1450) let Luther's ideas (1517) spread across Germany in weeks. | Early modern period | Earliest; Latest
+mc 2 | Which empire did Hernán Cortés help to overthrow? | Aztec; Inca; Maya; Olmec | Tenochtitlan fell in 1521 after smallpox and an alliance of Cortés with the Aztecs' enemies. | Fall of Tenochtitlan
+mc 2 | Suleiman the Magnificent was sultan of which empire? | Ottoman; Safavid; Mughal; Seljuk | He ruled 1520 to 1566, the longest reign of any Ottoman sultan. | Suleiman the Magnificent
+mc 3 | What did the Edict of Nantes (1598) grant? | Rights to French Protestants; Independence to the Dutch; Freedom to serfs; Trade rights to England | Henry IV issued it to end the Wars of Religion. Louis XIV cancelled it in 1685. | Edict of Nantes
+== Revolutions and empires
+mc 1 | Which prison was stormed at the start of the French Revolution? | The Bastille; The Conciergerie; Château d'If; Newgate | It held only seven prisoners on 14 July 1789, but it stood for royal power. | Storming of the Bastille
+sl 1 | In what year did the United States declare independence? | 1776; 1650; 1850; 1;  | Independence was declared on 4 July 1776, and Britain accepted it in 1783. | United States Declaration of Independence
+mc 2 | Which country became the first led by formerly enslaved people? | Haiti; Jamaica; Liberia; Cuba | Haiti won independence from France in 1804 after a 13-year revolution. | Haitian Revolution
+pin 3 | Where was the Battle of Waterloo fought? | 50.68,4.41; Waterloo, Belgium | Napoleon's final defeat in 1815 came just south of Brussels, not in France. | Battle of Waterloo
+multi 3 | Which of these were part of the Triple Entente in 1914? | +France; +Russia; +United Kingdom; -Germany; -Austria-Hungary; -Ottoman Empire | The Ottomans joined the Central Powers in late 1914. | Triple Entente
+== 20th century
+mc 1 | Whose assassination triggered the First World War? | Archduke Franz Ferdinand; Tsar Nicholas II; Kaiser Wilhelm II; King Umberto I | He was shot in Sarajevo on 28 June 1914 by Gavrilo Princip. | Assassination of Archduke Franz Ferdinand
+ord 2 | Put these 20th-century events in order | Russian Revolution; Wall Street Crash; Battle of Stalingrad begins; Suez Crisis; Cuban Missile Crisis | They run 1917, 1929, 1942, 1956 and 1962. | 20th century | Earliest; Latest
+mc 2 | What was the codename of the Allied landings in Normandy? | Overlord; Barbarossa; Market Garden; Torch | About 156,000 troops landed on 6 June 1944. Barbarossa was Germany's invasion of the USSR. | Operation Overlord
+sl 1 | In what year did the Berlin Wall fall? | 1989; 1945; 2005; 1;  | A spokesman's muddled press conference on 9 November sent crowds to the checkpoints. | Fall of the Berlin Wall
+mc 2 | Who was the first president of the Republic of Türkiye? | Mustafa Kemal Atatürk; İsmet İnönü; Adnan Menderes; Celâl Bayar | He led the republic from its founding in 1923 until his death in 1938. | Mustafa Kemal Atatürk
+clue 3 | Name the leader | Nelson Mandela; Desmond Tutu; Kwame Nkrumah; Jomo Kenyatta | He trained as a lawyer / He once ran an underground armed wing / He spent 27 years in prison / He became president of South Africa in 1994 | He shared the 1993 Nobel Peace Prize with F. W. de Klerk. | Nelson Mandela
+mc 3 | Which 1956 uprising was crushed by Soviet tanks? | Hungarian Revolution; Prague Spring; Solidarity strikes; Velvet Revolution | About 200,000 Hungarians fled the country. The Prague Spring came in 1968. | Hungarian Revolution of 1956

@@ -1,0 +1,29 @@
+== Painters and movements
+mc 1 | Who painted the ceiling of the Sistine Chapel? | Michelangelo; Raphael; Leonardo da Vinci; Donatello | He painted it from 1508 to 1512, standing on scaffolding, not lying down. | Sistine Chapel ceiling
+pair 2 | Match the artist to the movement | Claude Monet=Impressionism; Salvador Dalí=Surrealism; Andy Warhol=Pop art; Georges Braque=Cubism | Braque developed Cubism side by side with Picasso. | Art movement
+ord 3 | Put these movements in order | Renaissance; Baroque; Romanticism; Impressionism; Cubism | Impressionism took its name from a critic mocking Monet's Impression, Sunrise. | Periods in Western art history | Earliest; Latest
+mc 2 | What technique builds an image from tiny dots of pure colour? | Pointillism; Fresco; Sfumato; Impasto | Georges Seurat pioneered it in the 1880s. The eye mixes the colours. | Pointillism
+mc 2 | Which artist cut off part of his own ear? | Vincent van Gogh; Paul Gauguin; Edvard Munch; Egon Schiele | He sold very few paintings in his lifetime but made about 2,100 artworks in a decade. | Vincent van Gogh
+mc 2 | Which Mexican painter is best known for her self-portraits? | Frida Kahlo; Tamara de Lempicka; Leonora Carrington; Georgia O'Keeffe | About a third of her paintings are self-portraits. | Frida Kahlo
+mc 3 | What does chiaroscuro refer to? | Strong contrast of light and dark; Painting on wet plaster; A bronze casting method; Painting outdoors | Caravaggio pushed it to dramatic extremes. | Chiaroscuro
+mc 3 | Who sculpted The Thinker? | Auguste Rodin; Gian Lorenzo Bernini; Antonio Canova; Constantin Brâncuși | It began as a small figure of Dante for a doorway called The Gates of Hell. | The Thinker
+sort 2 | Which Renaissance artist made it? | Leonardo da Vinci: The Last Supper, Vitruvian Man, Lady with an Ermine / Michelangelo: David, Pietà, The Last Judgment | The Last Supper and The Last Judgment are easy to mix up. | High Renaissance
+== Design and colour
+mc 1 | Which two paint colours mix to make green? | Blue and yellow; Red and blue; Red and yellow; Blue and orange | On a screen it differs: green is itself a primary colour of light. | Color mixing
+mc 2 | Which German school shaped modern design from 1919 to 1933? | Bauhaus; De Stijl; Art Nouveau; Arts and Crafts | Walter Gropius founded it in Weimar. | Bauhaus
+mc 2 | What is a typeface without small strokes at the ends of letters called? | Sans serif; Serif; Italic; Slab | Sans is French for without. | Sans-serif
+mc 3 | Which blue pigment from Afghanistan was once dearer than gold? | Ultramarine; Cobalt; Prussian blue; Indigo | It was ground from lapis lazuli and often kept for the Virgin Mary's robes. | Ultramarine
+== Architecture
+ord 2 | Order these column styles from plainest to most ornate | Doric; Ionic; Corinthian | Look at the top: a plain cushion, scrolls, then carved leaves. | Classical order | Plainest; Most ornate
+mc 2 | What feature allowed Gothic cathedrals to have thin walls and huge windows? | Flying buttresses; Domes; Steel frames; Barrel vaults | They carry the roof's outward push to the ground from outside. | Flying buttress
+mc 2 | Which architect designed Istanbul's Süleymaniye Mosque? | Mimar Sinan; Sedefkar Mehmed Agha; Balyan; Atik Sinan | He designed more than 300 buildings and thought the Selimiye in Edirne was his masterpiece. | Mimar Sinan
+pair 2 | Match the architect to the building | Antoni Gaudí=Sagrada Família; Frank Gehry=Guggenheim Bilbao; Jørn Utzon=Sydney Opera House; I. M. Pei=Louvre Pyramid | Utzon left the project and never saw his opera house finished. | Architect
+pin 2 | Where is the Taj Mahal? | 27.175,78.042; Agra, India | Shah Jahan built it as a tomb for his wife Mumtaz Mahal. | Taj Mahal
+pin 2 | Where is the Alhambra? | 37.176,-3.588; Granada, Spain | It was the palace of the last Muslim dynasty in Spain. | Alhambra
+mc 3 | Which building material did the Romans use for the Pantheon's dome? | Concrete; Marble; Brick; Timber | It is still the largest unreinforced concrete dome in the world. | Pantheon, Rome
+clue 2 | Name the building | Eiffel Tower; Big Ben; Atomium; CN Tower | Leading artists signed a protest against it / It was meant to stand for only 20 years / It grows by some centimetres in hot weather / It was the entrance to the 1889 World's Fair | It was saved partly because it was useful as a radio antenna. | Eiffel Tower
+== More art
+clue 2 | Name the artist | Leonardo da Vinci; Michelangelo; Raphael; Botticelli | He wrote his notes in mirror writing / He finished very few paintings / He designed flying machines / He painted the Mona Lisa | He kept the Mona Lisa with him until he died in France. | Leonardo da Vinci
+mc 2 | What is a painting on wet plaster called? | Fresco; Tempera; Gouache; Mosaic | The paint becomes part of the wall as it dries. | Fresco
+pair 2 | Match the museum to the city | Uffizi=Florence; Prado=Madrid; Hermitage=Saint Petersburg; Rijksmuseum=Amsterdam | The Louvre in Paris is the most visited of all. | Art museum
+odd 2 | Which one was not an Impressionist? | Rembrandt; Renoir; Degas; Berthe Morisot | Rembrandt painted two centuries earlier. | Impressionism

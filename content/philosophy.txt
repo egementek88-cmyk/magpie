@@ -1,0 +1,37 @@
+== Thinkers
+mc 1 | Who said "I think, therefore I am"? | René Descartes; Immanuel Kant; John Locke; Plato | He was looking for one thing he could not doubt. | Cogito, ergo sum
+ord 2 | Put these Greek thinkers in order of teacher to pupil | Socrates; Plato; Aristotle; Alexander the Great | Socrates wrote nothing down. We know him mostly through Plato. | Ancient Greek philosophy | First teacher; Last pupil
+pair 2 | Match the thinker to the idea | Karl Marx=Class struggle; Friedrich Nietzsche=Will to power; Immanuel Kant=Categorical imperative; Jeremy Bentham=Utilitarianism | Bentham's dressed skeleton still sits on display in London. | Philosophy
+mc 2 | How did Socrates die? | He drank hemlock; He was stabbed; He fell in battle; He drowned | An Athenian jury condemned him in 399 BC for impiety and corrupting the young. | Trial of Socrates
+clue 3 | Name the philosopher | Simone de Beauvoir; Hannah Arendt; Mary Wollstonecraft; Simone Weil | She won the Prix Goncourt for a novel / She edited Les Temps modernes / She was Sartre's partner / She wrote The Second Sex | Her line that one becomes a woman shaped modern feminism. | Simone de Beauvoir
+mc 3 | Who described life without government as "nasty, brutish, and short"? | Thomas Hobbes; Jean-Jacques Rousseau; John Locke; David Hume | He wrote Leviathan during the English Civil War. | Leviathan (Hobbes book)
+== Ideas
+mc 1 | What does the trolley problem ask you to weigh? | Killing one to save five; Telling the truth or lying; Freedom or safety; Money or happiness | Philippa Foot introduced it in 1967. It is now used in debates on self-driving cars. | Trolley problem
+mc 2 | Which school taught focusing only on what you can control? | Stoicism; Epicureanism; Cynicism; Scepticism | Its followers ranged from the slave Epictetus to the emperor Marcus Aurelius. | Stoicism
+mc 2 | What does Occam's razor advise? | Prefer the simplest adequate explanation; Trust authority; Doubt everything; Follow the majority | It is a rule of thumb, not proof that the simple answer is right. | Occam's razor
+mc 2 | In Plato's cave, what do the prisoners mistake for reality? | Shadows; Mirrors; Dreams; Paintings | The one who escapes and returns is not believed. | Allegory of the cave
+mc 3 | If every plank of a ship is replaced, is it the same ship? What is this puzzle called? | Ship of Theseus; Zeno's paradox; Buridan's ass; The Chinese room | Plutarch recorded it. It raises the same question about your own cells. | Ship of Theseus
+mc 2 | Attacking the person instead of the argument is called what? | Ad hominem; Straw man; Slippery slope; Red herring | A straw man attacks a distorted version of the argument. | Ad hominem
+== Minds and biases
+mc 1 | Noticing only evidence that supports what you already believe is called what? | Confirmation bias; Hindsight bias; Anchoring; The halo effect | Actively looking for reasons you might be wrong is the usual remedy. | Confirmation bias
+mc 2 | The first number you hear pulls your later estimates towards it. What is this called? | Anchoring; Framing; Priming; Loss aversion | It is why the first offer in a negotiation matters so much. | Anchoring effect
+mc 2 | Carrying on with a bad film because you paid for the ticket is an example of what? | Sunk cost fallacy; Bystander effect; Placebo effect; Dunning–Kruger effect | The money is gone either way. Only the next two hours are yours to choose. | Sunk cost
+mc 2 | Which animal is linked with Ivan Pavlov's work on conditioning? | Dogs; Cats; Pigeons; Rats | He was studying digestion when the dogs began to drool at the assistants. | Ivan Pavlov
+mc 2 | What sits at the base of Maslow's hierarchy of needs? | Physiological needs; Safety; Esteem; Belonging | Maslow himself never drew it as a pyramid. | Maslow's hierarchy of needs
+sort 3 | Psychologist or philosopher? | Psychologist: Jean Piaget, Carl Jung, Alfred Adler / Philosopher: Baruch Spinoza, David Hume, Søren Kierkegaard | Until the late 1800s the two fields were not separate. | Psychology
+== Experiments
+mc 2 | What did Stanley Milgram's experiments in the 1960s test? | Obedience to authority; Memory; Hunger; Intelligence | In the best-known version, 65% went to the highest shock level. No shocks were real. | Milgram experiment
+mc 3 | What did the marshmallow test measure in children? | Delayed gratification; Creativity; Sharing; Memory | Later, larger studies found it predicts much less than first claimed. | Stanford marshmallow experiment
+tf 2 | People are less likely to help in an emergency when more bystanders are present. | T | Many lab studies found this, though real-world footage shows someone usually does step in. | Bystander effect
+== More ideas and minds
+pair 2 | Match the bias to the example | Hindsight bias=I knew it all along; Bandwagon effect=Everyone else is doing it; Survivorship bias=Only the winners are visible; Loss aversion=Losing hurts more than winning pleases | Wartime engineers armoured the parts of returning bombers that had no holes. | List of cognitive biases
+mc 2 | A placebo is what? | A treatment with no active ingredient; A strong painkiller; A type of therapy; A sleeping pill | Some placebos help with pain even when people know what they are taking. | Placebo
+mc 2 | Who developed psychoanalysis? | Sigmund Freud; Carl Rogers; B. F. Skinner; William James | Much of his theory is now rejected, but the idea of an unconscious mind lasted. | Sigmund Freud
+sort 3 | East or West? | East: Confucius, Laozi, Nagarjuna / West: Epicurus, Seneca, Hypatia | Confucius and Socrates were born less than a century apart. | Eastern philosophy
+ord 3 | Put these thinkers in order | Confucius; Aristotle; Thomas Aquinas; René Descartes; Friedrich Nietzsche | They span about 2,400 years. | History of philosophy | Earliest; Latest
+mc 2 | Which argument says that a small step will lead to disaster? | Slippery slope; Straw man; False dilemma; Circular reasoning | It is only a fallacy when the chain of steps is not shown to be likely. | Slippery slope
+mc 3 | What does the Dunning–Kruger effect describe? | Beginners overrating their skill; Experts losing interest; Groups making worse choices; Forgetting names | The 1999 study found that the least skilled misjudged themselves the most. | Dunning–Kruger effect
+mc 2 | Which question does ethics deal with? | What should I do?; What exists?; What can I know?; What is beautiful? | The others belong to metaphysics, epistemology and aesthetics. | Ethics
+tf 2 | Schrödinger proposed his cat as proof that quantum theory makes perfect sense. | F | He meant to show how absurd it seemed when applied to everyday things. | Schrödinger's cat
+clue 3 | Name the philosopher | Jean-Jacques Rousseau; Voltaire; Montesquieu; Denis Diderot | He was born in Geneva / He also composed an opera / He wrote Émile, on education / He said man is born free but everywhere in chains | That line opens The Social Contract, from 1762. | Jean-Jacques Rousseau
+mc 2 | Epicurus thought the good life was mainly about what? | Calm and simple pleasures; Endless luxury; Military honour; Obeying the gods | The modern word epicurean, a lover of fine food, gets him wrong. | Epicureanism

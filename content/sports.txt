@@ -1,0 +1,44 @@
+== Football
+tap 1 | Tap the penalty spot at the left end | pitch:penspot | It is 11 metres from the goal line. | Penalty kick (association football)
+mc 1 | Which country has won the most men's World Cups? | Brazil; Germany; Italy; Argentina | Brazil has five and is the only team to have played in every tournament. | FIFA World Cup
+mc 2 | Where was the first World Cup held, in 1930? | Uruguay; Brazil; Italy; France | Only four European teams made the two-week voyage. Uruguay won. | 1930 FIFA World Cup
+pair 1 | Match the club to its city | Galatasaray=Istanbul; Ferencváros=Budapest; Juventus=Turin; Ajax=Amsterdam | Ferencváros has won the Hungarian league more than any other club. | Association football club
+mc 2 | Which player has won the most Ballons d'Or? | Lionel Messi; Cristiano Ronaldo; Johan Cruyff; Michel Platini | He has eight, the last in 2023. | Ballon d'Or
+mc 3 | Which Hungarian star led the Mighty Magyars of the 1950s? | Ferenc Puskás; Sándor Kocsis; László Kubala; Flórián Albert | They beat England 6 to 3 at Wembley in 1953. FIFA's best goal award carries his name. | Ferenc Puskás
+sl 1 | How many minutes are in a standard football match, without added time? | 90; 30; 150; 1; minutes | It is played in two halves of 45. | Association football
+== Basketball
+mc 1 | How many players per team are on a basketball court? | 5; 6; 7; 11 | The usual positions are two guards, two forwards and a centre. | Basketball
+mc 2 | Who holds the record for most points in an NBA game, with 100? | Wilt Chamberlain; Michael Jordan; Kobe Bryant; LeBron James | He did it in 1962. No full film of the game exists. | Wilt Chamberlain's 100-point game
+mc 2 | What did James Naismith use as the first basketball hoops in 1891? | Peach baskets; Buckets; Barrel rings; Fishing nets | Someone had to climb a ladder to get the ball back. | History of basketball
+== Olympics
+mc 1 | How many rings are on the Olympic flag? | 5; 4; 6; 7 | They stand for the five inhabited continents joined together. | Olympic symbols
+ord 2 | Put these Summer Olympic hosts in order | Athens; Beijing; London; Rio de Janeiro; Tokyo | They hosted in 2004, 2008, 2012, 2016 and 2021. | Summer Olympic Games | Earliest; Latest
+mc 1 | Who holds the men's 100 metres world record? | Usain Bolt; Tyson Gay; Carl Lewis; Justin Gatlin | He ran 9.58 seconds in Berlin in 2009. | Men's 100 metres world record progression
+mc 2 | Who has won the most Olympic gold medals? | Michael Phelps; Usain Bolt; Carl Lewis; Larisa Latynina | The swimmer won 23, more than most countries have. | Michael Phelps
+pin 2 | Where did the ancient Olympic Games take place? | 37.64,21.63; Olympia, Greece | They were held every four years from 776 BC, by tradition. | Olympia, Greece
+sl 2 | How long is a marathon, to one decimal place? | 42.2; 20; 80; 0.1; km | The odd distance was set at the 1908 London Olympics. | Marathon
+multi 2 | Which events are part of the modern pentathlon's traditional five? | +Fencing; +Swimming; +Shooting; -Cycling; -Archery; -Rowing | Riding and running completed the set. Obstacle racing replaced riding after 2024. | Modern pentathlon
+== Motorsport
+mc 2 | Which two drivers share the record of seven Formula One titles? | Hamilton and Schumacher; Senna and Prost; Vettel and Hamilton; Fangio and Schumacher | Juan Manuel Fangio won five in the 1950s. | List of Formula One World Drivers' Champions
+mc 2 | What does a chequered flag mean? | The race is over; Danger ahead; Slow car ahead; Return to the pits | A yellow flag warns of danger and a blue one tells you to let a faster car pass. | Racing flags
+pair 2 | Match the circuit to the country | Monza=Italy; Silverstone=United Kingdom; Hungaroring=Hungary; Interlagos=Brazil | The Hungaroring held the first Grand Prix behind the Iron Curtain, in 1986. | List of Formula One circuits
+== Other sports
+mc 1 | In tennis, what comes after 30? | 40; 45; 35; Deuce | Nobody is certain why it is not 45. | Tennis scoring system
+pair 2 | Match the trophy or event to the sport | Ryder Cup=Golf; Stanley Cup=Ice hockey; Tour de France=Cycling; The Ashes=Cricket | The Ashes urn is only about 11 cm tall. | Sport
+ord 2 | Order these balls by size | Table tennis; Golf; Tennis; Handball; Basketball | A table tennis ball is 40 mm wide and a golf ball just under 43 mm. | Ball | Smallest; Largest
+mc 2 | What is Türkiye's traditional oil wrestling called? | Yağlı güreş; Karakucak; Aba güreşi; Cirit | The Kırkpınar tournament has been held since the 1300s, by tradition. | Oil wrestling
+odd 2 | Which one is not a swimming stroke? | Fosbury; Butterfly; Backstroke; Breaststroke | The Fosbury flop is a high jump technique, from 1968. | High jump
+tf 2 | A golf ball's dimples make it fly farther. | T | They thin the wake of air behind it, roughly halving the drag. | Golf ball
+clue 2 | Name the athlete | Muhammad Ali; Joe Frazier; George Foreman; Mike Tyson | He won Olympic gold in 1960 / He lost his title for refusing to join the army / He fought in Kinshasa in 1974 / He was born Cassius Clay | He lit the Olympic flame in Atlanta in 1996. | Muhammad Ali
+== More sport
+sort 2 | Summer or Winter Olympics? | Summer: Fencing, Rowing, Judo / Winter: Curling, Luge, Biathlon | Biathlon combines cross-country skiing and rifle shooting. | Olympic sports
+pair 2 | Match the tennis Grand Slam to the surface or city | Wimbledon=Grass; Roland-Garros=Clay; US Open=New York; Australian Open=Melbourne | Ball bounce is lowest and fastest on grass. | Grand Slam (tennis)
+mc 1 | How long is an Olympic swimming pool? | 50 metres; 25 metres; 100 metres; 40 metres | It is at least two metres deep, which reduces waves. | Olympic-size swimming pool
+mc 2 | In which sport would you perform a slam dunk? | Basketball; Volleyball; Handball; Tennis | College basketball in the USA banned it from 1967 to 1976. | Slam dunk
+mc 3 | Badminton is named after what? | An English country house; Its inventor; A type of racket; An Indian city | British officers brought the game home from India, where one version was called Poona. | Badminton
+sl 3 | How high is a basketball hoop, in metres? | 3.05; 2; 5; 0.01; m | That is exactly ten feet, the height of the balcony where the first baskets hung. | Basketball hoop
+pin 2 | Drop a pin on Rio de Janeiro, home of the Maracanã | -22.91,-43.23; Rio de Janeiro, Brazil | Over 170,000 people watched Brazil lose the 1950 World Cup there. | Maracanã Stadium
+odd 2 | Which one is not a martial art? | Kabaddi; Aikido; Taekwondo; Capoeira | Kabaddi is a team tag game from South Asia. | Kabaddi
+mc 2 | What does a player need to win a set in tennis, without a tie-break? | Six games with a two-game lead; Five games; Ten points; Seven straight points | At 6–6 a tie-break normally decides it. | Tennis scoring system
+ord 2 | Order these race distances | 110-metre hurdles; 400 metres; Steeplechase; Half marathon; Marathon | The steeplechase is 3,000 metres and includes water jumps. | Running | Shortest; Longest
+tf 2 | The Olympic flame's torch relay is an ancient Greek tradition. | F | The relay was invented for the 1936 Berlin Games. | Olympic flame

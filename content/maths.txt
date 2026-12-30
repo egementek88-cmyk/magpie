@@ -1,0 +1,44 @@
+== Numbers
+mc 1 | What is the only even prime number? | 2; 0; 4; 6 | Every other even number divides by 2. | Prime number
+mc 1 | What is 15% of 200? | 30; 15; 25; 35 | Take 10% (20) and half of that again (10). | Percentage
+multi 2 | Which of these are prime? | +17; +23; +31; -21; -27; -51 | 51 looks prime, but it is 3 × 17. | Prime number
+mc 2 | What comes next: 1, 1, 2, 3, 5, 8, ... ? | 13; 11; 12; 16 | Each number is the sum of the two before it. This is the Fibonacci sequence. | Fibonacci sequence
+sort 2 | Rational or irrational? | Rational: 0.75, 1/3, √16 / Irrational: π, √2, e | √16 is simply 4. Irrational numbers never end or repeat. | Irrational number
+mc 2 | What is the Roman numeral XC? | 90; 110; 60; 40 | A smaller numeral before a larger one is subtracted: 100 − 10. | Roman numerals
+mc 3 | What is 0! (zero factorial)? | 1; 0; Undefined; Infinity | There is exactly one way to arrange nothing. | Factorial
+ord 2 | Order from smallest to largest | 0.09; 1/8; 0.2; 1/3; 2/5 | As decimals: 0.09, 0.125, 0.2, 0.333, 0.4. | Fraction | Smallest; Largest
+== Shapes
+mc 1 | How many degrees do the angles of a triangle add up to? | 180; 90; 270; 360 | This holds on a flat surface. On a globe the total is larger. | Triangle
+mc 2 | How many sides does a dodecagon have? | 12; 10; 11; 20 | Dodeca is Greek for twelve. | Dodecagon
+mc 2 | A right triangle has short sides 3 and 4. How long is the hypotenuse? | 5; 6; 7; 25 | By Pythagoras, 9 + 16 = 25, and √25 = 5. | Pythagorean theorem
+mc 2 | What is the area of a circle with radius 3? | 9π; 6π; 3π; 12π | Area is π × r². Double the radius and the area grows four times. | Area of a circle
+mc 3 | A solid has 12 edges and 8 corners. How many faces must it have, if it is a simple convex solid? | 6; 8; 10; 4 | Euler's formula says corners − edges + faces = 2, so 8 − 12 + 6 = 2. | Euler characteristic
+== Probability
+mc 1 | You roll one fair die. What is the chance of a 5 or 6? | 1 in 3; 1 in 6; 1 in 2; 2 in 3 | Two of the six outcomes count. | Probability
+mc 2 | A fair coin lands heads five times in a row. What is the chance of heads next? | 1 in 2; 1 in 32; 1 in 6; Less than 1 in 2 | The coin has no memory. Believing otherwise is the gambler's fallacy. | Gambler's fallacy
+sl 3 | How many people do you need in a room for a better than even chance that two share a birthday? | 23; 2; 200; 1; people | With 23 people there are 253 possible pairs. | Birthday problem
+mc 3 | In the Monty Hall problem, what should you do when offered the switch? | Switch; Stay; It makes no difference; Flip a coin | Switching wins two times in three, because your first pick is wrong two times in three. | Monty Hall problem
+mc 2 | You flip two fair coins. What is the chance of getting at least one head? | 3 in 4; 1 in 2; 1 in 4; 2 in 3 | Only one of the four outcomes, tails-tails, has no head. | Probability
+== Logic and puzzles
+mc 1 | A bat and a ball cost 1.10 together. The bat costs 1.00 more than the ball. What does the ball cost? | 0.05; 0.10; 0.01; 0.15 | Most people say 0.10, but then the total would be 1.20. | Cognitive reflection test
+mc 2 | If all bloops are razzies and all razzies are lazzies, are all bloops lazzies? | Yes; No; Only some; Cannot tell | This is a valid syllogism, whatever the words mean. | Syllogism
+mc 2 | Five machines make five parts in five minutes. How long do 100 machines need for 100 parts? | 5 minutes; 100 minutes; 20 minutes; 1 minute | Each machine makes one part in five minutes. | Cognitive reflection test
+mc 3 | A lily pad patch doubles daily and covers a lake on day 48. When did it cover half? | Day 47; Day 24; Day 46; Day 12 | Doubling means the day before was half. | Exponential growth
+== Mathematicians and famous problems
+pair 2 | Match the mathematician to the idea | Euclid=Geometry textbook; Pierre de Fermat=Last theorem; Blaise Pascal=Number triangle; Alan Turing=Computability | Fermat's Last Theorem waited 358 years, until Andrew Wiles proved it. | Fermat's Last Theorem
+mc 2 | From which language does the word algebra come? | Arabic; Greek; Latin; Sanskrit | Al-jabr is in the title of al-Khwarizmi's book from about 820. His own name gave us algorithm. | Al-Khwarizmi
+mc 2 | How many colours are enough to colour any flat map so neighbours differ? | 4; 3; 5; 6 | It was proved in 1976, the first major theorem to rely on a computer. | Four color theorem
+mc 3 | Euler's puzzle about which city's bridges started graph theory? | Königsberg; Venice; Prague; Amsterdam | He showed in 1736 that no walk could cross all seven bridges exactly once. | Seven Bridges of Königsberg
+sl 2 | What is π to two decimal places? | 3.14; 2; 5; 0.01;  | It is the ratio of any circle's circumference to its diameter. | Pi
+clue 3 | Name the mathematician | Emmy Noether; Hypatia; Sofia Kovalevskaya; Sophie Germain | Einstein praised her after her death / She lectured under a male colleague's name / She worked at Göttingen / Her theorem links symmetry to conservation laws | Noether's theorem is a foundation of modern physics. | Emmy Noether
+== More puzzles
+mc 2 | What is the next number: 2, 6, 12, 20, 30, ... ? | 42; 36; 40; 44 | The gaps grow by two each time: 4, 6, 8, 10, 12. | Sequence
+mc 1 | What is the average of 4, 8 and 12? | 8; 6; 9; 10 | Add them (24) and divide by three. | Arithmetic mean
+sort 2 | Square number or cube? | Square: 25, 49, 100 / Cube: 8, 27, 125 | 64 would fit both: 8 × 8 and 4 × 4 × 4. | Square number
+pair 2 | Match the shape to its number of sides | Pentagon=5; Hexagon=6; Octagon=8; Decagon=10 | Bees build hexagons because they fill space with the least wax. | Polygon
+ord 2 | Order these by size | Thousand; Million; Billion; Trillion; Googol | A googol is 1 followed by 100 zeros, more than the atoms in the visible universe. | Names of large numbers | Smallest; Largest
+sl 2 | What is 12 × 12? | 144; 100; 200; 1;  | Twelve dozen is also called a gross. | Gross (unit)
+mc 3 | A price rises by 20%, then falls by 20%. What is the result? | 4% lower; The same; 4% higher; 2% lower | 100 becomes 120, and 20% off 120 leaves 96. | Percentage
+mc 2 | How many different handshakes happen if 5 people each shake hands once? | 10; 20; 25; 5 | Each of 5 people meets 4 others, and each handshake is counted twice. | Handshaking lemma
+odd 2 | Which one is not divisible by 3? | 82; 51; 72; 111 | Add the digits: if the sum divides by 3, so does the number. | Divisibility rule
+tf 3 | 0.999... repeating for ever is exactly equal to 1. | T | One third is 0.333... and three of them make both 0.999... and 1. | 0.999...

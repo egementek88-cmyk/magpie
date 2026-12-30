@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-test
+preview
+.env
+.env.local
+shots
+public/photos

@@ -1,0 +1,41 @@
+== Computing
+mc 1 | How many bits are in a byte? | 8; 2; 10; 16 | Eight bits can represent 256 different values. | Byte
+mc 1 | What does CPU stand for? | Central processing unit; Computer power unit; Core program utility; Central program upload | It carries out a program's instructions one after another, billions of times a second. | Central processing unit
+mc 2 | What is the binary number 1010 in decimal? | 10; 5; 8; 12 | It is 8 + 0 + 2 + 0. | Binary number
+ord 2 | Order these units of data | Kilobyte; Megabyte; Gigabyte; Terabyte; Petabyte | Each step is about a thousand times larger. | Byte | Smallest; Largest
+mc 2 | Who is often called the first computer programmer? | Ada Lovelace; Grace Hopper; Alan Turing; Charles Babbage | In 1843 she published a method for Babbage's unbuilt Analytical Engine. | Ada Lovelace
+clue 2 | Name the person | Alan Turing; John von Neumann; Claude Shannon; Konrad Zuse | He ran marathons close to Olympic pace / He proposed an imitation game / He worked at Bletchley Park / He helped break the Enigma code | His 1936 paper described the idea behind every modern computer. | Alan Turing
+pair 2 | Match the language to its best-known use | SQL=Querying databases; CSS=Styling web pages; Swift=iPhone apps; Python=Data science | HTML gives a page its structure, CSS its looks. | Programming language
+mc 3 | What does Moore's law describe? | Transistor counts doubling about every two years; Prices halving yearly; Battery life doubling; Internet speed growth | Gordon Moore observed it in 1965 and revised it in 1975. | Moore's law
+== Internet
+mc 1 | Who invented the World Wide Web? | Tim Berners-Lee; Bill Gates; Vint Cerf; Steve Jobs | He proposed it at CERN in 1989. The internet itself is older. | World Wide Web
+mc 2 | What does HTTPS add to HTTP? | Encryption; Speed; Bigger files; Sound | The S stands for secure. It stops others on the network reading the page. | HTTPS
+mc 2 | What does DNS do? | Turns names into IP addresses; Blocks viruses; Stores passwords; Compresses pages | It works like the phone book of the internet. | Domain Name System
+sl 2 | In what year was the first iPhone released? | 2007; 1995; 2020; 1;  | It launched without an App Store, which arrived a year later. | IPhone (1st generation)
+ord 2 | Put these launches in order | Google Search; Wikipedia; Facebook; YouTube; Instagram | They run 1998, 2001, 2004, 2005 and 2010. | History of the Internet | Earliest; Latest
+tf 2 | Most intercontinental internet traffic travels by satellite. | F | More than 95% goes through cables on the sea floor. | Submarine communications cable
+== AI
+mc 1 | What does GPT stand for? | Generative pre-trained transformer; General purpose technology; Global processing tool; Guided prediction test | The transformer design comes from a 2017 paper by Google researchers. | Generative pre-trained transformer
+mc 2 | Which game did DeepMind's AlphaGo master? | Go; Chess; Poker; StarCraft | It beat Lee Sedol 4 to 1 in 2016. | AlphaGo versus Lee Sedol
+mc 2 | Which computer beat world chess champion Garry Kasparov in 1997? | Deep Blue; Watson; HAL; AlphaZero | IBM's machine could check about 200 million positions a second. | Deep Blue (chess computer)
+mc 3 | When an AI model performs well on its training data but badly on new data, it is said to be what? | Overfitted; Underpowered; Quantised; Regularised | It has memorised details instead of learning the pattern. | Overfitting
+mc 2 | What do we call it when a language model states something false as fact? | Hallucination; Overflow; Backpropagation; Latency | Models predict likely words, and likely is not the same as true. | Hallucination (artificial intelligence)
+== Inventions and engineering
+ord 2 | Put these inventions in order | Printing press; Steam locomotive; Telephone; Aeroplane; Transistor | They run about 1450, 1804, 1876, 1903 and 1947. | Timeline of historic inventions | Earliest; Latest
+mc 1 | Who made the first powered aeroplane flight in 1903? | The Wright brothers; Louis Blériot; Amelia Earhart; Otto Lilienthal | It lasted 12 seconds and covered less than the wingspan of a jumbo jet. | Wright Flyer
+pair 3 | Match the inventor to the invention | James Watt=Improved steam engine; Alfred Nobel=Dynamite; Karl Benz=Petrol car; Ernő Rubik=The Cube | Rubik took about a month to solve his own puzzle. | Rubik's Cube
+mc 2 | What does a transformer change in an electricity supply? | Voltage; Frequency; Direction; Colour | High voltage cuts losses over long distances, so it is stepped down near homes. | Transformer
+mc 2 | What kind of current comes from a battery? | Direct current; Alternating current; Static current; Induced current | Wall sockets supply alternating current, so phone chargers convert it. | Direct current
+sl 3 | How tall is the Burj Khalifa, in metres? | 828; 300; 1200; 1; m | It has been the world's tallest building since it was completed. | Burj Khalifa
+odd 3 | Which one is not a renewable source of electricity? | Natural gas; Geothermal; Tidal; Hydropower | Gas emits about half the carbon dioxide of coal but is still a fossil fuel. | Renewable energy
+== Everyday tech
+mc 1 | What does Wi-Fi use to carry data? | Radio waves; Sound; Infrared light; Magnetism | It mostly uses the 2.4 and 5 gigahertz bands. The name stands for nothing. | Wi-Fi
+mc 2 | What metal is in the rechargeable batteries of most phones? | Lithium; Lead; Nickel; Mercury | The 2019 Nobel Prize in Chemistry rewarded the work behind them. | Lithium-ion battery
+sort 2 | Hardware or software? | Hardware: Router, Graphics card, Keyboard / Software: Browser, Operating system, Spreadsheet | Firmware is software stored in the hardware itself. | Computer hardware
+odd 2 | Which one is not an operating system? | Oracle; Linux; Android; Windows | Oracle is a company best known for databases. Android is built on Linux. | Operating system
+pair 2 | Match the founder to the company | Bill Gates=Microsoft; Steve Jobs=Apple; Jeff Bezos=Amazon; Larry Page=Google | Page and Sergey Brin met as students at Stanford. | Technology company
+multi 2 | Which file types are pictures? | +PNG; +JPEG; +GIF; -MP3; -CSV; -EXE | JPEG drops detail to save space. PNG keeps every pixel. | Image file format
+sl 2 | In what year did the first website go live? | 1991; 1960; 2010; 1;  | It ran on a computer at CERN with a note saying not to switch it off. | World Wide Web
+mc 3 | What was the name of the network that grew into the internet? | ARPANET; Ethernet; Minitel; Usenet | The first message, in 1969, was meant to be LOGIN. It crashed after LO. | ARPANET
+clue 2 | Name the invention | Printing press; Telescope; Compass; Steam engine | It borrowed the idea of a wine press / It used movable metal type / It came from Mainz around 1450 / Its first big book was a Bible | China and Korea had movable type centuries earlier. | Printing press
+tf 2 | A QR code can still be read when part of it is damaged. | T | It stores spare data. The highest setting survives damage to about 30% of it. | QR code

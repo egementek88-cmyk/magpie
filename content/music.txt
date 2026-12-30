@@ -1,0 +1,32 @@
+== Listen
+mc 1 | Which famous piece is this? | Ode to Joy; Für Elise; Swan Lake; The Blue Danube | Beethoven was almost completely deaf when his Ninth Symphony premiered in 1824. | Symphony No. 9 (Beethoven) | v=audio:mel:ode
+mc 1 | Which famous piece is this? | Für Elise; Moonlight Sonata; Turkish March; Clair de lune | It was published only 40 years after Beethoven died. Nobody knows who Elise was. | Für Elise | v=audio:mel:elise
+mc 1 | Which symphony opens like this? | Beethoven's Fifth; Mozart's 40th; Dvořák's Ninth; Haydn's Surprise | Its short-short-short-long is Morse for V, so the BBC used it for Victory in the war. | Symphony No. 5 (Beethoven) | v=audio:mel:fifth
+mc 2 | Which piece is this? | Eine kleine Nachtmusik; The Four Seasons; Canon in D; Water Music | Mozart wrote it in 1787. The title means a little night music. | Eine kleine Nachtmusik | v=audio:mel:nacht
+mc 2 | Which piece is this? | In the Hall of the Mountain King; Flight of the Bumblebee; Sabre Dance; Bolero | Grieg wrote it in 1875 for the play Peer Gynt. | In the Hall of the Mountain King | v=audio:mel:king
+mc 2 | Is this chord major or minor? | Major; Minor | The middle note decides it. A major third sounds brighter. | Major chord | v=audio:chord:60,64,67
+mc 2 | Is this chord major or minor? | Minor; Major | Lowering the middle note by a semitone turns major into minor. | Minor chord | v=audio:chord:57,60,64
+mc 3 | What is the gap between these two notes? | An octave; A fifth; A third; A semitone | The upper note vibrates exactly twice as fast. | Octave | v=audio:seq:60,72
+mc 3 | What is the gap between these two notes? | A perfect fifth; An octave; A minor second; A major third | Twinkle Twinkle Little Star opens with this leap. | Perfect fifth | v=audio:seq:60,67
+mc 2 | Is this scale going through whole steps only, or is it a major scale? | Major scale; Whole-tone scale | A major scale has half steps between its 3rd and 4th, and 7th and 8th notes. | Major scale | v=audio:seq:60,62,64,65,67,69,71,72
+mc 2 | How many beats are in each bar here? | 3; 2; 4; 5 | Three beats with a strong first one is the pulse of a waltz. | Triple metre | v=audio:beat:3
+mc 3 | How many beats are in each bar here? | 5; 3; 4; 6 | Five-beat bars are rarer in Western pop. Take Five is the famous jazz example. | Quintuple metre | v=audio:beat:5
+== Theory
+tap 1 | Tap any C on the keyboard | piano:C | C is the white key just left of each pair of black keys. | Piano
+tap 2 | Tap an F sharp | piano:F# | F sharp and G flat are the same key on a piano. | Enharmonic equivalence
+tap 2 | Tap an A | piano:A | Orchestras tune to the A at 440 hertz. | A440 (pitch standard)
+mc 2 | Which of these tells you to play loudly? | Forte; Piano; Largo; Legato | The piano's full name, pianoforte, means soft-loud. | Dynamics (music)
+ord 2 | Order these tempo markings | Largo; Andante; Allegro; Presto | Andante means at a walking pace. | Tempo | Slowest; Fastest
+mc 1 | How many strings does a standard violin have? | 4; 5; 6; 3 | They are tuned G, D, A and E. | Violin
+== Instruments
+sort 1 | Which family of the orchestra? | Woodwind: Clarinet, Flute, Oboe / Brass: Trumpet, Trombone, French horn | Flutes are metal but count as woodwind. How the sound is made matters, not the material. | Woodwind instrument
+odd 2 | Which one is not a string instrument? | Bassoon; Cello; Oud; Harp | The bassoon is a woodwind played with a double reed. | Bassoon
+== Composers and artists
+ord 3 | Put these composers in order of birth | Bach; Mozart; Beethoven; Chopin; Debussy | They were born in 1685, 1756, 1770, 1810 and 1862. | Classical music | Earliest; Latest
+pair 2 | Match the composer to the work | Vivaldi=The Four Seasons; Tchaikovsky=Swan Lake; Bizet=Carmen; Liszt=Hungarian Rhapsodies | Swan Lake was a flop at its first performance. | Classical music
+mc 1 | Which band recorded Abbey Road? | The Beatles; The Rolling Stones; Pink Floyd; The Who | The cover photo took ten minutes, with a policeman holding up the traffic. | Abbey Road
+mc 2 | Which city is linked with the birth of jazz? | New Orleans; Chicago; New York; Memphis | It grew out of blues, ragtime and brass bands around 1900. | Jazz
+pair 2 | Match the genre to its birthplace | Reggae=Jamaica; Flamenco=Spain; Fado=Portugal; Samba=Brazil | Fado means fate. | Music genre
+mc 2 | Who was the lead singer of Queen? | Freddie Mercury; David Bowie; Mick Jagger; Robert Plant | He was born Farrokh Bulsara in Zanzibar. | Freddie Mercury
+mc 2 | Which was the best-selling album of all time? | Thriller; Back in Black; The Dark Side of the Moon; Rumours | Michael Jackson released it in 1982. | Thriller (album)
+clue 2 | Name the musician | Bob Marley; Jimi Hendrix; Peter Tosh; Marvin Gaye | He loved football and played it daily / His father was a white Jamaican of English descent / He survived a shooting in 1976 / He made reggae world famous | He died of cancer in 1981, aged 36. | Bob Marley

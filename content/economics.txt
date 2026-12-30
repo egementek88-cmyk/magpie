@@ -1,0 +1,32 @@
+== Money
+mc 1 | What is a general rise in prices over time called? | Inflation; Deflation; Recession; Interest | At 3% a year, prices double in about 24 years. | Inflation
+mc 2 | You invest at 7% a year. Roughly how long until your money doubles? | 10 years; 5 years; 14 years; 20 years | The rule of 72: divide 72 by the yearly percentage. | Rule of 72
+mc 2 | What is compound interest? | Interest earned on earlier interest; Interest paid monthly; A fixed fee; Interest on two accounts | Over long periods it matters more than how much you put in at first. | Compound interest
+mc 2 | What backed the US dollar for foreign governments until 1971? | Gold; Oil; Silver; Land | President Nixon ended it, and most currencies have floated since. | Nixon shock
+pair 1 | Match the country to its currency | Japan=Yen; India=Rupee; Hungary=Forint; Poland=Złoty | Hungary and Poland are in the EU but have not adopted the euro. | Currency
+sl 2 | In what year did euro notes and coins enter circulation? | 2002; 1980; 2020; 1;  | The euro had existed electronically since 1999. | Euro
+mc 3 | Which country issued the first paper money? | China; Sweden; Venice; Persia | Merchants' notes of the Tang era became state money under the Song, around the 11th century. | Banknote
+== Markets
+mc 1 | What does a share of a company give you? | Part ownership; A loan to it; A job in it; A discount | A bond is the loan. Shareholders are paid last if the company fails. | Share (finance)
+mc 1 | If demand rises and supply stays the same, what usually happens to price? | It rises; It falls; It stays the same; It becomes fixed | The higher price then encourages others to produce more. | Supply and demand
+mc 2 | What is a bear market? | A period of falling prices; A period of rising prices; A market for animals; A closed exchange | The usual line is a fall of 20% from the peak. A bull market is the opposite. | Market trend
+mc 2 | What is a market with only one seller called? | Monopoly; Oligopoly; Cartel; Monopsony | A monopsony has only one buyer. | Monopoly
+odd 3 | Which one is not a stock market index? | OPEC; DAX; Nikkei 225; BIST 100 | OPEC is a group of oil-exporting countries. | Stock market index
+mc 3 | Which flower was at the centre of a 1630s Dutch price bubble? | Tulip; Rose; Orchid; Hyacinth | Historians now think the damage was much smaller than the legend. | Tulip mania
+== Economic ideas
+mc 2 | What does GDP measure? | Value of goods and services produced; Government debt; Average wages; Exports minus imports | It counts output, not wellbeing. Unpaid housework is left out. | Gross domestic product
+mc 2 | Who wrote The Wealth of Nations in 1776? | Adam Smith; Karl Marx; John Maynard Keynes; David Ricardo | It opens by praising the division of labour in a pin factory. | The Wealth of Nations
+mc 2 | What is an opportunity cost? | The value of the best option you gave up; A hidden fee; The price of a licence; The cost of advertising | A free evening still costs whatever else you would have done with it. | Opportunity cost
+mc 3 | Which economist argued that governments should spend more in a slump? | John Maynard Keynes; Milton Friedman; Friedrich Hayek; Adam Smith | His General Theory appeared in 1936, during the Great Depression. | John Maynard Keynes
+tf 2 | A country can have a trade deficit and still be rich. | T | The United States has run one every year since the 1970s. | Balance of trade
+== Companies and brands
+pair 2 | Match the brand to its home country | IKEA=Sweden; Samsung=South Korea; Nestlé=Switzerland; LEGO=Denmark | LEGO comes from leg godt, Danish for play well. | Brand
+mc 2 | Which car maker takes its name from the Latin for "I roll"? | Volvo; Audi; Fiat; Saab | Audi is Latin too: it means listen, a pun on founder August Horch's name. | Volvo
+ord 2 | Put these companies in order of founding | Nintendo; Boeing; Apple; Amazon; Tesla | Nintendo began in 1889, making playing cards. | List of oldest companies | Oldest; Newest
+mc 2 | What did Amazon sell when it opened in 1995? | Books; CDs; Clothes; Electronics | Books were easy to post, and no shop could stock every title. | Amazon (company)
+clue 2 | Name the company | Toyota; Honda; Hyundai; Nissan | Its founding family's name differs from it by one letter / It began by making looms / It pioneered just-in-time production / It makes the Corolla | The founder's family name is Toyoda. | Toyota
+mc 3 | Which company was the first to issue shares to the general public? | Dutch East India Company; British East India Company; Medici Bank; Hudson's Bay Company | Its 1602 share sale led to the Amsterdam stock exchange. | Dutch East India Company
+== More money
+sort 2 | Asset or liability? | Asset: Savings, Shares, A house you own / Liability: Mortgage, Credit card debt, Student loan | Net worth is assets minus liabilities. | Balance sheet
+clue 3 | Name the event | Great Depression; Tulip mania; South Sea Bubble; Dot-com bubble | It followed a decade nicknamed roaring / Banks failed in their thousands / A quarter of US workers lost their jobs / It began with the 1929 crash | World trade fell by more than half in value. | Great Depression
+multi 2 | Which countries use the euro? | +Finland; +Croatia; +Ireland; -Denmark; -Sweden; -Poland | Croatia joined in 2023. | Eurozone

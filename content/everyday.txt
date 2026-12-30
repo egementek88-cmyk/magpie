@@ -1,0 +1,44 @@
+== How things work
+mc 1 | Why does a fridge feel warm at the back? | It moves heat from inside to outside; The light heats it; The motor burns fuel; It traps sunlight | A fridge does not make cold. It pumps heat out. | Refrigerator
+mc 2 | What does a microwave oven mainly heat? | Water molecules; The plate; The air; Salt crystals | The waves make water molecules twist rapidly, which warms the food around them. | Microwave oven
+mc 2 | Why is the sky blue? | Air scatters blue light most; It reflects the sea; Ozone is blue; Water vapour is blue | At sunset light crosses more air, so the blue is lost and red remains. | Rayleigh scattering
+mc 2 | What does soap do to grease? | Surrounds it so water can carry it away; Dissolves it into gas; Burns it; Freezes it | One end of a soap molecule loves water, and the other loves fat. | Soap
+mc 2 | What does a GPS receiver need to work out your exact position? | Signals from at least four satellites; One satellite; A phone mast; The internet | Three give your place and the fourth corrects your clock. | Global Positioning System
+mc 1 | Which way do you usually turn a screw to loosen it? | Anticlockwise; Clockwise; Either way; Push, then clockwise | Righty-tighty, lefty-loosey. | Screw
+mc 2 | What does a barcode's last digit do? | Checks the others for errors; Shows the price; Gives the country; Marks the size | A simple sum over the other digits must match it. | Check digit
+== Transport
+pair 2 | Match the airport code to the city | IST=Istanbul; BUD=Budapest; JFK=New York; HND=Tokyo | Canadian codes mostly start with Y, as in YYZ for Toronto. | IATA airport code
+mc 2 | On which side of the road do people drive in Japan? | Left; Right; It varies by city; The middle | About a third of the world's people live in places that drive on the left. | Left- and right-hand traffic
+odd 2 | In which of these countries do people drive on the right? | Germany; India; Australia; Thailand | Samoa switched from right to left in 2009, partly to import cheaper cars. | Left- and right-hand traffic
+mc 2 | What does ABS stop a car's wheels from doing? | Locking under braking; Spinning when starting; Losing air; Overheating | Rolling wheels can still steer. Locked ones only slide. | Anti-lock braking system
+mc 2 | Port is which side of a ship when you face forward? | Left; Right; Front; Back | Port and left both have four letters. | Port and starboard
+mc 1 | What shape is a stop sign in most of the world? | Octagon; Triangle; Circle; Square | The unique shape can be recognised from behind or under snow. | Stop sign
+ord 2 | Order these by typical cruising speed | Container ship; Freight train; High-speed train; Airliner; Concorde | Concorde crossed the Atlantic in about three and a half hours. | Transport | Slowest; Fastest
+== First aid and survival
+mc 1 | What is the single emergency number across the European Union? | 112; 911; 999; 111 | It also works in Türkiye. Calls are free from any phone. | 112 (emergency telephone number)
+mc 2 | What should you do first for a minor burn? | Cool it under running water; Put butter on it; Put ice on it; Cover it with a plaster | The NHS advises cool running water for 20 minutes. Ice and butter can make it worse. | Burn
+mc 2 | How can you find north at night in the Northern Hemisphere? | Find the North Star; Follow the Moon; Look for Venus; Find the brightest star | Polaris is only about the 48th brightest star. The Plough's end stars point to it. | Polaris
+mc 3 | What is the international voice signal for a life-threatening emergency at sea or in the air? | Mayday; Pan-pan; SOS; Roger | It comes from French m'aidez, help me, and is said three times. | Mayday
+mc 2 | This Morse code signal means what? | SOS; OK; Hello; Stop | It was chosen because it is easy to recognise. The letters stand for nothing. | SOS | v=audio:morse:SOS
+mc 2 | You are caught in a rip current. What should you do? | Swim parallel to the shore; Swim straight back; Dive down; Tread water only | Rips are narrow. Once you are out to the side, you can swim in. | Rip current
+== Customs and etiquette
+mc 2 | In Japan, what is considered rude to do with chopsticks? | Stand them upright in rice; Lift rice to your mouth; Rest them on a holder; Use them for noodles | It resembles incense offered at a funeral. | Chopsticks
+mc 2 | Nodding your head means no in which of these countries? | Bulgaria; Italy; Norway; Poland | A single upward nod can also mean no in Greece and Türkiye. | Nod (gesture)
+mc 2 | Which wedding anniversary is silver? | 25th; 10th; 40th; 50th | Fifty is gold and sixty is diamond. | Wedding anniversary
+mc 1 | Which colour is traditionally worn at funerals in much of East Asia and India? | White; Purple; Green; Yellow | Black for mourning is mainly a Western custom. | Mourning
+== Time and measures
+mc 1 | How many days does a leap year have? | 366; 364; 365; 367 | 1900 was not a leap year, but 2000 was, because it divides by 400. | Leap year
+sl 2 | How many centimetres are in one inch, to two decimals? | 2.54; 1; 5; 0.01; cm | The inch has been defined as exactly 2.54 cm since 1959. | Inch
+mc 2 | It is 12:00 UTC. What time is it in Istanbul? | 15:00; 14:00; 13:00; 09:00 | Türkiye has stayed on UTC+3 all year since 2016. | Time in Turkey
+tf 2 | The Great Wall of China is easily visible from the Moon with the naked eye. | F | It is long but very narrow. Even from low orbit it is hard to spot. | Great Wall of China
+== More everyday
+pair 2 | Match the care label symbol to its meaning | Triangle=Bleaching; Circle=Dry cleaning; Iron=Ironing; Tub of water=Washing | A cross through any of them means do not. | Laundry symbol
+sort 2 | Which bin, in most recycling systems? | Paper: Newspaper, Cardboard, Envelopes / Organic: Banana peel, Coffee grounds, Eggshells | Greasy pizza boxes often cannot go with the paper. | Recycling
+ord 2 | Order these by energy used in an hour | LED bulb; Laptop; Television; Hairdryer; Electric oven | An LED bulb uses about 10 watts and an oven over 2,000. | Electric energy consumption | Least; Most
+mc 2 | When jump-starting a car, which clamp usually goes on first? | Red to the flat battery's positive; Black to the flat battery's negative; Either clamp to the engine; Black to the good battery's positive | Follow the car's manual. The last black clamp goes on bare metal, away from the battery. | Jump start (vehicle)
+mc 2 | What do the numbers 205/55 R16 on a tyre end with? | The wheel's diameter in inches; The maximum speed; The year of making; The weight limit | 205 is the width in millimetres, and 55 is the sidewall height as a percentage of it. | Tire code
+mc 1 | Which direction does the Sun rise in? | East; West; North; South | It rises due east only around the two equinoxes. | Sunrise
+clue 2 | Name the object | Zip; Button; Velcro; Safety pin | It was first called a clasp locker / Boots used it before clothes did / Whitcomb Judson showed an early one in 1893 / YKK makes nearly half of them | YKK is the Japanese firm Yoshida Kōgyō Kabushikigaisha. | Zipper
+tf 1 | You should put out a burning pan of oil with water. | F | Water turns to steam at once and throws burning oil around. Turn off the heat and cover the pan. | Class B fire
+mc 2 | How long can cooked rice safely stay at room temperature, by common food safety advice? | No more than an hour or two; Up to a day; Up to two days; Until it smells bad | Spores that survive cooking can grow and make a toxin that reheating does not destroy. | Bacillus cereus
+mc 3 | What does the "E" in food additive numbers such as E300 stand for? | Europe; Extra; Edible; Emulsifier | E300 is simply vitamin C. | E number

@@ -1,0 +1,38 @@
+== Chess
+tap 1 | Tap the square where the white king starts | chess:e1 | Queens start on their own colour, so the white queen is on a light square, d1. | Chess
+tap 2 | Tap the square e4 | chess:e4 | Letters run left to right for White, and numbers run away from White. | Algebraic notation (chess)
+tap 2 | Tap a square a knight on d4 can jump to | chess:N:d4 | A knight in the centre reaches eight squares. In a corner it reaches two. | Knight (chess)
+mc 1 | Which chess piece moves only diagonally? | Bishop; Rook; Knight; King | So each bishop stays on one colour all game. | Bishop (chess)
+mc 2 | What is it called when a pawn reaches the far side and becomes another piece? | Promotion; Castling; En passant; Fork | Players nearly always choose a queen. | Promotion (chess)
+mc 2 | How many squares are on a chessboard? | 64; 81; 49; 100 | Go is played on a 19 by 19 grid of lines. | Chessboard
+mc 3 | Which country did Judit Polgár, the first woman to pass a rating of 2700, play for? | Hungary; Russia; Georgia; Romania | She is widely seen as the strongest female player ever and beat Kasparov in 2002. | Judit Polgár
+sort 2 | Opening or endgame idea? | Opening: Sicilian Defence, Ruy Lopez, Queen's Gambit / Endgame: Opposition, Lucena position, Zugzwang | Zugzwang is when any move makes your position worse. | Chess opening
+== Board and card games
+mc 1 | In Monopoly's standard UK edition, which is the dearest street? | Mayfair; Park Lane; Regent Street; Old Kent Road | The game grew from one designed in 1904 to criticise landlords. | Monopoly (game)
+mc 2 | How many tiles does each player usually hold on their rack in Scrabble? | 7; 6; 8; 9 | Playing all seven at once earns a 50-point bonus. | Scrabble
+mc 2 | How many cards are in a standard deck, without jokers? | 52; 54; 48; 50 | There are more ways to shuffle them than atoms on Earth. | Standard 52-card deck
+mc 2 | In poker, which hand is highest? | Straight flush; Four of a kind; Full house; Flush | The top version, from ten to ace, is a royal flush. | List of poker hands
+ord 2 | Order these poker hands | Pair; Three of a kind; Flush; Full house; Four of a kind | The rarer the hand, the higher it ranks. | List of poker hands | Weakest; Strongest
+mc 2 | In which modern board game do you trade sheep, wood and brick? | Catan; Carcassonne; Ticket to Ride; Pandemic | Klaus Teuber released it in Germany in 1995. | Catan
+mc 2 | What do the opposite faces of a normal die add up to? | 7; 6; 8; 9 | Archaeologists use this layout to help date dice. | Dice
+mc 3 | Which ancient game was found in the royal tombs of Ur? | The Royal Game of Ur; Senet; Backgammon; Mancala | A curator worked out its rules from a clay tablet. | Royal Game of Ur
+== Video games
+mc 1 | What is Mario's job in his early games? | Plumber; Chef; Doctor; Postman | He first appeared in Donkey Kong in 1981, as a carpenter called Jumpman. | Mario
+mc 1 | Which game lets you build with blocks and avoid Creepers? | Minecraft; Terraria; Roblox; Fortnite | The Creeper came from a mistake while modelling a pig. It is the best-selling video game. | Minecraft
+ord 2 | Put these games in order of release | Pong; Tetris; Doom; World of Warcraft; Fortnite | They run 1972, 1985, 1993, 2004 and 2017. | History of video games | Earliest; Latest
+mc 2 | In which country was Tetris created? | Soviet Union; Japan; United States; Finland | Alexey Pajitnov made it on a work computer in Moscow. | Tetris
+pair 2 | Match the hero to the series | Link=The Legend of Zelda; Master Chief=Halo; Geralt=The Witcher; Ezio=Assassin's Creed | Zelda is the princess, not the hero in green. | Video game
+mc 2 | How many Pokémon were in the original games? | 151; 100; 150; 200 | The 151st, Mew, was slipped in secretly at the last moment. | Pokémon
+odd 2 | Which one is not a Nintendo console? | Dreamcast; GameCube; Wii; Switch | Sega made the Dreamcast, its last console. | Dreamcast
+clue 2 | Name the game | Pac-Man; Space Invaders; Frogger; Donkey Kong | Its designer wanted to attract women to arcades / The hero's shape recalls a pizza with a slice missing / Level 256 is broken by a bug / Four ghosts chase you | The ghosts are Blinky, Pinky, Inky and Clyde, and each hunts differently. | Pac-Man
+== More play
+ord 2 | Order the chess pieces by usual value | Pawn; Bishop; Rook; Queen | They count 1, 3, 5 and 9 points. A knight is also worth 3. | Chess piece relative value | Lowest; Highest
+pair 2 | Match the game to its country of origin | Go=China; Shogi=Japan; Yutnori=Korea; Parcheesi=India | Go is at least 2,500 years old. | Board game
+sort 2 | Which company made the series? | Nintendo: Metroid, Animal Crossing, Splatoon / Sony: God of War, Gran Turismo, Uncharted | Nintendo and Sony once worked together on a console that was cancelled. | Video game publisher
+mc 1 | In rock paper scissors, what beats rock? | Paper; Scissors; Rock; Nothing | Studies find that many people open with rock. | Rock paper scissors
+mc 2 | What colour is the snooker ball worth seven points? | Black; Pink; Blue; Brown | The highest normal break is 147. | Snooker
+mc 2 | How many points does a player start with in a usual game of darts? | 501; 301; 1001; 180 | 180 is the best score with three darts. | Darts
+multi 2 | Which are tile or token games? | +Mahjong; +Dominoes; +Okey; -Bridge; -Whist; -Canasta | Okey is a Turkish relative of rummy, played with numbered tiles. | Tile-based game
+clue 2 | Name the game | Backgammon; Ludo; Mancala; Checkers | It is related to games nearly 5,000 years old / It uses two dice / Players race fifteen pieces home / In Türkiye it is called tavla | The doubling cube was added in New York in the 1920s. | Backgammon
+tf 2 | In standard chess, White always moves first. | T | White wins slightly more often, at about 54% of the points. | First-move advantage in chess
+sl 2 | How many spaces are on a standard Monopoly board? | 40; 20; 80; 1; spaces | Jail is the space where players end up most often. | Monopoly (game)

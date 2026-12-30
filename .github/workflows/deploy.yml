@@ -1,0 +1,23 @@
+name: Launch
+# Runs only when someone presses "Run workflow" on GitHub. Nothing goes live by itself.
+on: { workflow_dispatch: {} }
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  launch:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.page.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - uses: actions/cache@v4
+        with: { path: public/photos, key: "photos-${{ hashFiles('content/photos.psv') }}", restore-keys: photos- }
+      - run: node tools/fetch-photos.mjs
+      - run: npm test
+      - run: npm run build
+        env: { VITE_SUPABASE_URL: "${{ vars.SUPABASE_URL }}", VITE_SUPABASE_ANON_KEY: "${{ vars.SUPABASE_ANON_KEY }}" }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: page
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,148 @@
+# category|sub|prompt|difficulty|mode ; then rows: answer|file|explanation
+@art|Architecture|What is this building?|1|mc
+Eiffel Tower|Tour_Eiffel_Wikimedia_Commons_(cropped).jpg|Built for the 1889 World's Fair in Paris, it is about 330 metres tall today.
+Taj Mahal|Taj_Mahal_(Edited).jpeg|This marble tomb in Agra took about 20 years to complete.
+Colosseum|Colosseo_2020.jpg|Rome's arena held at least 50,000 spectators.
+Hagia Sophia|Hagia_Sophia_(228968325).jpeg|Finished in 537, it was the world's largest cathedral for nearly a thousand years.
+Parthenon|The_Parthenon_in_Athens.jpg|This temple of Athena was finished in 438 BC.
+Leaning Tower of Pisa|Italy_-_Pisa_-_Leaning_Tower.jpg|It began to lean during construction, because the ground on one side is soft.
+Sagrada Família|Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg|Building started in Barcelona in 1882.
+Burj Khalifa|Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg|At 828 metres it towers over Dubai.
+Saint Basil's Cathedral|Saint_Basil's_Cathedral_in_Moscow.jpg|Ivan the Terrible ordered it in the 1550s to mark the capture of Kazan.
+Hungarian Parliament Building|Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg|It opened in Budapest in 1902 and has 691 rooms.
+Neuschwanstein Castle|Schloss_Neuschwanstein_(45_mm).jpg|King Ludwig II of Bavaria lived in it for only 172 days.
+Florence Cathedral|Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg|Brunelleschi's dome is still the largest ever built in brick.
+Fallingwater|Fallingwater3.jpg|Frank Lloyd Wright set this house above a waterfall in Pennsylvania in the 1930s.
+Himeji Castle|Himeji_castle_in_may_2015.jpg|Japan's best-preserved castle is nicknamed the White Heron.
+Potala Palace|Potala.jpg|It was the winter home of the Dalai Lamas in Lhasa.
+Brandenburg Gate|Brandenburger_Tor_abends.jpg|For 28 years it stood just behind the Berlin Wall.
+@geography|Landmarks|In which country is this place?|2|country
+Jordan|Al_Deir_Petra.JPG|This is Petra, a Nabataean city carved into rose-coloured rock.
+Peru|Machu_Picchu,_2023_(012).jpg|Machu Picchu was built by the Inca around 1450 and abandoned about a century later.
+Cambodia|Angkor_Wat.jpg|Angkor Wat is the largest religious monument in the world and appears on the national flag.
+United Kingdom|Stonehenge2007_07_30.jpg|Some of Stonehenge's stones came from Wales, over 200 km away.
+Mexico|Chichen_Itza_3.jpg|At the equinoxes a snake of shadow slides down this pyramid at Chichen Itza.
+Japan|View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg|Mount Fuji last erupted in 1707.
+Brazil|Christ_the_Redeemer_-_Cristo_Redentor.jpg|Christ the Redeemer has looked over Rio de Janeiro since 1931.
+Chile|AhuTongariki.JPG|The moai stand on Easter Island, over 3,500 km from the Chilean mainland.
+Spain|Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg|The Alhambra in Granada was a Moorish palace and fortress.
+China|The_Great_Wall_of_China_at_Jinshanling-edit.jpg|The Great Wall is many walls, built over some 2,000 years.
+France|Mont-Saint-Michel_vu_du_ciel.jpg|Mont-Saint-Michel becomes an island at the highest tides.
+Indonesia|Pradaksina.jpg|Borobudur on Java is the world's largest Buddhist temple.
+Egypt|Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg|The temples of Abu Simbel were cut up and moved uphill in the 1960s to escape a new lake.
+Türkiye|Göbekli_Tepe,_Urfa.jpg|Göbekli Tepe is about 11,500 years old, far older than Stonehenge.
+Türkiye|Pamukkale,_Denizli_2026_68.jpg|Pamukkale means cotton castle. Hot springs left the white limestone terraces.
+Australia|ULURU.jpg|Uluru is sacred to the Anangu people. Climbing it has been banned since 2019.
+South Africa|Table_Mountain_DanieVDM.jpg|Table Mountain rises about 1,085 metres above Cape Town.
+Vietnam|Ha_Long_Bay_in_2019.jpg|Hạ Long Bay has about 1,600 limestone islands.
+United Kingdom|Causeway-code_poet-4.jpg|The Giant's Causeway in Northern Ireland is about 40,000 columns of cooled lava.
+Bolivia|Salar_Uyuni_au01.jpg|Salar de Uyuni is the largest salt flat in the world.
+United States|Golden_Gate_Bridge_as_seen_from_Battery_East.jpg|San Francisco's Golden Gate Bridge opened in 1937.
+@history|Artefacts|What is this object?|2|mc
+Rosetta Stone|Rosetta_Stone.JPG|One text in three scripts made it possible to read hieroglyphs.
+Mask of Tutankhamun|CairoEgMuseumTaaMaskMostlyPhotographed.jpg|It holds about 10 kg of gold and was found in 1925.
+Bust of Nefertiti|Nofretete_Neues_Museum.jpg|It was found in a sculptor's workshop at Amarna in 1912 and is now in Berlin.
+Terracotta Army|51714-Terracota-Army.jpg|Farmers digging a well found these soldiers of China's first emperor in 1974.
+Sutton Hoo helmet|Sutton_Hoo_helmet_2016.png|It was rebuilt from hundreds of fragments found in an Anglo-Saxon ship burial.
+Phaistos Disc|Phaistos_Disc_—_Side_A.jpg|Its stamped symbols from Bronze Age Crete have never been deciphered.
+Nebra sky disc|Nebra_disc_1.jpg|Made in Bronze Age Germany, it is one of the oldest known pictures of the night sky.
+Enigma machine|Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg|Germany used it for secret messages in the Second World War.
+Astrolabe|Khalili_Collection_Islamic_Art_sci_0430_back.jpg|Astronomers and sailors used it to tell the time and find their latitude.
+Sextant|Sextant.jpg|It measures the angle between the horizon and the Sun or a star.
+@nature|Identify the animal|What animal is this?|2|mc
+Red panda|Red_Panda_(24986761703).jpg|It is not closely related to the giant panda and has a family of its own.
+Axolotl|Axolotl_ganz.jpg|This Mexican salamander can regrow whole limbs.
+Pangolin|Eupholidota.jpg|It is the only mammal covered in scales and one of the most trafficked.
+Okapi|Saint-Aignan_(Loir-et-Cher)._Okapi.jpg|Despite the stripes, it is the giraffe's closest living relative.
+Capybara|Capybaracropped.jpg|It is the largest rodent in the world.
+Platypus|Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg|It lays eggs, and the male has venomous spurs.
+Quokka|Setonix_brachyurus_on_Rottnest_Island_1.jpg|This small wallaby lives mainly on Rottnest Island in Australia.
+Blue-footed booby|Blue-footed-booby.jpg|Females prefer males with brighter blue feet.
+Shoebill|Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg|It stands still for hours in African swamps, waiting for lungfish.
+Fennec fox|Fennec_Fox_Vulpes_zerda.jpg|Its huge ears shed heat in the Sahara.
+Malayan tapir|Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg|Its two-tone coat breaks up its outline at night.
+Aye-aye|Wild_aye_aye.jpg|This lemur taps on wood and hooks out grubs with a long thin finger.
+Southern cassowary|Southern_Cassowary_7071.jpg|Its dagger-like claw makes it one of the most dangerous birds.
+Komodo dragon|202306_Varanus_komodoensis.jpg|The largest living lizard has a venomous bite.
+Mantis shrimp|OdontodactylusScyllarus2.jpg|Its punch is so fast that it makes the water boil for an instant.
+Secretarybird|Secretary_bird_Mara_for_WC.jpg|This bird of prey kicks snakes to death.
+Snow leopard|Irbis4.JPG|It cannot roar, and it wraps its thick tail round itself for warmth.
+Caracal|Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg|Its name comes from the Turkish karakulak, black ear.
+Saiga antelope|Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg|Its strange nose filters dust and warms cold air on the steppe.
+Common wombat|Vombatus_ursinus_-Maria_Island_National_Park.jpg|It is the only animal known to produce cube-shaped droppings.
+Philippine tarsier|Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg|Each of its eyes is about as big as its brain.
+Gharial|Gharial_(Gavialis_gangeticus)_male.jpg|The knob on the male's snout is named after an Indian pot, the ghara.
+Leafy seadragon|Leafy_Seadragon_on_Kangaroo_Island.jpg|The leaves are only camouflage. Males carry the eggs.
+Atlantic puffin|Puffin_(Fratercula_arctica).jpg|Its bright beak fades to grey in winter.
+Proboscis monkey|Proboscis_Monkey_in_Borneo.jpg|It lives only on Borneo, and the male's nose amplifies his calls.
+Maned wolf|Lobo_Guará_andando.jpg|It is neither a wolf nor a fox, and much of its diet is fruit.
+Markhor|Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg|This wild goat with corkscrew horns is Pakistan's national animal.
+Kākāpō|Sirocco_full_length_portrait.jpg|The world's only flightless parrot has a population of only a few hundred.
+Numbat|Numbat,_Dryandra_Woodland,_Western_Australia.jpg|It eats up to 20,000 termites a day.
+Hoopoe|Israel._Eurasian_Hoopoe_(6497645007).jpg|It is named after its call and is Israel's national bird.
+@art|Name the painting|What is this painting called?|2|zoom
+Mona Lisa|Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg|Its theft in 1911 helped make it the most famous painting in the world.
+The Starry Night|VanGogh-starry_night_ballance1.jpg|Van Gogh painted the view from his asylum window in 1889.
+Girl with a Pearl Earring|1665_Girl_with_a_Pearl_Earring.jpg|Vermeer painted an imagined face, not a portrait of a known person.
+The Night Watch|La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg|Rembrandt's scene is really set in daylight. Old varnish made it dark.
+The Birth of Venus|Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg|Botticelli painted it in Florence in the 1480s.
+The Scream|Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg|Munch made four versions. The figure is covering its ears against a scream in nature.
+The Kiss|The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg|Klimt used real gold leaf.
+Las Meninas|Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg|Velázquez painted himself at work, and the king and queen in the mirror.
+The Great Wave off Kanagawa|Tsunami_by_hokusai_19th_century.jpg|Hokusai's print hides Mount Fuji under the wave.
+Wanderer above the Sea of Fog|Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg|Friedrich's figure became the emblem of Romanticism.
+The Garden of Earthly Delights|The_Garden_of_earthly_delights.jpg|Bosch's three panels run from Eden to Hell.
+Impression, Sunrise|Monet_-_Impression,_Sunrise.jpg|This view of Le Havre gave Impressionism its name.
+A Sunday on La Grande Jatte|A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg|Seurat spent two years building it from dots.
+Liberty Leading the People|La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg|Delacroix marks the revolution of July 1830, not that of 1789.
+The Arnolfini Portrait|The_Arnolfini_portrait_(1434).jpg|Van Eyck signed it on the wall and painted two visitors in the mirror.
+The School of Athens|"The_School_of_Athens"_by_Raffaello_Sanzio_da_Urbino.jpg|Raphael put Plato and Aristotle in the centre.
+The Third of May 1808|El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg|Goya shows Spaniards shot by Napoleon's troops.
+The Raft of the Medusa|JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg|Géricault interviewed survivors of the real shipwreck.
+The Hunters in the Snow|Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg|Bruegel painted it in 1565, during the Little Ice Age.
+The Tortoise Trainer|Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg|Osman Hamdi Bey also founded the Istanbul Archaeology Museums.
+The Fighting Temeraire|The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg|Turner shows an old warship towed away by a steam tug.
+The Sleeping Gypsy|La_Bohémienne_endormie.jpg|Henri Rousseau was a self-taught toll collector.
+The Ambassadors|Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg|The smear in front is a skull that appears when seen from the side.
+@food|Name the dish|What is this food?|2|mc
+Paella|01_Paella_Valenciana_original.jpg|The original from Valencia has chicken, rabbit and beans, not seafood.
+Baklava|Baklava(1).png|Layers of filo, nuts and syrup were served in the Ottoman palace.
+Khachapuri|Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg|Georgia's cheese-filled bread is used as an informal price index.
+Injera|Injera_with_eight_kinds_of_stew.jpg|This Ethiopian flatbread is made from fermented teff.
+Ceviche|Cebiche_de_corvina.JPG|Lime juice firms up the raw fish without heat.
+Pad thai|Phat_Thai_kung_Chang_Khien_street_stall.jpg|Thailand's government promoted it in the 1930s and 40s.
+Goulash|Gulyas080.jpg|In Hungary, gulyás is closer to a soup than a stew.
+Pierogi|Pierogi_z_masłem_-_2023.03.31.jpg|These Polish dumplings can be savoury or sweet.
+Shakshouka|Shakshuka_by_Calliopejen1.jpg|Eggs are poached in spiced tomato sauce across North Africa and the Middle East.
+Bibimbap|Dolsot-bibimbap.jpg|The Korean name means mixed rice.
+Lángos|Langos_Eger_Hungary.jpg|This Hungarian fried dough is usually eaten with sour cream and cheese.
+Poutine|Food_at_WIkimanian_2017_02.jpg|Fries, cheese curds and gravy come from rural Quebec in the 1950s.
+Durian|Durian_in_black.jpg|Many hotels in Southeast Asia ban it for its smell.
+Dragon fruit|Pitaya_cross_section_ed2.jpg|It grows on a cactus native to the Americas.
+Rambutan|Rambutan_white_background_alt.jpg|The name comes from the Malay word for hair.
+Romanesco broccoli|Romanesco_broccoli_(Brassica_oleracea).jpg|Its spirals follow Fibonacci numbers.
+Star fruit|Averrhoa_carambola_ARS_k5735-7.jpg|People with kidney disease should avoid it, because it can be toxic to them.
+@space|Identify the object|What is this?|2|mc
+Jupiter|Jupiter_OPAL_2024.png|The Great Red Spot is a storm wider than Earth.
+Pluto|Pluto_in_True_Color_-_High-Res.png|Its pale heart is a plain of frozen nitrogen.
+Crab Nebula|Crab_Nebula.jpg|It is the remains of a supernova that Chinese astronomers saw in 1054.
+Horsehead Nebula|Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg|It is a dark cloud of dust in Orion.
+Pillars of Creation|Eagle_nebula_pillars.jpg|New stars are forming in these columns in the Eagle Nebula.
+Andromeda Galaxy|M31-Andromede-16-09-2023-Hamois.jpg|It is about 2.5 million light-years away and visible to the naked eye.
+Io|Io_highest_resolution_natural_color.png|This moon of Jupiter is the most volcanic body in the solar system.
+Enceladus|PIA17202_-_Approaching_Enceladus.jpg|Saturn's icy moon sprays water from cracks at its south pole.
+Ring Nebula|Webb_captures_detailed_beauty_of_Ring_Nebula_(NIRCam_image)_(weic2320b).jpg|It is a dying star's shed outer layers.
+@music|Instruments|What instrument is this?|2|mc
+Theremin|Etherwave_Theremin_Kit.jpg|It is played without being touched.
+Didgeridoo|Australiandidgeridoos.jpg|Aboriginal Australians make it from tree trunks hollowed by termites.
+Sitar|Sitar,_late_19th_Century.jpg|Extra strings under the frets vibrate in sympathy.
+Oud|Ūd_MET_DP340079.jpg|The European lute descends from it, and so does the word.
+Balalaika|3_string_prim_balalaika.png|This Russian instrument has a triangular body and three strings.
+Hurdy-gurdy|Louvet_Drehleier.JPG|A hand-turned wheel rubs the strings like an endless bow.
+Bassoon|FoxBassoon.png|Its tube is about 2.5 metres long, folded in half.
+Erhu|Erhu_in_the_Mets.jpg|This Chinese fiddle has two strings with the bow between them.
+Kora|Kora_DSC_0355.JPG|West African griots play this 21-string harp-lute.
+Steelpan|Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg|It was invented in Trinidad from old oil drums.
+Harpsichord|ClavecinRuckers&Taskin.JPG|It plucks its strings, so it cannot play louder or softer by touch.
+Bağlama|Tamburasaz-Baglamasaz.jpg|This long-necked lute is at the heart of Turkish folk music.
+Koto|Japanese_Koto.jpg|This Japanese zither has 13 strings and movable bridges.

@@ -1,0 +1,43 @@
+== Anatomy
+tap 1 | Tap the liver | body:liver | It is the largest internal organ and can regrow from about a quarter of its size. | Liver
+tap 1 | Tap the heart | body:heart | It beats about 100,000 times a day. | Heart
+tap 2 | Tap a kidney | body:kidney | Your kidneys filter all your blood many times a day. | Kidney
+tap 2 | Tap the stomach | body:stomach | Its acid is strong enough to damage it, so it renews its lining every few days. | Stomach
+sl 1 | How many bones does an adult human have? | 206; 50; 400; 1; bones | Babies have around 270. Many fuse as they grow. | Human skeleton
+mc 1 | What is the largest organ of the body? | Skin; Liver; Brain; Lungs | An adult's skin covers about two square metres. | Skin
+mc 2 | Where is the smallest bone in the body? | Ear; Nose; Finger; Toe | The stapes is about 3 mm long and passes sound to the inner ear. | Stapes
+mc 2 | Which part of the eye controls how much light gets in? | Iris; Retina; Cornea; Lens | The iris is the coloured ring. It widens or narrows the pupil. | Iris (anatomy)
+pair 2 | Match the common name to the bone | Kneecap=Patella; Collarbone=Clavicle; Shin bone=Tibia; Shoulder blade=Scapula | The thigh bone, or femur, is the longest and strongest. | Human skeleton
+mc 2 | How many chambers does the human heart have? | Four; Two; Three; Six | Two atria receive blood and two ventricles pump it out. | Heart
+ord 3 | Follow food through the body | Mouth; Oesophagus; Stomach; Small intestine; Large intestine | Most nutrients are absorbed in the small intestine, which is about six metres long. | Human digestive system | First; Last
+mc 3 | Which gland controls most of the others? | Pituitary; Thyroid; Adrenal; Pancreas | It is the size of a pea and sits at the base of the brain. | Pituitary gland
+== How the body works
+mc 1 | What carries oxygen in the blood? | Red blood cells; White blood cells; Platelets; Plasma | They use haemoglobin, which contains iron and makes blood red. | Red blood cell
+mc 2 | Which blood type is the universal donor for red cells? | O negative; AB positive; A positive; B negative | O negative cells carry none of the A, B or RhD markers. | Blood type
+tf 1 | Humans use only 10% of their brains. | F | Scans show activity across the whole brain, even in sleep. | Ten percent of the brain myth
+mc 2 | Which hormone lowers blood sugar? | Insulin; Adrenaline; Cortisol; Glucagon | The pancreas releases it. Glucagon does the opposite. | Insulin
+sl 2 | How many teeth does a full adult set have, wisdom teeth included? | 32; 16; 60; 1; teeth | Children have 20 milk teeth. | Human tooth
+mc 3 | Which sense is processed largely without going through the thalamus first? | Smell; Sight; Hearing; Touch | That direct route may be why smells bring back memories so sharply. | Olfactory system
+== Diseases and discoveries
+mc 1 | Which disease did the first modern vaccine protect against? | Smallpox; Polio; Measles; Rabies | Edward Jenner tested it in 1796 using cowpox. Smallpox was declared eradicated in 1980. | Smallpox vaccine
+mc 2 | A lack of which vitamin causes scurvy? | Vitamin C; Vitamin A; Vitamin D; Vitamin B12 | In 1747 James Lind showed that citrus fruit cured sailors. | Scurvy
+mc 2 | Antibiotics work against which of these? | Bacteria; Viruses; Both equally; Neither | Colds and flu are caused by viruses, so antibiotics do not help. | Antibiotic
+pair 3 | Match the pioneer to the work | Florence Nightingale=Modern nursing; Louis Pasteur=Germ theory; Joseph Lister=Antiseptic surgery; Wilhelm Röntgen=X-rays | Röntgen's first X-ray image of a person showed his wife's hand. | History of medicine
+mc 2 | Which insect spreads malaria? | Anopheles mosquito; Tsetse fly; Aedes mosquito; Sandfly | Only females bite, because they need blood to make eggs. | Malaria
+mc 3 | What did John Snow trace to a water pump in London in 1854? | Cholera; Typhus; Plague; Smallpox | He mapped the deaths around Broad Street, a founding moment of epidemiology. | 1854 Broad Street cholera outbreak
+clue 2 | Name the discovery | Penicillin; Aspirin; Insulin; Quinine | It was found by chance / A mould made it / Alexander Fleming noticed it in 1928 / It was the first widely used antibiotic | It took Florey, Chain and wartime industry to turn it into a drug. | Penicillin
+== Nutrition
+mc 1 | Which nutrient is the body's main material for building muscle? | Protein; Fibre; Fat; Starch | Protein is made of amino acids, nine of which must come from food. | Protein (nutrient)
+odd 2 | Which one is not a mineral? | Vitamin D; Iron; Zinc; Calcium | Skin makes vitamin D in sunlight, and it helps you absorb calcium. | Vitamin D
+sort 2 | Which nutrient are these foods best known for? | Protein: Eggs, Lentils, Chicken / Carbohydrate: Rice, Pasta, Potatoes | Lentils contain plenty of both, but they stand out for protein among plants. | Nutrient
+== More anatomy
+tap 2 | Tap a lung | body:lung | The right lung has three lobes and the left only two, leaving room for the heart. | Lung
+tap 1 | Tap the brain | body:brain | It is about 2% of your weight but uses about 20% of your energy at rest. | Brain
+mc 2 | Which blood vessels carry blood away from the heart? | Arteries; Veins; Capillaries; Venules | Arteries have thick walls to stand the pressure. | Artery
+mc 2 | What joins muscle to bone? | Tendons; Ligaments; Cartilage; Nerves | Ligaments join bone to bone. | Tendon
+sort 2 | Bone or muscle? | Bone: Femur, Ulna, Sternum / Muscle: Biceps, Deltoid, Gluteus maximus | The gluteus maximus is the largest muscle in the body. | List of skeletal muscles of the human body
+ord 2 | Order these by the usual number in an adult body | Hearts; Kidneys; Fingers; Teeth; Bones | They number 1, 2, 10 (thumbs included), up to 32 and 206. | Human body | Fewest; Most
+mc 3 | What is the job of the hippocampus? | Forming new memories; Controlling breathing; Processing vision; Keeping balance | London taxi drivers who learned the city's streets were found to have larger ones at the back. | Hippocampus
+pair 3 | Match the organ to its medical adjective | Kidney=Renal; Liver=Hepatic; Lung=Pulmonary; Heart=Cardiac | So hepatitis is an inflammation of the liver. | Medical terminology
+tf 2 | Hair and nails keep growing after death. | F | The skin dries and pulls back, which only makes them look longer. | Nail (anatomy)
+sl 2 | What is the normal resting body temperature often quoted? | 37; 30; 45; 0.1; °C | Newer studies find the average is slightly lower, nearer 36.6 °C. | Human body temperature

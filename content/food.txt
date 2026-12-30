@@ -1,0 +1,30 @@
+== Cuisines
+pair 1 | Match the dish to the country | Sushi=Japan; Goulash=Hungary; Moussaka=Greece; Paella=Spain | Goulash takes its name from gulyás, a herdsman. | National dish
+pair 2 | Match the dish to the country | Pierogi=Poland; Pho=Vietnam; Feijoada=Brazil; Injera=Ethiopia | Injera is both the plate and the bread. | National dish
+mc 1 | Which spice gives paella and risotto alla milanese their yellow colour? | Saffron; Turmeric; Paprika; Cumin | It takes about 150 crocus flowers to make one gram. | Saffron
+mc 2 | What is the main ingredient of hummus? | Chickpeas; Lentils; White beans; Aubergine | The other key ingredient is tahini, a sesame paste. | Hummus
+mc 2 | What is kimchi usually made from? | Fermented cabbage; Pickled fish; Soy milk; Rice noodles | Korean families traditionally made it together in autumn and stored it in buried jars. | Kimchi
+mc 2 | Which spice, made from peppers from the Americas, defines Hungarian cooking? | Paprika; Saffron; Caraway; Sumac | Peppers only reached Hungary in the 1500s, probably through the Ottomans. | Paprika
+pin 2 | Where is Gaziantep, the city famous for baklava? | 37.07,37.38; Gaziantep, Türkiye | Its pistachio baklava was the first Turkish product with EU protected status. | Gaziantep
+mc 3 | Which country drinks the most coffee per person? | Finland; Italy; Brazil; Türkiye | Finns drink around 12 kg of coffee per person a year. | List of countries by coffee consumption per capita
+== Ingredients
+sort 2 | Where did these crops first grow? | The Americas: Tomatoes, Potatoes, Cocoa / Asia and Europe: Rice, Apples, Wheat | Italian food had no tomatoes before the 1500s. | Columbian exchange
+mc 1 | What are raisins made from? | Grapes; Plums; Dates; Figs | Prunes are the ones made from plums. | Raisin
+mc 1 | What is tofu made from? | Soybeans; Rice; Milk; Chickpeas | Soy milk is curdled and pressed, much like cheese. | Tofu
+odd 2 | Which one is not a type of pasta? | Pecorino; Orzo; Farfalle; Rigatoni | Pecorino is a hard cheese from sheep's milk. | Pecorino
+mc 2 | Which nut is used to make marzipan? | Almond; Walnut; Hazelnut; Pistachio | Lübeck in Germany is its most famous home. | Marzipan
+mc 2 | Which part of the plant is cinnamon? | Bark; Root; Seed; Flower | The bark curls into sticks as it dries. | Cinnamon
+mc 3 | What gives chillies their heat? | Capsaicin; Piperine; Allicin; Gingerol | It triggers the same nerves as real heat. Birds cannot feel it. | Capsaicin
+ord 3 | Order these by heat on the Scoville scale | Bell pepper; Jalapeño; Cayenne; Habanero; Carolina Reaper | A bell pepper scores zero. | Scoville scale | Mildest; Hottest
+mc 2 | Which cheese is traditionally used on a Neapolitan margherita pizza? | Mozzarella; Parmesan; Gorgonzola; Ricotta | Tomato, mozzarella and basil match the Italian flag. | Pizza Margherita
+== Techniques
+mc 2 | What does al dente mean? | Firm to the bite; Very soft; Fried; With garlic | It is Italian for to the tooth. | Al dente
+mc 2 | What makes bread dough rise? | Gas from yeast; Boiling water; Melting salt; Trapped steam only | Yeast eats sugar and gives off carbon dioxide, which gluten traps. | Yeast
+mc 3 | What is the browning reaction that gives toast and seared meat their flavour? | Maillard reaction; Caramelisation; Fermentation; Emulsification | It needs both sugars and amino acids. Caramelisation needs only sugar. | Maillard reaction
+pair 2 | Match the method to the description | Poaching=Gentle cooking in liquid; Sautéing=Quick frying in little fat; Blanching=Brief boil, then cold water; Braising=Slow cooking in a covered pot | Blanching keeps vegetables bright green. | Cooking
+sl 1 | At what temperature does water boil at sea level? | 100; 40; 200; 1; °C | It boils at about 71 °C on top of Everest, too cool for good tea. | Boiling point
+== Drinks
+mc 1 | Which drink is made from leaves of Camellia sinensis? | Tea; Coffee; Mate; Cocoa | Green, black and white tea all come from the same plant. | Tea
+mc 2 | What is the base spirit of a mojito? | Rum; Vodka; Gin; Tequila | It is Cuban: rum, lime, mint, sugar and soda. | Mojito
+mc 2 | Which wine region gave us Hungary's sweet Aszú? | Tokaj; Eger; Villány; Badacsony | A helpful mould dries the grapes and concentrates their sugar. | Tokaji
+clue 2 | Name the food | Chocolate; Coffee; Vanilla; Sugar | Its beans were once used as money / The Maya drank it bitter / The Swiss added powdered milk to it / Its tree's name means food of the gods | Theobroma cacao is Greek for food of the gods. | Chocolate

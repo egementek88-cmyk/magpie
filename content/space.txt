@@ -1,0 +1,30 @@
+== Planets
+tap 1 | Tap Mars | solar:mars | Mars looks red because its dust is rich in iron oxide, which is rust. | Mars
+tap 1 | Tap the largest planet | solar:jupiter | Jupiter has more than twice the mass of all the other planets combined. | Jupiter
+tap 2 | Tap the hottest planet | solar:venus | Venus beats Mercury because its thick carbon dioxide atmosphere traps heat, at about 465 °C. | Venus
+tap 2 | Tap Neptune | solar:neptune | Its position was predicted by maths before anyone saw it, in 1846. | Neptune
+ord 1 | Order the planets by distance from the Sun | Mercury; Venus; Earth; Mars; Jupiter | The asteroid belt lies between Mars and Jupiter. | Solar System | Nearest; Farthest
+ord 3 | Order these by diameter | Mercury; Mars; Venus; Neptune; Saturn | Jupiter's moon Ganymede is wider than Mercury. | Solar System | Smallest; Largest
+mc 2 | Which planet spins on its side, with a tilt of about 98 degrees? | Uranus; Neptune; Saturn; Venus | A giant collision early in its history may have tipped it over. | Uranus
+mc 2 | On which planet is a day longer than its year? | Venus; Mercury; Mars; Jupiter | Venus turns once in 243 Earth days but orbits the Sun in 225. | Venus
+pair 2 | Match the moon to its planet | Titan=Saturn; Europa=Jupiter; Phobos=Mars; Triton=Neptune | Titan has rivers and lakes, but of liquid methane. | Natural satellite
+sl 2 | How long does sunlight take to reach Earth, in minutes? | 8.3; 0; 60; 0.1; minutes | If the Sun vanished, we would not know for about eight minutes. | Sunlight
+odd 2 | Which one is not classed as a dwarf planet? | Titan; Pluto; Ceres; Eris | Titan is a moon of Saturn, though it is larger than Mercury. | Dwarf planet
+== Missions
+sl 1 | In what year did humans first walk on the Moon? | 1969; 1950; 2000; 1;  | Apollo 11 landed on 20 July 1969. Twelve people have walked there. | Apollo 11
+mc 1 | Who was the first human in space? | Yuri Gagarin; Neil Armstrong; Alan Shepard; John Glenn | He orbited Earth once on 12 April 1961 and landed by parachute, separately from his capsule. | Yuri Gagarin
+mc 2 | What was the name of the first artificial satellite? | Sputnik 1; Explorer 1; Vostok 1; Telstar | The Soviet Union launched it on 4 October 1957. It was the size of a beach ball. | Sputnik 1
+ord 2 | Put these space firsts in order | Sputnik 1; Gagarin in orbit; Apollo 11 landing; Voyager 1 launch; Hubble launch | They run 1957, 1961, 1969, 1977 and 1990. | Timeline of space exploration | Earliest; Latest
+pair 3 | Match the mission to its target | Cassini=Saturn; New Horizons=Pluto; Juno=Jupiter; Rosetta=A comet | Rosetta's lander Philae made the first soft landing on a comet in 2014. | Space probe
+mc 2 | Which spacecraft is the most distant human-made object? | Voyager 1; Voyager 2; Pioneer 10; New Horizons | It launched in 1977 and entered interstellar space in 2012. | Voyager 1
+pin 3 | Where is the Baikonur Cosmodrome? | 45.96,63.31; Baikonur, Kazakhstan | Both Sputnik and Gagarin launched from here. Russia still leases it. | Baikonur Cosmodrome
+== Stars and cosmology
+mc 1 | What galaxy do we live in? | The Milky Way; Andromeda; Triangulum; Sombrero | It holds at least 100 billion stars. | Milky Way
+mc 2 | Which is the closest star to the Sun? | Proxima Centauri; Sirius; Alpha Centauri A; Betelgeuse | It is about 4.2 light-years away and has at least one planet. | Proxima Centauri
+ord 2 | Order these star colours by temperature | Red; Orange; Yellow; White; Blue | The same happens with heated metal: red-hot is cooler than white-hot. | Stellar classification | Coolest; Hottest
+sl 2 | How old is the universe, in billions of years? | 13.8; 0; 30; 0.1; billion years | The best estimate comes from the afterglow of the Big Bang. | Age of the universe
+mc 3 | What evidence did Penzias and Wilson find by accident in 1964? | Cosmic microwave background; Gravitational waves; The first pulsar; Dark energy | They first blamed the hiss on pigeon droppings in the antenna. | Cosmic microwave background
+mc 2 | A light-year is a measure of what? | Distance; Time; Brightness; Speed | It is about 9.5 trillion kilometres. | Light-year
+mc 3 | What will the Sun most likely end up as? | White dwarf; Neutron star; Black hole; Red supergiant | It has too little mass to explode as a supernova. | White dwarf
+tf 2 | Sound cannot travel through empty space. | T | Sound needs matter to vibrate, and space has almost none. | Sound
+clue 3 | Name the object | A black hole; A pulsar; A quasar; A comet | John Michell imagined one in 1783 / It bends light around itself / The first image of one was released in 2019 / Nothing that crosses its horizon escapes | The first image showed the giant one in galaxy M87. | Black hole

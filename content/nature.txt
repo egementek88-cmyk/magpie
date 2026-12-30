@@ -1,0 +1,30 @@
+== Animals
+mc 1 | What is the largest animal ever known to have lived? | Blue whale; African elephant; Argentinosaurus; Megalodon | It can reach about 30 metres, longer than any dinosaur known from a complete skeleton. | Blue whale
+mc 1 | How many hearts does an octopus have? | Three; One; Two; Five | Two pump blood through the gills and one through the body. The blood is blue. | Octopus
+sort 1 | Mammal or not? | Mammal: Dolphin, Bat, Platypus / Not a mammal: Penguin, Shark, Salamander | The platypus lays eggs but feeds its young on milk, so it counts as a mammal. | Mammal
+mc 2 | What is a group of lions called? | Pride; Pack; Colony; Gaggle | Lions are the only cats that live in permanent social groups. | Lion
+ord 2 | Order these animals by top speed | Giant tortoise; Human; Brown bear; Ostrich; Cheetah | A cheetah nears 100 km/h, but only for a few hundred metres. | Fastest animals | Slowest; Fastest
+odd 2 | Which one is not a marsupial? | Beaver; Koala; Wombat; Opossum | Marsupials raise their young in a pouch. Opossums do so in the Americas. | Marsupial
+mc 2 | Which bird can fly backwards? | Hummingbird; Swift; Kingfisher; Albatross | It rotates its wings in a figure of eight up to 80 times a second. | Hummingbird
+mc 3 | Which animal has the longest known gestation among land mammals? | African elephant; Giraffe; Rhinoceros; Camel | Elephants are pregnant for about 22 months. | African bush elephant
+tf 1 | Bats are blind. | F | Many see quite well. Most small bats use echolocation as well. | Bat
+sl 3 | A 2016 study estimated the age of one very old Greenland shark. How many years? | 392; 0; 600; 1; years | The estimate was 392 years, give or take 120. No other animal with a backbone is known to live so long. | Greenland shark
+pair 2 | Match the animal to its young | Kangaroo=Joey; Swan=Cygnet; Hare=Leveret; Goat=Kid | Hares are born furry and open-eyed, unlike rabbits. | List of animal names
+clue 2 | Name the animal | Giraffe; Okapi; Camel; Gerenuk | It sleeps less than most mammals / Its tongue is bluish-black / Its neck has seven bones, like yours / It is the tallest living animal | An adult male can reach about 5.5 metres. | Giraffe
+== Dinosaurs and fossils
+mc 1 | What probably ended the age of the non-bird dinosaurs? | An asteroid impact; An ice age; A disease; Sea level fall | The crater at Chicxulub in Mexico is about 180 km wide and 66 million years old. | Cretaceous–Paleogene extinction event
+ord 2 | Put these periods in order | Cambrian; Devonian; Triassic; Jurassic; Cretaceous | Tyrannosaurus lived closer in time to us than to Stegosaurus. | Geologic time scale | Earliest; Latest
+pin 3 | Where is the Chicxulub crater? | 21.3,-89.5; Yucatán, Mexico | Most of it lies hidden under rock and sea. | Chicxulub crater
+mc 2 | Which living group are the direct descendants of dinosaurs? | Birds; Crocodiles; Lizards; Turtles | Crocodiles are cousins. Birds are dinosaurs in the strict sense. | Origin of birds
+== Plants and fungi
+mc 1 | What is the tallest living tree species? | Coast redwood; Giant sequoia; Douglas fir; Mountain ash | One called Hyperion stands about 116 metres tall in California. | Sequoia sempervirens
+mc 2 | Botanically, which of these is a berry? | Banana; Strawberry; Raspberry; Cherry | A berry forms from one ovary with seeds inside the flesh. Strawberries do not. | Berry (botany)
+mc 2 | What carries out most of a mushroom's life underground? | Mycelium; Roots; Bulbs; Rhizoids | The mushroom is only the fruit. A fungus in Oregon spans nearly 10 km². | Mycelium
+tf 2 | Fungi are more closely related to animals than to plants. | T | Fungi cannot make their own food, and their cell walls contain chitin, as insect shells do. | Fungus
+== Ecosystems and oceans
+mc 2 | Which ocean trench is the deepest? | Mariana Trench; Tonga Trench; Java Trench; Puerto Rico Trench | Challenger Deep is nearly 11 km down, deeper than Everest is high. | Mariana Trench
+pin 2 | Where is the Great Barrier Reef? | -18.3,147.7; Off Queensland, Australia | It is the largest coral reef system in the world, about 2,300 km long. | Great Barrier Reef
+mc 1 | Corals are which kind of living thing? | Animals; Plants; Algae; Minerals | Tiny polyps build the reef. Algae living inside them supply most of their food. | Coral
+odd 2 | Which one does not live in the Arctic? | Emperor penguin; Polar bear; Arctic fox; Walrus | Penguins and polar bears never meet in the wild. | Emperor penguin
+multi 3 | Which of these are keystone species? | +Sea otter; +Beaver; +Grey wolf; -Pigeon; -Brown rat; -House sparrow | A keystone species shapes its whole habitat. Without otters, urchins strip kelp forests bare. | Keystone species
+mc 2 | What is the belt of conifer forest just south of the Arctic tundra called? | Taiga; Savanna; Steppe; Chaparral | Taiga, or boreal forest, is the largest land biome. North of it the tundra has no trees. | Taiga

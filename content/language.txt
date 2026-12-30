@@ -1,0 +1,38 @@
+== Authors and classics
+mc 1 | Who wrote Romeo and Juliet? | William Shakespeare; Christopher Marlowe; Ben Jonson; John Milton | He adapted it from an older Italian story in the 1590s. | Romeo and Juliet
+pair 1 | Match the author to the book | Jane Austen=Pride and Prejudice; Herman Melville=Moby-Dick; Mary Shelley=Frankenstein; Bram Stoker=Dracula | Mary Shelley began Frankenstein at 18, during a ghost story contest. | English literature
+mc 2 | Which novel opens with a man waking up as a giant insect? | The Metamorphosis; The Trial; Nausea; The Stranger | Franz Kafka published it in German in 1915. | The Metamorphosis
+mc 2 | Who wrote One Hundred Years of Solitude? | Gabriel García Márquez; Jorge Luis Borges; Isabel Allende; Mario Vargas Llosa | It follows the Buendía family in the invented town of Macondo. | One Hundred Years of Solitude
+mc 2 | Which Russian novelist wrote Crime and Punishment? | Fyodor Dostoevsky; Leo Tolstoy; Anton Chekhov; Ivan Turgenev | He had once faced a firing squad and was reprieved at the last minute. | Crime and Punishment
+mc 2 | Which Turkish novelist won the Nobel Prize in Literature in 2006? | Orhan Pamuk; Yaşar Kemal; Elif Şafak; Sabahattin Ali | His novels include My Name Is Red and Snow. | Orhan Pamuk
+ord 3 | Put these works in order of writing | Epic of Gilgamesh; The Odyssey; The Divine Comedy; Don Quixote; Frankenstein | Gilgamesh was written in Mesopotamia more than 1,000 years before Homer. | History of literature | Earliest; Latest
+clue 2 | Name the novel | Nineteen Eighty-Four; Brave New World; Fahrenheit 451; Animal Farm | It was published in 1949 / Its hero works at a ministry that rewrites the past / It gave us the word doublethink / Big Brother is watching | George Orwell finished it on a remote Scottish island while seriously ill. | Nineteen Eighty-Four
+mc 3 | Which work is often called the first modern novel? | Don Quixote; Robinson Crusoe; Candide; Gulliver's Travels | Cervantes published it in two parts, in 1605 and 1615. | Don Quixote
+sort 3 | Which Russian giant wrote it? | Leo Tolstoy: War and Peace, Anna Karenina, The Death of Ivan Ilyich / Fyodor Dostoevsky: The Idiot, Demons, The Brothers Karamazov | They were contemporaries who never met. | Russian literature
+tf 2 | In Mary Shelley's novel, Frankenstein is the name of the monster. | F | Victor Frankenstein is the scientist. His creature has no name. | Frankenstein
+== World languages
+mc 1 | Which language has the most native speakers? | Mandarin Chinese; English; Spanish; Hindi | English leads only when second-language speakers are counted. | List of languages by number of native speakers
+odd 2 | Which one is not a Romance language? | German; Romanian; Portuguese; Catalan | Romance languages grew out of Latin. German is Germanic, like English. | Romance languages
+mc 2 | Hungarian is related to which of these languages? | Finnish; Czech; German; Romanian | Both are Uralic, unlike nearly all their neighbours. | Uralic languages
+pair 2 | Match the greeting to the language | Merhaba=Turkish; Szia=Hungarian; Konnichiwa=Japanese; Jambo=Swahili | Jambo is mostly used with visitors. Swahili speakers often say Habari. | Greeting
+mc 2 | How many letters are in the modern Turkish alphabet? | 29; 26; 31; 24 | The Latin-based alphabet replaced Arabic script in 1928. It has no Q, W or X. | Turkish alphabet
+mc 3 | Which language is a family of its own, unrelated to any other? | Basque; Welsh; Maltese; Albanian | Basque was in Europe before the Indo-European languages arrived. | Basque language
+mc 2 | Which script is written from right to left? | Arabic; Greek; Devanagari; Cyrillic | Hebrew is too. Numbers inside Arabic text still run left to right. | Arabic script
+mc 3 | Which writing system was designed on purpose by a king's scholars in the 1440s? | Hangul; Hiragana; Thai script; Cyrillic | King Sejong wanted ordinary Koreans to be able to read. | Hangul
+== Words and origins
+mc 2 | Which language gave English the word yoghurt? | Turkish; Greek; Bulgarian; Persian | It comes from yoğurmak, to knead or thicken. | Yogurt
+pair 3 | Match the English word to its source language | Robot=Czech; Algebra=Arabic; Tsunami=Japanese; Coach=Hungarian | Coach comes from Kocs, a Hungarian village known for its carts. | Loanword
+mc 2 | What is a word that reads the same backwards called? | Palindrome; Anagram; Acronym; Oxymoron | Level, kayak and the Turkish kabak are examples. | Palindrome
+mc 2 | Which of these is an oxymoron? | Deafening silence; As busy as a bee; Time is money; Tick-tock | An oxymoron joins two opposites. The others are a simile, a metaphor and onomatopoeia. | Oxymoron
+mc 3 | What does the suffix -ology mean? | Study of; Fear of; Love of; Rule by | It comes from the Greek logos. The other three are -phobia, -philia and -cracy. | -logy
+== More books and words
+pair 2 | Match the detective to the author | Sherlock Holmes=Arthur Conan Doyle; Hercule Poirot=Agatha Christie; Maigret=Georges Simenon; Philip Marlowe=Raymond Chandler | Conan Doyle killed Holmes off, and readers made him bring him back. | Detective fiction
+odd 2 | Which one was not written by Shakespeare? | Doctor Faustus; Hamlet; Othello; The Tempest | Doctor Faustus is by Christopher Marlowe. | Doctor Faustus (play)
+sort 2 | Which alphabet does the language use today? | Latin: Turkish, Vietnamese, Polish / Cyrillic: Bulgarian, Ukrainian, Serbian | Serbian is written in both, though Cyrillic is the official script. | Cyrillic script
+ord 2 | Order the Harry Potter books | Philosopher's Stone; Chamber of Secrets; Prisoner of Azkaban; Goblet of Fire; Order of the Phoenix | Twelve publishers turned the first one down. | Harry Potter | First; Last
+mc 2 | What is a haiku's classic pattern of syllables? | 5-7-5; 7-5-7; 4-4-4; 8-6-8 | Japanese counts a slightly different sound unit, called on. | Haiku
+mc 2 | Which language is spoken by most people in Brazil? | Portuguese; Spanish; French; Italian | Brazil has about twenty times as many speakers as Portugal. | Portuguese language
+clue 2 | Name the author | Franz Kafka; Thomas Mann; Hermann Hesse; Stefan Zweig | He worked at an insurance institute / He lived in Prague but wrote in German / He asked a friend to burn his work / His name became an adjective for nightmarish bureaucracy | Max Brod ignored the request and published The Trial. | Franz Kafka
+mc 3 | What does the Greek root "chronos" mean? | Time; Colour; Body; Sound | Chronological and synchronise both come from it. | Chronos
+multi 2 | Which of these words came into English from Arabic? | +Coffee; +Sugar; +Zero; -Window; -Ballet; -Sauna | Window is Old Norse for wind eye, and sauna is Finnish. | List of English words of Arabic origin
+tf 2 | English is the official language of the USA by a law passed in the 1700s. | F | There was no such law. A presidential order named it official only in 2025. | Languages of the United States

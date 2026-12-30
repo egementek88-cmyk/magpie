@@ -1,0 +1,38 @@
+== World religions
+pair 1 | Match the holy book to the religion | Quran=Islam; Torah=Judaism; Vedas=Hinduism; Guru Granth Sahib=Sikhism | Sikhs treat the Guru Granth Sahib as a living teacher. | Religious text
+ord 3 | Order these by when they emerged | Judaism; Buddhism; Christianity; Islam; Sikhism | Sikhism began in Punjab around 1500. | History of religion | Earliest; Latest
+mc 1 | In which month do Muslims fast from dawn to sunset? | Ramadan; Muharram; Shawwal; Rajab | The lunar calendar moves it about 11 days earlier each year. | Ramadan
+mc 1 | In which city was Muhammad born? | Mecca; Medina; Jerusalem; Damascus | His move to Medina in 622 starts the Islamic calendar. | Mecca
+mc 2 | What is the Buddhist state of release from suffering and rebirth called? | Nirvana; Karma; Dharma; Samsara | Samsara is the cycle it frees you from. | Nirvana (Buddhism)
+mc 2 | Which festival of lights do Hindus celebrate in autumn? | Diwali; Holi; Vesak; Navaratri | Holi is the spring festival of colours. | Diwali
+mc 2 | What is the Jewish day of rest called? | Shabbat; Pesach; Purim; Hanukkah | It runs from Friday evening to Saturday evening. | Shabbat
+pin 2 | Where is Jerusalem? | 31.78,35.22; Jerusalem | The city is holy to Judaism, Christianity and Islam. | Jerusalem
+sl 3 | In what year did the Great Schism divide the Catholic and Orthodox churches? | 1054; 300; 1600; 1;  | The break was gradual, but 1054 is the traditional date. | East–West Schism
+mc 3 | What do Zoroastrians call their supreme god? | Ahura Mazda; Mithra; Marduk; Baal | Zoroastrianism was the main faith of Persia before Islam. | Ahura Mazda
+== Greek and Roman myths
+pair 1 | Match the Greek god to the domain | Poseidon=Sea; Athena=Wisdom; Ares=War; Hermes=Travellers and messages | Athens is named after Athena. | Twelve Olympians
+pair 2 | Match the Greek god to the Roman name | Zeus=Jupiter; Aphrodite=Venus; Hera=Juno; Hades=Pluto | Most planets carry the Roman names. | Roman mythology
+mc 2 | Who flew too close to the Sun? | Icarus; Daedalus; Perseus; Phaethon | His father Daedalus built the wings and survived. | Icarus
+mc 2 | How many labours did Heracles perform? | 12; 7; 10; 9 | The first was killing the Nemean lion, whose skin he then wore. | Labours of Hercules
+clue 2 | Name the figure | Medusa; Circe; Scylla; Arachne | Her sisters were immortal but she was not / Pegasus sprang from her neck / Perseus used his shield as a mirror to beat her / Her gaze turned people to stone | Her head ended up on Athena's shield. | Medusa
+mc 3 | What was Sisyphus condemned to do for ever? | Roll a boulder uphill; Hold up the sky; Fill a leaking jar; Reach for fruit | Atlas held up the sky, and Tantalus reached for the fruit. | Sisyphus
+== Norse, Egyptian and Turkic myths
+mc 1 | What is the name of Thor's hammer? | Mjölnir; Gungnir; Gram; Excalibur | Gungnir is Odin's spear. | Mjölnir
+mc 2 | What is Ragnarök? | The battle that ends the world; A hall for dead warriors; A giant serpent; The world tree | Afterwards a green new world rises from the sea. | Ragnarök
+sort 2 | Norse or Egyptian? | Norse: Odin, Loki, Freyja / Egyptian: Osiris, Anubis, Isis | Friday is named after Frigg, or possibly Freyja, and Wednesday after Odin (Woden). | Mythology
+mc 2 | Which Egyptian god has the head of a jackal? | Anubis; Horus; Thoth; Sobek | He guided the dead and watched over the weighing of the heart. | Anubis
+mc 2 | Which animal guides the ancestors in the Turkic Ergenekon legend? | A grey wolf; An eagle; A horse; A deer | The wolf Asena is also said to be a mother of the Turks. | Ergenekon
+mc 3 | Who is the sky god of ancient Turkic and Mongol belief? | Tengri; Erlik; Umay; Ülgen | Erlik rules the underworld and Umay protects mothers and children. | Tengri
+mc 3 | In Hungarian legend, which creature led Hunor and Magor to new lands? | A wondrous stag; A white horse; A golden eagle; A bear | Chasing the stag, the brothers became ancestors of the Huns and the Magyars. | Hunor and Magor
+== More myths and beliefs
+clue 2 | Name the hero | Odysseus; Achilles; Jason; Theseus | He pretended to be mad to avoid a war / He blinded a Cyclops / He had himself tied to a mast / It took him ten years to sail home to Ithaca | Homer tells the story in the Odyssey. | Odysseus
+pin 2 | Where is Mount Olympus? | 40.09,22.36; Mount Olympus, Greece | It is Greece's highest mountain, at 2,917 metres. | Mount Olympus
+pin 3 | Where is Varanasi, Hinduism's holiest city? | 25.32,82.99; Varanasi, India | Pilgrims bathe in the Ganges here. | Varanasi
+mc 2 | What are the Five Pillars a part of? | Islam; Buddhism; Judaism; Sikhism | They are faith, prayer, charity, fasting and pilgrimage. | Five Pillars of Islam
+sort 2 | Greek or Norse? | Greek: Apollo, Hera, Hephaestus / Norse: Baldr, Heimdall, Tyr | Tuesday is named after Tyr. | Mythology
+mc 2 | Which mythical animal is reborn from its own ashes? | Phoenix; Griffin; Basilisk; Chimera | The Simurgh of Persian and Turkic tales is sometimes compared with it. | Phoenix (mythology)
+mc 2 | Who taught the Four Noble Truths? | The Buddha; Confucius; Zoroaster; Guru Nanak | They begin with the fact of suffering and end with a path out of it. | Four Noble Truths
+mc 2 | Where did Achilles have his one weak spot? | His heel; His eye; His heart; His hand | Homer never mentions it. The story appears in later writers. | Achilles
+pair 3 | Match the epic to its culture | Ramayana=India; Kalevala=Finland; Shahnameh=Persia; Book of Dede Korkut=Oghuz Turks | The Kalevala helped shape Finland's national identity. | Epic poetry
+tf 2 | The pope is the head of state of a country. | T | Vatican City, at about half a square kilometre, is the smallest country. | Vatican City
+mc 3 | Which Mesopotamian goddess ruled love and war? | Ishtar; Tiamat; Ereshkigal; Ninhursag | The Sumerians called her Inanna. Babylon's blue gate was named after her. | Inanna

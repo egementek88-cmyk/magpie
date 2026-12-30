@@ -1,0 +1,25 @@
+== Rivers and mountains
+mc 1 | What is the highest mountain above sea level? | Mount Everest; K2; Kilimanjaro; Aconcagua | Measured from base to top, Hawaii's Mauna Kea is taller, but most of it is under the sea. | Mount Everest
+ord 2 | Order these peaks by height | Mont Blanc; Mount Ararat; Kilimanjaro; Denali; Aconcagua | They rise about 4,806, 5,137, 5,895, 6,190 and 6,961 metres. | List of highest mountains | Lowest; Highest
+mc 2 | Which river flows through the most countries? | Danube; Nile; Rhine; Mekong | It touches ten countries and passes four capitals: Vienna, Bratislava, Budapest and Belgrade. | Danube
+pair 2 | Match the river to the city | Thames=London; Tiber=Rome; Danube=Budapest; Spree=Berlin | Most old cities grew beside a river for water, trade and defence. | River
+pin 2 | Where is Mount Kilimanjaro? | -3.07,37.35; Kilimanjaro, Tanzania | It is a dormant volcano and Africa's highest point. | Mount Kilimanjaro
+pin 2 | Where is Victoria Falls? | -17.92,25.86; Zambia and Zimbabwe border | A local name, Mosi-oa-Tunya, means the smoke that thunders. | Victoria Falls
+pin 2 | Drop a pin on Cape Horn | -55.98,-67.27; Cape Horn, Chile | Ships rounded it to reach the Pacific until the Panama Canal opened in 1914. | Cape Horn
+pin 1 | Drop a pin on the Strait of Gibraltar | 35.97,-5.5; Strait of Gibraltar | Only about 14 km separate Europe and Africa here. | Strait of Gibraltar
+pin 3 | Where is Lake Baikal? | 53.5,108.0; Lake Baikal, Russia | It is the deepest lake and holds about a fifth of the world's unfrozen fresh water. | Lake Baikal
+pin 2 | Where is the Panama Canal? | 9.08,-79.68; Panama Canal | It saves ships about 13,000 km between New York and San Francisco. | Panama Canal
+pin 2 | Where is the Suez Canal? | 30.5,32.35; Suez Canal, Egypt | A single stuck ship blocked it for six days in 2021. | Suez Canal
+mc 2 | Which is the largest hot desert? | Sahara; Gobi; Kalahari; Arabian | Antarctica is the largest desert of any kind. | Sahara
+odd 2 | Which sea is not connected to the ocean at all? | Caspian Sea; Black Sea; Baltic Sea; Red Sea | The Caspian is an inland sea, about 28 metres below sea level. | Caspian Sea
+sl 2 | How high is Mount Everest, to the nearest metre? | 8849; 5000; 12000; 1; m | China and Nepal agreed on 8,848.86 metres in 2020. | Mount Everest
+== Countries and borders
+mc 2 | Which two continents does Istanbul span? | Europe and Asia; Europe and Africa; Asia and Africa; Asia and Oceania | The Bosphorus strait divides them. | Istanbul
+mc 2 | Which country has the most natural lakes? | Canada; Finland; Russia; Sweden | It has more lake area than any other country. | List of lakes of Canada
+mc 2 | Which country has the most time zones, counting its overseas territories? | France; Russia; United States; China | It has 12. China uses only one, despite its width. | Time zone
+mc 3 | Which two countries are doubly landlocked, surrounded only by landlocked countries? | Liechtenstein and Uzbekistan; Austria and Mongolia; Laos and Chad; Bolivia and Nepal | You must cross at least two borders to reach a coast. | Landlocked country
+tf 2 | Africa is the only continent crossed by both tropics and the equator. | T | It sits almost evenly either side of the equator. | Africa
+multi 2 | Which countries does the equator pass through? | +Ecuador; +Kenya; +Indonesia; -Peru; -Nigeria; -India | It crosses 13 countries, though in a few it touches only their waters. | Equator
+sort 2 | Which continent are these countries in? | Africa: Benin, Malawi, Eritrea / Asia: Bhutan, Laos, Brunei | Eritrea became independent from Ethiopia in 1993. | List of countries by continent
+clue 2 | Name the country | Iceland; Ireland; Norway; Greenland | It has no army / Most of its electricity comes from water and heat underground / Its parliament dates from 930 / Its capital is Reykjavík | It sits where the American and Eurasian plates pull apart. | Iceland
+clue 3 | Name the country | Mongolia; Kazakhstan; Nepal; Bhutan | It has more horses than people / It is the most sparsely populated country / It lies between Russia and China / Its capital is Ulaanbaatar | Its winters are so cold that Ulaanbaatar is the coldest capital. | Mongolia
