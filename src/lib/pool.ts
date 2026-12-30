@@ -52,5 +52,37 @@ export function pickRound(n: number, prog: ProgressMap, f: { cats?: string[]; su
 }
 export const dueNow = (prog: ProgressMap) => Object.entries(prog).filter(([id, p]) => p.due <= Date.now() && map.has(id) && usable(map.get(id)!)).sort((a, b) => a[1].box - b[1].box || a[1].due - b[1].due).map(([id]) => map.get(id)!)
 export const catTotals = () => { const m: Record<string, number> = Object.fromEntries(CATS.map(c => [c.id, 0])); allQ().forEach(q => m[q.c]++); return m }
-export const sourceUrl = (s: string) => s.startsWith('w:') ? 'https://en.wikipedia.org/w/index.php?title=Special:Search&go=Go&search=' + encodeURIComponent(s.slice(2)) : s
-export const sourceName = (s: string) => s.startsWith('w:') ? 'Wikipedia: ' + s.slice(2) : new URL(s).hostname.replace('www.', '')
+
+/** Independent data that some questions were compared with. The builder repeats the comparisons it can make. */
+export const CHECKS: Record<string, [string, string]> = {
+  cia: ['CIA World Factbook data', 'https://github.com/factbook/factbook.json'],
+  nasa: ['NASA Planetary Fact Sheet', 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/'],
+  oscars: ['Academy Awards data', 'https://github.com/DLu/oscar_data'],
+  worldcup: ['Fjelstul World Cup Database', 'https://github.com/jfjelstul/worldcup'],
+  wordnet: ['Princeton WordNet', 'https://wordnet.princeton.edu/'],
+  trwordnet: ['Turkish WordNet', 'https://github.com/StarlangSoftware/TurkishWordNet-Js'],
+  elements: ['Periodic table data', 'https://github.com/sjf8203/periodic-table-data'],
+  naturalearth: ['Natural Earth map data', 'https://www.naturalearthdata.com/'],
+  flags: ['flag-icons', 'https://github.com/lipis/flag-icons'],
+}
+/** Reference works for reading more. These are searches, not proof that the question was checked there. */
+const LOOKUP: Record<string, [string, string]> = {
+  space: ['NASA', 'https://www.nasa.gov/?search='], body: ['MedlinePlus', 'https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query='],
+  maths: ['Wolfram MathWorld', 'https://mathworld.wolfram.com/search/?query='], philosophy: ['Stanford Encyclopedia of Philosophy', 'https://plato.stanford.edu/search/searcher.py?query='],
+  english: ['Merriam-Webster', 'https://www.merriam-webster.com/dictionary/'], turkish: ['Türk Dil Kurumu', 'https://sozluk.gov.tr/kelime/'],
+}
+const isWiki = (s: string) => /^w:|wikipedia\.org|wikimedia\.org/.test(s), host = (s: string) => { try { return new URL(s).hostname.replace('www.', '') } catch { return s } }
+export interface Ref { kind: 'checked' | 'given' | 'look'; name: string; url: string }
+/** Where to read on: what the question was checked with first, then a reference work, then Wikipedia. */
+export function refsOf(q: Question): Ref[] {
+  const out: Ref[] = [], s = q.src ?? '', pack = !q.byName && q.id !== 'draft'
+  if (q.chk && CHECKS[q.chk]) out.push({ kind: 'checked', name: CHECKS[q.chk][0], url: CHECKS[q.chk][1] })
+  if (s && !isWiki(s)) out.push({ kind: pack ? 'checked' : 'given', name: host(s), url: s })
+  if (!pack) return out
+  const term = (s.startsWith('w:') ? s.slice(2).replace(/ \(.*\)$/, '') : q.g === 'photo' ? q.o![0] : '').trim(); if (!term) return out
+  const [name, url] = LOOKUP[q.c] ?? ['Britannica', 'https://www.britannica.com/search?query=']; out.push({ kind: 'look', name, url: url + encodeURIComponent(term) })
+  if (q.c !== 'english' && q.c !== 'turkish') out.push({ kind: 'look', name: 'Wikipedia', url: 'https://en.wikipedia.org/w/index.php?title=Special:Search&go=Go&search=' + encodeURIComponent(s.startsWith('w:') ? s.slice(2) : term) })
+  return out
+}
+/** Photos need a visible credit. */
+export const photoCredit = (q: Question) => q.v?.includes('photo:') && !q.v.includes('data:') ? q.src : undefined

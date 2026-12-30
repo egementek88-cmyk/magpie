@@ -129,11 +129,14 @@ create or replace function q_kind(j jsonb) returns text language sql immutable a
   select case when j->>'t' in ('pin', 'country') or v ~ '^(hl|route)' then 'map' when v like 'audio%' then 'sound' when v <> '' or j->>'t' = 'tap' or j->'o'->>0 like 'flag:%' then 'pictures' when j->>'t' in ('mc', 'odd', 'tf') then 'quick' else 'puzzles' end
   from (select replace(coalesce(j->>'v', ''), 'reveal:', '') v) x $$;
 create or replace function pool_since(p_at timestamptz) returns jsonb language plpgsql stable security definer set search_path = public as $$
-begin perform me(); return jsonb_build_object('at', now(), 'rows', coalesce((select jsonb_agg(jsonb_build_object('id', q.id, 'status', q.status, 'data', q.data || jsonb_build_object('by', q.author, 'byName', p.name))) from questions q left join profiles p on p.id = q.author where q.updated_at > p_at - interval '1 minute' and ((q.origin = 'app' and q.status <> 'pending') or (q.origin = 'pack' and q.status = 'rejected'))), '[]')); end $$;
+begin perform me(); return jsonb_build_object('at', now(), 'rows', coalesce((select jsonb_agg(jsonb_build_object('id', q.id, 'status', q.status, 'data', q.data || jsonb_build_object('by', q.author, 'byName', p.name))) from questions q left join profiles p on p.id = q.author where q.updated_at > p_at - interval '1 minute' and ((q.origin = 'app' and q.status <> 'pending') or (q.origin = 'pack' and (q.status = 'rejected' or q.updated_at > q.created_at)))), '[]')); end $$;
 create or replace function pool_import(p_items jsonb) returns int language plpgsql security definer set search_path = public as $$
 begin perform admin_only();
   insert into questions (id, cat, d, kind, data, origin, status) select j->>'id', j->>'c', (j->>'d')::int, q_kind(j), j, 'pack', 'approved' from jsonb_array_elements(p_items) j
-    on conflict (id) do update set data = excluded.data, cat = excluded.cat, d = excluded.d, kind = excluded.kind where questions.origin = 'pack' and questions.data <> excluded.data;
+    on conflict (id) do update set data = excluded.data, cat = excluded.cat, d = excluded.d, kind = excluded.kind,
+      status = case when questions.note = 'No longer in the pack' then 'approved' else questions.status end, note = nullif(questions.note, 'No longer in the pack'),
+      updated_at = case when questions.note = 'No longer in the pack' then now() else questions.updated_at end -- a question can come back from the reserve
+      where questions.origin = 'pack' and (questions.data <> excluded.data or questions.note = 'No longer in the pack');
   return jsonb_array_length(p_items); end $$;
 create or replace function pool_imported(p_ids text[], p_version bigint) returns void language plpgsql security definer set search_path = public as $$
 begin perform admin_only(); update questions set status = 'rejected', note = 'No longer in the pack', updated_at = now() where origin = 'pack' and status = 'approved' and not (id = any (p_ids)); update config set value = p_version::text where key = 'pack_version'; end $$;

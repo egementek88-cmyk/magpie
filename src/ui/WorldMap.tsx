@@ -3,6 +3,7 @@ import { geoArea, geoCentroid, geoDistance, geoMercator, geoNaturalEarth1, geoPa
 import { feature } from 'topojson-client'
 import type { Feature, MultiPolygon, Polygon } from 'geojson'
 import world from '../data/world.json'
+import names from '../data/names.json'
 import { Icon } from './Objects'
 import { ROUTES } from './routes'
 import { t } from '../lib/i18n'
@@ -26,6 +27,24 @@ const boundsOf = (ids: string[]) => {
   return [Math.min(...b.map(x => x[0][0])), Math.min(...b.map(x => x[0][1])), Math.max(...b.map(x => x[1][0])), Math.max(...b.map(x => x[1][1]))]
 }
 
+/** Where a country's name fits best: the middle of the widest stretch of its mainland, in map units. */
+let spots: { name: string; x: number; y: number; w: number }[] | null = null
+function labels() {
+  if (spots) return spots
+  spots = []
+  for (const f of feats) {
+    const name = (names as Record<string, string>)[String(f.id)]; if (!name) continue
+    const m = mainland(f), raw = m.coordinates[0], over = raw.some((c, i) => i > 0 && Math.abs(c[0] - raw[i - 1][0]) > 300), ring = raw.map(c => proj([over && c[0] < 0 ? 180 : c[0], c[1]])!) /* Russia reaches past the edge of the map */, b = path.bounds(m as any), h = b[1][1] - b[0][1]; let best = { x: 0, y: 0, w: 0, v: -1 }
+    for (let i = 1; i < 24; i++) {
+      const y = b[0][1] + h * i / 24, xs: number[] = []
+      for (let j = 0; j + 1 < ring.length; j++) { const [p, q] = [ring[j], ring[j + 1]]; if ((p[1] > y) !== (q[1] > y) && Math.abs(p[0] - q[0]) < 200) xs.push(p[0] + (y - p[1]) / (q[1] - p[1]) * (q[0] - p[0])) }
+      xs.sort((a, b) => a - b); for (let j = 0; j + 1 < xs.length; j += 2) { const w = xs[j + 1] - xs[j], v = w * (1 - Math.abs(i / 24 - .5)); if (v > best.v) best = { x: (xs[j] + xs[j + 1]) / 2, y, w, v } }
+    }
+    if (best.v > 0) spots.push({ name, x: best.x, y: best.y, w: best.w })
+  }
+  return spots.sort((a, b) => b.w - a.w)
+}
+
 export interface MapProps {
   mode?: 'view' | 'pin' | 'country'
   hl?: string[]; route?: string
@@ -33,6 +52,8 @@ export interface MapProps {
   picked?: string | null; correct?: string | null
   onPin?: (p: [number, number]) => void; onCountry?: (cc: string) => void
   label: string
+  /** Country names. Leave them off while the names themselves are the question. */
+  names?: boolean
 }
 export function WorldMap(m: MapProps) {
   const cv = useRef<HTMLCanvasElement>(null), box = useRef<HTMLDivElement>(null)
@@ -51,6 +72,18 @@ export function WorldMap(m: MapProps) {
     for (const { id, p: d } of list) {
       g.fillStyle = id === p.correct ? '#2FB37C' : id === p.picked && p.correct ? '#E0403A' : id === p.picked ? '#FFC83D' : p.hl?.includes(id) ? '#FFC83D' : '#D5EBE4'
       g.fill(d); g.stroke(d)
+    }
+    if (p.names) { // widest countries first; a name is skipped when it would not fit or would touch another
+      const r = 1 / s.k, room = 1.3 + Math.max(0, s.k - 2) * .16, put: number[][] = []
+      for (const ll of [p.pin, p.answer]) if (ll) { const q = proj([ll[1], ll[0]])!, X = q[0] * s.k + s.x, Y = q[1] * s.k + s.y; put.push([X - 13, Y - 36, X + 13, Y + 2]); if (ll === p.answer && p.answerLabel) { g.font = `700 ${14 * r}px "Atkinson Hyperlegible Next Variable", sans-serif`; const w = g.measureText(p.answerLabel).width * s.k / 2 + 4, cx = Math.min(Math.max(X, 8 + w), s.w - 8 - w); put.push([cx - w, Y, cx + w, Y + 26]) } }
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'
+      for (const c of labels()) {
+        const X = c.x * s.k + s.x, Y = c.y * s.k + s.y; if (X < -60 || X > s.w + 60 || Y < -10 || Y > s.h + 10) continue
+        const px = Math.max(10.5, Math.min(15, c.w * s.k / c.name.length * 1.5)); g.font = `650 ${px * r}px "Atkinson Hyperlegible Next Variable", sans-serif`; const w = g.measureText(c.name).width * s.k; if (w > c.w * s.k * room) continue
+        const b = [X - w / 2 - 3, Y - px * .6, X + w / 2 + 3, Y + px * .6]; if (put.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue; put.push(b)
+        g.lineWidth = 3 * r; g.strokeStyle = '#ffffffc0'; g.strokeText(c.name, c.x, c.y); g.fillStyle = '#0F2350'; g.fillText(c.name, c.x, c.y)
+      }
+      g.textBaseline = 'alphabetic'
     }
     const at = (ll: [number, number]) => proj([ll[1], ll[0]])!
     if (p.route) {
@@ -73,7 +106,8 @@ export function WorldMap(m: MapProps) {
   }
   const home = () => {
     const s = st.current, p = props.current; s.min = Math.min(s.w / W, s.h / H) * .98
-    if (p.hl?.length) { const b = boundsOf(p.hl), w = b[2] - b[0], h = b[3] - b[1], g = p.hl.length > 1 ? .15 : .9; fit([b[0] - w * g, b[1] - h * g, b[2] + w * g, b[3] + h * g], 10, 7, true) }
+    if (p.hl?.length) { const near = p.hl.filter(id => { const x = boundsOf([id]); return x[2] - x[0] < W * .4 }), b = boundsOf(near.length > 1 ? near : p.hl) // a giant such as Russia should not push everything else out of sight
+      const w = b[2] - b[0], h = b[3] - b[1], g = p.hl.length > 1 ? .15 : .9; fit([b[0] - w * g, b[1] - h * g, b[2] + w * g, b[3] + h * g], 10, 7, true) }
     else if (p.route) { const b = path.bounds({ type: 'LineString', coordinates: ROUTES[p.route].map(([a, c]) => [c, a]) } as any); fit([b[0][0], b[0][1], b[1][0], b[1][1]], 34, 7, true) }
     else { s.k = Math.max(s.h / H, s.w / W); s.x = s.w / 2 - 520 * s.k; s.y = (s.h - H * s.k) / 2; clamp(); draw() }
   }

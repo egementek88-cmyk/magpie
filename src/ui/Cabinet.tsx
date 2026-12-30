@@ -3,7 +3,7 @@ import { CATS } from '../lib/cats'
 import { catTotals, getQ, poolVersion } from '../lib/pool'
 import { credit } from '../lib/srs'
 import type { ProgressMap } from '../lib/types'
-import { Obj } from './Objects'
+import { Bird, Obj } from './Objects'
 import { t } from '../lib/i18n'
 
 export function useLevels(prog: ProgressMap) {
@@ -13,7 +13,8 @@ export function useLevels(prog: ProgressMap) {
 export const pct = (l: number) => l > 0 ? Math.max(1, Math.round(l * 100)) : 0
 /** Early progress is made visible: the object fills faster at the start than the number does. */
 export const fillOf = (l: number) => l <= 0 ? 0 : Math.min(1, .08 + .92 * Math.sqrt(l))
-export function Cabinet({ levels, onPick }: { levels: Record<string, number>; onPick?: (id: string) => void }) {
+export function Cabinet({ levels, onPick, onSurprise }: { levels: Record<string, number>; onPick?: (id: string) => void; onSurprise?: () => void }) {
   return <div className="cabinet">{CATS.map(c => { const l = levels[c.id] ?? 0, inner = <><Obj id={c.id} level={fillOf(l)} /><span>{t(c.name)}</span><b aria-label={t('{n} percent learned', { n: pct(l) })}>{pct(l)}%</b></>
-    return onPick ? <button key={c.id} className={c.dark ? 'dark' : ''} style={{ background: c.color }} onClick={() => onPick(c.id)}>{inner}</button> : <div key={c.id} className={c.dark ? 'dark' : ''} style={{ background: c.color }}>{inner}</div> })}</div>
+    return onPick ? <button key={c.id} className={c.dark ? 'dark' : ''} style={{ background: c.color }} onClick={() => onPick(c.id)}>{inner}</button> : <div key={c.id} className={c.dark ? 'dark' : ''} style={{ background: c.color }}>{inner}</div> })}
+    {onSurprise ? <button className="surprise" onClick={onSurprise}><Bird /><span>{t('Surprise me')}</span></button> : <div className="surprise"><Bird /></div>}</div>
 }

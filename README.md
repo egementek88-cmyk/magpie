@@ -1,6 +1,6 @@
 # Magpie
 
-Trivia for a group of friends, made for iPhone as a Home Screen web app. 21 categories, 12 kinds of question, a daily ten, spaced review, a leaderboard and live lobbies.
+Trivia for a group of friends, made for iPhone as a Home Screen web app. 23 categories, 12 kinds of question, a daily ten, spaced review, a leaderboard and live lobbies.
 
 ## Run it
 
@@ -27,11 +27,15 @@ On iPhone: open the link in Safari, tap Share, then **Add to Home Screen**.
 
 Written questions live in `content/*.txt`, one per line:
 
-    mc 2 | Question? | right; wrong; wrong; wrong | explanation | Wikipedia title or https://source
+    mc 2 | Question? | right; wrong; wrong; wrong | short explanation ++ longer one | topic or https://source
 
 `mc` choice, `odd` odd one out, `tf` true or false (`T` or `F`), `ord` in order (add `| First label; Last label`), `pair` a=b; c=d, `sort` two groups, `multi` +right; -wrong, `sl` answer; min; max; step; unit, `pin` lat,lng; name, `clue` answers then four clues, `tap` scene:part. The number is the difficulty, 1 to 3. End a line with `| x=2027-12-31` to let it expire.
 
+The text after ` ++ ` appears when a player taps **Look into it**, and every question needs one. A web address as the source, or `| k=cia` (see `CHECKS` in `src/lib/pool.ts`), shows as "Checked with", so use them only for sources you really compared. A plain topic becomes a "Read more" link to a reference work.
+
 Run `npm run content` after editing. Flags, capitals, borders, maps and constellations are generated from open data in `tools/build-content.mjs`. Friends can also add questions inside the app; the admin approves them.
+
+Every category is held to about 60 questions. Extra flags, capitals, borders and pictures wait in reserve: raise `TARGET` in the builder to release them. The build stops if capitals, borders, areas, currencies or elements disagree with the data in `content/reference`; accepted differences are listed in `accepted.txt`.
 
 Changing the wording of a prompt or answer gives the question a new id, so players meet it as new. Fixing an explanation does not.
 
@@ -49,4 +53,4 @@ Interface text goes through `t()` in `src/lib/i18n.ts`, with English as the key.
 
 ## Credits
 
-Maps: Natural Earth. Flags: flag-icons (MIT). Cities: GeoNames through all-the-cities. Countries: world-countries (ODbL). Stars: d3-celestial (BSD). Fonts: Caprasimo and Atkinson Hyperlegible Next (OFL). Photos: Wikimedia Commons, credited on each question.
+Maps: Natural Earth. Flags: flag-icons (MIT). Cities: GeoNames through all-the-cities. Countries: world-countries (ODbL). Stars: d3-celestial (BSD). Checks: CIA World Factbook data (public domain), periodic-table-data (MIT). Fonts: Caprasimo and Atkinson Hyperlegible Next (OFL). Photos: Wikimedia Commons, credited on each question.

@@ -28,8 +28,8 @@ export function Visual({ v, shown }: { v: string; shown: boolean }) {
   if (kind === 'flag') return <div className="vis flagbox"><img src={flagUrl(arg)} alt={t('A flag')} style={{ filter: st < 4 ? `blur(${[26, 17, 10, 5][st]}px)` : 'none' }} />{reveal && !shown && <Steps st={st} />}</div>
   if (kind === 'photo') return <div className="vis photobox"><img src={photoUrl(arg)} alt={t('Photo for this question')} style={{ transform: st < 4 ? `scale(${[5.5, 3.8, 2.6, 1.7][st]})` : 'none' }} />{reveal && !shown && <Steps st={st} />}</div>
   if (kind === 'shape') return <div className="vis"><Silhouette cc={arg} /></div>
-  if (kind === 'hl') return <WorldMap label={t('Map with highlighted countries')} hl={arg.split('+')} />
-  if (kind === 'route') return <WorldMap label={t('Map with a route from the white dot to the red dot')} route={arg} />
+  if (kind === 'hl') return <WorldMap label={t('Map with highlighted countries')} hl={arg.split('+')} names={shown || arg.includes('+')} />
+  if (kind === 'route') return <WorldMap label={t('Map with a route from the white dot to the red dot')} route={arg} names />
   if (kind === 'const') { const L = (cons as any)[arg] as number[][][], dots = [...new Map(L.flat().map(p => [p.join(), p])).values()]
     return <div className="vis"><svg viewBox="0 0 100 100" className="constellation" role="img" aria-label={t('Star pattern')}>{L.map((l, i) => <polyline key={i} points={l.map(p => p.join(',')).join(' ')} />)}{dots.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r={1.3 + (i * 7 % 5) * .22} />)}</svg></div> }
   if (kind === 'elem') { const [sym, n] = arg.split(':'); return <div className="vis"><div className="element"><small>{n}</small><b>{sym}</b></div></div> }

@@ -17,7 +17,9 @@ export interface Question {
   k?: string[]              // clues
   label?: string            // name of a pinned place
   v?: string                // visual or audio, e.g. "flag:TR", "reveal:photo:x.jpg", "audio:morse:SOS"
-  ex: string                // explanation
+  ex: string                // short explanation, shown at once
+  m?: string                // longer explanation, behind "Look into it"
+  chk?: string              // independent data this question was compared with, see CHECKS in pool.ts
   src?: string              // "w:Title" for Wikipedia or a URL
   x?: string                // expires on this date
   by?: string               // author id for questions made in the app

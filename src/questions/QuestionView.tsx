@@ -97,13 +97,13 @@ function Slide({ q, shown, answered, response, onAnswer }: BP) {
 }
 function Pin({ q, shown, answered, response, onAnswer }: BP) {
   const [p, setP] = useState<[number, number] | null>(null), mine = answered ? response : p
-  return <><WorldMap mode={answered || shown ? 'view' : 'pin'} label={t('World map. Tap to drop a pin.')} pin={mine} onPin={x => { fx('tap'); setP(x) }} answer={shown ? q.a : null} answerLabel={q.label} />
+  return <><WorldMap mode={answered || shown ? 'view' : 'pin'} label={t('World map. Tap to drop a pin.')} pin={mine} onPin={x => { fx('tap'); setP(x) }} answer={shown ? q.a : null} answerLabel={q.label} names />
     {!answered && !shown && <Check on={!!p} go={() => onAnswer(p)}>{p ? t('Check') : t('Tap the map to drop a pin')}</Check>}</>
 }
 export const pinDistance = (q: Question, r: any) => r ? Math.round(distanceKm(r, q.a)) : null
 function Country({ q, shown, answered, response, onAnswer }: BP) {
   const [p, setP] = useState<string | null>(null)
-  return <><WorldMap mode={answered || shown ? 'view' : 'country'} label={t('World map. Tap a country.')} picked={answered ? response : p} onCountry={x => { fx('tap'); setP(x) }} correct={shown ? q.a : null} />
+  return <><WorldMap mode={answered || shown ? 'view' : 'country'} label={t('World map. Tap a country.')} picked={answered ? response : p} onCountry={x => { fx('tap'); setP(x) }} correct={shown ? q.a : null} names={shown} />
     {!answered && !shown && <Check on={!!p} go={() => onAnswer(p)}>{p ? t('Check') : t('Tap a country')}</Check>}</>
 }
 function Tap({ q, shown, answered, response, onAnswer }: BP) {

@@ -28,7 +28,7 @@ export function Home() {
       <button className="due" disabled={!due} onClick={() => go({ n: 'quiz', qs: dueNow(prog).slice(0, 12), mode: 'review', title: t('Review'), color: '#D6A8EC' })}><h2>{t('Review')}</h2><p>{due ? plural(due, '{n} question is due', '{n} questions are due') : t('Nothing due. Missed questions return tomorrow.')}</p></button>
     </section>
     <h2 className="sect">{t('Your cabinet')}<small>{t('Objects fill in as you learn')}</small></h2>
-    <Cabinet levels={levels} onPick={id => go({ n: 'cat', id })} />
+    <Cabinet levels={levels} onPick={id => go({ n: 'cat', id })} onSurprise={() => { const c = CATS[Math.floor(Math.random() * CATS.length)]; playRound({ cats: [c.id], n: 10, title: t(c.name), color: c.color }) }} />
   </main>
 }
 

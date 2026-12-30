@@ -1,0 +1,9 @@
+area France: # the Factbook adds the overseas regions
+area Pakistan: # the Factbook leaves out Pakistani Kashmir
+area Morocco: # the Factbook adds Western Sahara
+area Serbia: # the Factbook leaves out Kosovo
+area Comoros: # the Factbook adds Mayotte or leaves it out
+currency Poland: # plural form
+currency Romania: # plural form
+capital San Marino: # same city
+element Cs # spelling

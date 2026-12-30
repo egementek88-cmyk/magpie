@@ -1,148 +1,148 @@
 # category|sub|prompt|difficulty|mode ; then rows: answer|file|explanation
 @art|Architecture|What is this building?|1|mc
-Eiffel Tower|Tour_Eiffel_Wikimedia_Commons_(cropped).jpg|Built for the 1889 World's Fair in Paris, it is about 330 metres tall today.
+Eiffel Tower|Tour_Eiffel_Wikimedia_Commons_(cropped).jpg|Built for the 1889 World's Fair in Paris, it is about 330 metres tall today.|It was meant to stand for 20 years and was saved because it was useful for radio. Its iron weighs about 7,300 tonnes, less than the air inside a cylinder drawn around it. It grows by up to 15 cm on hot days.
 Taj Mahal|Taj_Mahal_(Edited).jpeg|This marble tomb in Agra took about 20 years to complete.
-Colosseum|Colosseo_2020.jpg|Rome's arena held at least 50,000 spectators.
-Hagia Sophia|Hagia_Sophia_(228968325).jpeg|Finished in 537, it was the world's largest cathedral for nearly a thousand years.
-Parthenon|The_Parthenon_in_Athens.jpg|This temple of Athena was finished in 438 BC.
-Leaning Tower of Pisa|Italy_-_Pisa_-_Leaning_Tower.jpg|It began to lean during construction, because the ground on one side is soft.
-Sagrada Família|Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg|Building started in Barcelona in 1882.
+Colosseum|Colosseo_2020.jpg|Rome's arena held at least 50,000 spectators.|It opened in AD 80 with 100 days of games. Numbered arches got the crowd in and out within minutes, a layout stadiums still copy. A canvas roof worked by sailors gave shade. Much of its stone was later taken for palaces and churches.
+Hagia Sophia|Hagia_Sophia_(228968325).jpeg|Finished in 537, it was the world's largest cathedral for nearly a thousand years.|Built under the emperor Justinian, it has been a cathedral, a mosque, a museum from 1934 and a mosque again since 2020. The dome seems to float because 40 windows ring its base. Earthquakes brought part of it down several times, and the architect Sinan added supports.
+Parthenon|The_Parthenon_in_Athens.jpg|This temple of Athena was finished in 438 BC.|Its lines are gently curved so that they look straight to the eye. It was nearly whole until 1687, when gunpowder stored inside by the Ottomans was hit by a Venetian shell. About half of the surviving sculptures are in London, and Greece wants them back.
+Leaning Tower of Pisa|Italy_-_Pisa_-_Leaning_Tower.jpg|It began to lean during construction, because the ground on one side is soft.|Work stopped twice because of wars, which gave the soft ground time to settle and probably saved it. Engineers reduced the lean by about 40 cm around the year 2000 by taking soil from the high side. It should now be stable for centuries.
+Sagrada Família|Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg|Building started in Barcelona in 1882.|Gaudí worked on it for 43 years and is buried in the crypt. The columns inside branch like trees. It is paid for only by gifts and visitors. The towers of the Evangelists are finished, and the central one was topped in 2026.
 Burj Khalifa|Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg|At 828 metres it towers over Dubai.
 Saint Basil's Cathedral|Saint_Basil's_Cathedral_in_Moscow.jpg|Ivan the Terrible ordered it in the 1550s to mark the capture of Kazan.
-Hungarian Parliament Building|Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg|It opened in Budapest in 1902 and has 691 rooms.
-Neuschwanstein Castle|Schloss_Neuschwanstein_(45_mm).jpg|King Ludwig II of Bavaria lived in it for only 172 days.
+Hungarian Parliament Building|Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg|It opened in Budapest in 1902 and has 691 rooms.|It was planned for the 1,000th anniversary of Hungary and has 365 towers, one for each day. About 40 kg of gold was used to decorate it. The holy crown of Hungary, with its famously bent cross, is kept under the dome.
+Neuschwanstein Castle|Schloss_Neuschwanstein_(45_mm).jpg|King Ludwig II of Bavaria lived in it for only 172 days.|It looks medieval but dates from 1869 on and had running water, central heating and a telephone. Ludwig was a fan of Wagner's operas, and the rooms show scenes from them. He was declared insane in 1886 and found dead in a lake days later.
 Florence Cathedral|Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg|Brunelleschi's dome is still the largest ever built in brick.
 Fallingwater|Fallingwater3.jpg|Frank Lloyd Wright set this house above a waterfall in Pennsylvania in the 1930s.
 Himeji Castle|Himeji_castle_in_may_2015.jpg|Japan's best-preserved castle is nicknamed the White Heron.
 Potala Palace|Potala.jpg|It was the winter home of the Dalai Lamas in Lhasa.
 Brandenburg Gate|Brandenburger_Tor_abends.jpg|For 28 years it stood just behind the Berlin Wall.
 @geography|Landmarks|In which country is this place?|2|country
-Jordan|Al_Deir_Petra.JPG|This is Petra, a Nabataean city carved into rose-coloured rock.
-Peru|Machu_Picchu,_2023_(012).jpg|Machu Picchu was built by the Inca around 1450 and abandoned about a century later.
-Cambodia|Angkor_Wat.jpg|Angkor Wat is the largest religious monument in the world and appears on the national flag.
-United Kingdom|Stonehenge2007_07_30.jpg|Some of Stonehenge's stones came from Wales, over 200 km away.
-Mexico|Chichen_Itza_3.jpg|At the equinoxes a snake of shadow slides down this pyramid at Chichen Itza.
-Japan|View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg|Mount Fuji last erupted in 1707.
-Brazil|Christ_the_Redeemer_-_Cristo_Redentor.jpg|Christ the Redeemer has looked over Rio de Janeiro since 1931.
-Chile|AhuTongariki.JPG|The moai stand on Easter Island, over 3,500 km from the Chilean mainland.
+Jordan|Al_Deir_Petra.JPG|This is Petra, a Nabataean city carved into rose-coloured rock.|The Nabataeans grew rich on incense caravans and were masters at storing water in the desert. Their capital was forgotten in Europe until Johann Ludwig Burckhardt reached it in disguise in 1812. Only a small part has been dug up.
+Peru|Machu_Picchu,_2023_(012).jpg|Machu Picchu was built by the Inca around 1450 and abandoned about a century later.|It was probably a country estate for the ruler Pachacuti. The stones fit so well without mortar that earthquakes hardly move them. The Spanish never found it. Local farmers guided the American Hiram Bingham there in 1911.
+Cambodia|Angkor_Wat.jpg|Angkor Wat is the largest religious monument in the world and appears on the national flag.|It was built in the 1100s for the Hindu god Vishnu and became Buddhist later. Laser scans from the air have shown that a city of perhaps 700,000 people or more lay around it. Its towers stand for the peaks of the mythical Mount Meru.
+United Kingdom|Stonehenge2007_07_30.jpg|Some of Stonehenge's stones came from Wales, over 200 km away.|It was built in stages from about 3000 BC. The large stones line up with sunrise in midsummer and sunset in midwinter. One stone was traced in 2024 to northern Scotland, some 700 km away. Druids came much later and did not build it.
+Mexico|Chichen_Itza_3.jpg|At the equinoxes a snake of shadow slides down this pyramid at Chichen Itza.|The pyramid has 365 steps in all, one for each day. Clap your hands in front of it, and the echo sounds like the call of the quetzal bird. The Maya calculated the path of Venus with an error of hours over centuries.
+Japan|View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg|Mount Fuji last erupted in 1707.|It is an active volcano of 3,776 metres, about 100 km from Tokyo. Women were not allowed to climb it until 1872. Over 200,000 people now do so each summer, many by night to see the sunrise from the top.
+Brazil|Christ_the_Redeemer_-_Cristo_Redentor.jpg|Christ the Redeemer has looked over Rio de Janeiro since 1931.|The statue is 30 metres high and stands on Mount Corcovado. It is covered in thousands of small soapstone tiles, on whose backs volunteers wrote messages. Lightning hits it several times a year and has broken off part of a thumb.
+Chile|AhuTongariki.JPG|The moai stand on Easter Island, over 3,500 km from the Chilean mainland.|There are nearly 1,000 of them, carved by Polynesian settlers, and they show ancestors. Most look inland, over the villages. Experiments suggest that the figures could be walked upright with ropes. Their bodies often go on below the ground.
 Spain|Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg|The Alhambra in Granada was a Moorish palace and fortress.
-China|The_Great_Wall_of_China_at_Jinshanling-edit.jpg|The Great Wall is many walls, built over some 2,000 years.
-France|Mont-Saint-Michel_vu_du_ciel.jpg|Mont-Saint-Michel becomes an island at the highest tides.
-Indonesia|Pradaksina.jpg|Borobudur on Java is the world's largest Buddhist temple.
-Egypt|Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg|The temples of Abu Simbel were cut up and moved uphill in the 1960s to escape a new lake.
-Türkiye|Göbekli_Tepe,_Urfa.jpg|Göbekli Tepe is about 11,500 years old, far older than Stonehenge.
-Türkiye|Pamukkale,_Denizli_2026_68.jpg|Pamukkale means cotton castle. Hot springs left the white limestone terraces.
-Australia|ULURU.jpg|Uluru is sacred to the Anangu people. Climbing it has been banned since 2019.
-South Africa|Table_Mountain_DanieVDM.jpg|Table Mountain rises about 1,085 metres above Cape Town.
+China|The_Great_Wall_of_China_at_Jinshanling-edit.jpg|The Great Wall is many walls, built over some 2,000 years.|Most of what visitors see dates from the Ming dynasty. Sticky rice was mixed into the mortar and made it very strong. Smoke and fire signals could cross hundreds of kilometres in hours. It never fully kept invaders out.
+France|Mont-Saint-Michel_vu_du_ciel.jpg|Mont-Saint-Michel becomes an island at the highest tides.|The abbey was begun after a bishop dreamed of the Archangel Michael in 708. The tides here are among the highest in Europe and come in fast. English armies never took it in the Hundred Years' War, and it later served as a prison.
+Indonesia|Pradaksina.jpg|Borobudur on Java is the world's largest Buddhist temple.|It was built around the year 800 from two million blocks of stone. Pilgrims walk upwards through nine levels, past reliefs that tell the life of the Buddha. Ash and jungle covered it for centuries. UNESCO took it apart and rebuilt it in the 1970s.
+Egypt|Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg|The temples of Abu Simbel were cut up and moved uphill in the 1960s to escape a new lake.|Ramesses II had himself carved four times, each figure 20 metres high. Twice a year the Sun reaches the back wall and lights up the statues there. Saving the temples from the Aswan dam led to the idea of World Heritage.
+Türkiye|Göbekli_Tepe,_Urfa.jpg|Göbekli Tepe is about 11,500 years old, far older than Stonehenge.|People who still lived by hunting raised its T-shaped pillars, some over five metres high, carved with foxes, snakes and birds. This turned an old idea round: perhaps large gatherings came before farming. Only a small part has been dug up.
+Türkiye|Pamukkale,_Denizli_2026_68.jpg|Pamukkale means cotton castle. Hot springs left the white limestone terraces.|The water is about 35 °C and leaves calcium behind as it cools. The Romans built the spa city of Hierapolis above it, with a theatre and a large cemetery for guests who did not recover. Visitors must take off their shoes.
+Australia|ULURU.jpg|Uluru is sacred to the Anangu people. Climbing it has been banned since 2019.|It is a single block of sandstone, 348 metres high, and most of it lies underground. It changes colour through the day and glows red at sunset. The land was returned to its owners in 1985, and they lease it to the national park.
+South Africa|Table_Mountain_DanieVDM.jpg|Table Mountain rises about 1,085 metres above Cape Town.|The flat top is about 3 km wide and often covered by a cloud that locals call the tablecloth. It is home to more plant species than the whole of the United Kingdom. A cable car with a turning floor takes visitors up.
 Vietnam|Ha_Long_Bay_in_2019.jpg|Hạ Long Bay has about 1,600 limestone islands.
 United Kingdom|Causeway-code_poet-4.jpg|The Giant's Causeway in Northern Ireland is about 40,000 columns of cooled lava.
-Bolivia|Salar_Uyuni_au01.jpg|Salar de Uyuni is the largest salt flat in the world.
-United States|Golden_Gate_Bridge_as_seen_from_Battery_East.jpg|San Francisco's Golden Gate Bridge opened in 1937.
+Bolivia|Salar_Uyuni_au01.jpg|Salar de Uyuni is the largest salt flat in the world.|It is what is left of a huge lake and lies at 3,656 metres. After rain a thin layer of water turns it into a perfect mirror. It is so flat that satellites use it to check their instruments, and beneath it lies much of the world's lithium.
+United States|Golden_Gate_Bridge_as_seen_from_Battery_East.jpg|San Francisco's Golden Gate Bridge opened in 1937.|Its colour is called international orange and was chosen because it stands out in fog. A safety net saved 19 workers, who formed the Halfway to Hell Club. For 27 years it had the longest main span in the world.
 @history|Artefacts|What is this object?|2|mc
-Rosetta Stone|Rosetta_Stone.JPG|One text in three scripts made it possible to read hieroglyphs.
-Mask of Tutankhamun|CairoEgMuseumTaaMaskMostlyPhotographed.jpg|It holds about 10 kg of gold and was found in 1925.
-Bust of Nefertiti|Nofretete_Neues_Museum.jpg|It was found in a sculptor's workshop at Amarna in 1912 and is now in Berlin.
-Terracotta Army|51714-Terracota-Army.jpg|Farmers digging a well found these soldiers of China's first emperor in 1974.
-Sutton Hoo helmet|Sutton_Hoo_helmet_2016.png|It was rebuilt from hundreds of fragments found in an Anglo-Saxon ship burial.
-Phaistos Disc|Phaistos_Disc_—_Side_A.jpg|Its stamped symbols from Bronze Age Crete have never been deciphered.
-Nebra sky disc|Nebra_disc_1.jpg|Made in Bronze Age Germany, it is one of the oldest known pictures of the night sky.
-Enigma machine|Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg|Germany used it for secret messages in the Second World War.
-Astrolabe|Khalili_Collection_Islamic_Art_sci_0430_back.jpg|Astronomers and sailors used it to tell the time and find their latitude.
-Sextant|Sextant.jpg|It measures the angle between the horizon and the Sun or a star.
+Rosetta Stone|Rosetta_Stone.JPG|One text in three scripts made it possible to read hieroglyphs.|It weighs 760 kg and was built into the wall of a fort when French soldiers found it. Champollion realised that hieroglyphs show both sounds and ideas, helped by his knowledge of Coptic. He is said to have cried I've got it and fainted.
+Mask of Tutankhamun|CairoEgMuseumTaaMaskMostlyPhotographed.jpg|It holds about 10 kg of gold and was found in 1925.|He became king at about nine and died at around 19. Howard Carter found the tomb in 1922 almost untouched. The beard was knocked off in 2014 and fixed with household glue, and experts had to repair it properly afterwards.
+Bust of Nefertiti|Nofretete_Neues_Museum.jpg|It was found in a sculptor's workshop at Amarna in 1912 and is now in Berlin.|Her name means the beautiful one has come. She was the wife of Akhenaten, who made Egypt worship only the Sun. The left eye was perhaps never put in. Egypt has asked for its return since the 1920s.
+Terracotta Army|51714-Terracota-Army.jpg|Farmers digging a well found these soldiers of China's first emperor in 1974.|There are around 8,000 figures, and no two faces seem to be the same. They were once brightly painted, but the colour curled off within minutes of meeting the air. The emperor's tomb itself is still unopened, partly because of high mercury levels.
+Sutton Hoo helmet|Sutton_Hoo_helmet_2016.png|It was rebuilt from hundreds of fragments found in an Anglo-Saxon ship burial.|The ship was dug up in 1939, just before the war, by a self-taught archaeologist, Basil Brown. The body had vanished in the acid soil. The grave may be that of King Rædwald of East Anglia. The film The Dig tells the story.
+Phaistos Disc|Phaistos_Disc_—_Side_A.jpg|Its stamped symbols from Bronze Age Crete have never been deciphered.|It is about 16 cm wide and was made some 3,700 years ago. Its 241 signs were pressed in with stamps, long before printing. With so little text it may never be read. A few scholars have even wondered whether it is a forgery.
+Nebra sky disc|Nebra_disc_1.jpg|Made in Bronze Age Germany, it is one of the oldest known pictures of the night sky.|It shows the Sun or full Moon, a crescent and what seem to be the Pleiades. It is around 3,600 years old. Treasure hunters found it illegally in 1999, and police recovered it in a hotel in Basel by pretending to be buyers.
+Enigma machine|Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg|Germany used it for secret messages in the Second World War.|Each key press turned the rotors, so the same letter was coded differently every time. There were about 159 quintillion settings a day. Polish mathematicians broke an early version in 1932 and shared what they knew with the British.
+Astrolabe|Khalili_Collection_Islamic_Art_sci_0430_back.jpg|Astronomers and sailors used it to tell the time and find their latitude.|It is a flat model of the sky with a turning star map. Muslim scholars perfected it, partly to find prayer times and the direction of Mecca. A 10th-century maker, Mariam al-Asturlabi, is known from Aleppo. Chaucer wrote a manual for his son.
+Sextant|Sextant.jpg|It measures the angle between the horizon and the Sun or a star.|Two mirrors bring the Sun and the horizon together in one view, so it works on a moving ship. The angle gives the latitude, and with an exact clock the longitude too. Ships still carry them in case satellite navigation fails.
 @nature|Identify the animal|What animal is this?|2|mc
-Red panda|Red_Panda_(24986761703).jpg|It is not closely related to the giant panda and has a family of its own.
-Axolotl|Axolotl_ganz.jpg|This Mexican salamander can regrow whole limbs.
-Pangolin|Eupholidota.jpg|It is the only mammal covered in scales and one of the most trafficked.
-Okapi|Saint-Aignan_(Loir-et-Cher)._Okapi.jpg|Despite the stripes, it is the giraffe's closest living relative.
-Capybara|Capybaracropped.jpg|It is the largest rodent in the world.
-Platypus|Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg|It lays eggs, and the male has venomous spurs.
-Quokka|Setonix_brachyurus_on_Rottnest_Island_1.jpg|This small wallaby lives mainly on Rottnest Island in Australia.
+Red panda|Red_Panda_(24986761703).jpg|It is not closely related to the giant panda and has a family of its own.|It lives in mountain forests from Nepal to China and spends much of the day asleep. It eats bamboo although it has the gut of a meat eater. The word panda first belonged to it. Fewer than 10,000 may be left.
+Axolotl|Axolotl_ganz.jpg|This Mexican salamander can regrow whole limbs.|It stays a larva all its life and keeps its feathery gills. Wild ones live only around Xochimilco in Mexico City and are nearly gone, though labs and aquariums keep many thousands. Researchers hope to learn how it regrows even parts of its brain.
+Pangolin|Eupholidota.jpg|It is the only mammal covered in scales and one of the most trafficked.|It rolls into a ball that lions cannot open. Its tongue is as long as its body and picks up some 70 million insects a year. The scales are keratin, the same material as your nails, and have no proven medical use.
+Okapi|Saint-Aignan_(Loir-et-Cher)._Okapi.jpg|Despite the stripes, it is the giraffe's closest living relative.|It lives in the rainforest of the Congo, where its stripes break up its outline. Europeans heard of it from local people but did not believe them until 1901. The tongue is long enough to clean its own ears.
+Capybara|Capybaracropped.jpg|It is the largest rodent in the world.|It weighs up to 65 kg, swims well and can stay under water for five minutes. Many other animals rest beside it, which has made it an internet favourite. In the 1500s the Church is said to have allowed it as fish during Lent.
+Platypus|Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg|It lays eggs, and the male has venomous spurs.|When the first skin reached London in 1799, experts looked for stitches. It hunts with its eyes shut by sensing electric signals with its bill. It has no stomach, and its fur glows under ultraviolet light.
+Quokka|Setonix_brachyurus_on_Rottnest_Island_1.jpg|This small wallaby lives mainly on Rottnest Island in Australia.|It looks as if it smiles, so tourists take selfies with it, though touching one is an offence. It stores fat in its tail. Dutch sailors took it for a large rat, which gave Rottnest, rat's nest, its name.
 Blue-footed booby|Blue-footed-booby.jpg|Females prefer males with brighter blue feet.
-Shoebill|Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg|It stands still for hours in African swamps, waiting for lungfish.
-Fennec fox|Fennec_Fox_Vulpes_zerda.jpg|Its huge ears shed heat in the Sahara.
+Shoebill|Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg|It stands still for hours in African swamps, waiting for lungfish.|It stands up to 1.4 metres tall and claps its bill like a machine gun as a greeting. It usually lays two eggs, but only one chick survives. Only a few thousand are left in the swamps from South Sudan to Zambia.
+Fennec fox|Fennec_Fox_Vulpes_zerda.jpg|Its huge ears shed heat in the Sahara.|It is the smallest fox and weighs less than many cats. Furry soles protect its feet from hot sand. It gets most of its water from food. In Algeria it is the nickname of the national football team.
 Malayan tapir|Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg|Its two-tone coat breaks up its outline at night.
-Aye-aye|Wild_aye_aye.jpg|This lemur taps on wood and hooks out grubs with a long thin finger.
+Aye-aye|Wild_aye_aye.jpg|This lemur taps on wood and hooks out grubs with a long thin finger.|It lives on Madagascar and fills the role that woodpeckers have elsewhere. Some villagers think that it brings bad luck and kill it on sight. In 2019 researchers found that it has a tiny extra thumb.
 Southern cassowary|Southern_Cassowary_7071.jpg|Its dagger-like claw makes it one of the most dangerous birds.
-Komodo dragon|202306_Varanus_komodoensis.jpg|The largest living lizard has a venomous bite.
-Mantis shrimp|OdontodactylusScyllarus2.jpg|Its punch is so fast that it makes the water boil for an instant.
+Komodo dragon|202306_Varanus_komodoensis.jpg|The largest living lizard has a venomous bite.|It grows to three metres and can eat most of its own weight in one meal. Females can lay fertile eggs without a male. It lives only on a few Indonesian islands. Young ones climb trees to escape being eaten by adults.
+Mantis shrimp|OdontodactylusScyllarus2.jpg|Its punch is so fast that it makes the water boil for an instant.|It has up to 16 kinds of colour receptor, where we have three. The blow is as fast as a small bullet and can break aquarium glass. Engineers have copied the structure of its club for lighter helmets.
 Secretarybird|Secretary_bird_Mara_for_WC.jpg|This bird of prey kicks snakes to death.
-Snow leopard|Irbis4.JPG|It cannot roar, and it wraps its thick tail round itself for warmth.
+Snow leopard|Irbis4.JPG|It cannot roar, and it wraps its thick tail round itself for warmth.|It lives in the mountains of Central Asia, where people call it the ghost of the mountains. It can jump many times its own body length. Its huge paws act like snowshoes. There may be only 4,000 to 6,500 left.
 Caracal|Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg|Its name comes from the Turkish karakulak, black ear.
-Saiga antelope|Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg|Its strange nose filters dust and warms cold air on the steppe.
-Common wombat|Vombatus_ursinus_-Maria_Island_National_Park.jpg|It is the only animal known to produce cube-shaped droppings.
+Saiga antelope|Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg|Its strange nose filters dust and warms cold air on the steppe.|In 2015 a disease killed over 200,000 of them in three weeks, more than half of all there were. Protection has brought them back to well over two million, and they were moved off the endangered list in 2023.
+Common wombat|Vombatus_ursinus_-Maria_Island_National_Park.jpg|It is the only animal known to produce cube-shaped droppings.|The cubes form in the last part of the gut, whose walls stretch unevenly, and they mark its territory without rolling away. Its pouch opens backwards so that it does not fill with earth while digging. It can run at 40 km/h.
 Philippine tarsier|Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg|Each of its eyes is about as big as its brain.
-Gharial|Gharial_(Gavialis_gangeticus)_male.jpg|The knob on the male's snout is named after an Indian pot, the ghara.
-Leafy seadragon|Leafy_Seadragon_on_Kangaroo_Island.jpg|The leaves are only camouflage. Males carry the eggs.
-Atlantic puffin|Puffin_(Fratercula_arctica).jpg|Its bright beak fades to grey in winter.
+Gharial|Gharial_(Gavialis_gangeticus)_male.jpg|The knob on the male's snout is named after an Indian pot, the ghara.|It eats almost only fish, and its thin snout cuts quickly through the water. Males blow bubbles and buzz with the knob to impress females. Fathers carry crowds of young on their backs. Fewer than 1,000 adults may be left in the wild.
+Leafy seadragon|Leafy_Seadragon_on_Kangaroo_Island.jpg|The leaves are only camouflage. Males carry the eggs.|It lives off southern Australia and drifts by waving tiny clear fins. It sucks in small shrimps through its long snout. The male carries about 250 bright pink eggs on his tail for a month.
+Atlantic puffin|Puffin_(Fratercula_arctica).jpg|Its bright beak fades to grey in winter.|It can carry a dozen or more small fish at once, held by spines on its tongue. It dives to 60 metres and beats its wings 400 times a minute in the air. Pairs often stay together and return to the same burrow.
 Proboscis monkey|Proboscis_Monkey_in_Borneo.jpg|It lives only on Borneo, and the male's nose amplifies his calls.
 Maned wolf|Lobo_Guará_andando.jpg|It is neither a wolf nor a fox, and much of its diet is fruit.
 Markhor|Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg|This wild goat with corkscrew horns is Pakistan's national animal.
-Kākāpō|Sirocco_full_length_portrait.jpg|The world's only flightless parrot has a population of only a few hundred.
+Kākāpō|Sirocco_full_length_portrait.jpg|The world's only flightless parrot has a population of only a few hundred.|It smells of honey, climbs trees and can live for 60 years or more. It breeds only when the rimu tree bears plenty of fruit. Every bird has a name and a transmitter. One called Sirocco became New Zealand's official conservation spokesbird.
 Numbat|Numbat,_Dryandra_Woodland,_Western_Australia.jpg|It eats up to 20,000 termites a day.
-Hoopoe|Israel._Eurasian_Hoopoe_(6497645007).jpg|It is named after its call and is Israel's national bird.
+Hoopoe|Israel._Eurasian_Hoopoe_(6497645007).jpg|It is named after its call and is Israel's national bird.|Chicks defend themselves with a foul smell and a jet of droppings. In a famous Persian poem by Attar the hoopoe leads the birds on a search for their king. In Turkish it is ibibik or çavuşkuşu.
 @art|Name the painting|What is this painting called?|2|zoom
-Mona Lisa|Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg|Its theft in 1911 helped make it the most famous painting in the world.
-The Starry Night|VanGogh-starry_night_ballance1.jpg|Van Gogh painted the view from his asylum window in 1889.
-Girl with a Pearl Earring|1665_Girl_with_a_Pearl_Earring.jpg|Vermeer painted an imagined face, not a portrait of a known person.
-The Night Watch|La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg|Rembrandt's scene is really set in daylight. Old varnish made it dark.
-The Birth of Venus|Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg|Botticelli painted it in Florence in the 1480s.
-The Scream|Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg|Munch made four versions. The figure is covering its ears against a scream in nature.
-The Kiss|The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg|Klimt used real gold leaf.
-Las Meninas|Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg|Velázquez painted himself at work, and the king and queen in the mirror.
-The Great Wave off Kanagawa|Tsunami_by_hokusai_19th_century.jpg|Hokusai's print hides Mount Fuji under the wave.
-Wanderer above the Sea of Fog|Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg|Friedrich's figure became the emblem of Romanticism.
+Mona Lisa|Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg|Its theft in 1911 helped make it the most famous painting in the world.|The sitter was probably Lisa Gherardini, wife of a silk merchant. Leonardo built up the smile from dozens of very thin layers, a method called sfumato. A handyman hid it in his Paris flat for two years because he wanted it back in Italy.
+The Starry Night|VanGogh-starry_night_ballance1.jpg|Van Gogh painted the view from his asylum window in 1889.|The village is partly invented: its church spire looks more Dutch than French. Venus really was as bright as he shows it that spring. Van Gogh himself thought the picture was a failure. It now hangs in New York.
+Girl with a Pearl Earring|1665_Girl_with_a_Pearl_Earring.jpg|Vermeer painted an imagined face, not a portrait of a known person.|Only about 35 paintings by Vermeer are known. The pearl is little more than two strokes of white paint. The blue of the scarf is ultramarine, more expensive than gold at the time. The picture was sold in 1881 for two guilders.
+The Night Watch|La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg|Rembrandt's scene is really set in daylight. Old varnish made it dark.|It shows a group of citizen guards who paid according to how well they could be seen. In 1715 strips were cut off so that it would fit between two doors. Computers have since worked out the missing parts from an old copy.
+The Birth of Venus|Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg|Botticelli painted it in Florence in the 1480s.|The goddess arrives on a shell, blown by the wind god Zephyr. It was one of the first large pictures of a naked goddess since ancient times. Botticelli painted on canvas, which was then cheaper than wood and used mostly for decoration.
+The Scream|Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg|Munch made four versions. The figure is covering its ears against a scream in nature.|Munch wrote that he had felt a great scream pass through nature while walking at sunset. The red sky may recall the dust of the Krakatoa eruption. Two versions have been stolen, in 1994 and 2004, and both came back.
+The Kiss|The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg|Klimt used real gold leaf.|It was painted in 1907 and 1908, and Austria bought it before it was finished. Klimt's father was a goldsmith, and he had seen the gold mosaics of Ravenna. The square patterns belong to the man and the round ones to the woman.
+Las Meninas|Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg|Velázquez painted himself at work, and the king and queen in the mirror.|The little girl is the Spanish princess Margarita. Because the royal couple appear in the mirror, we seem to stand where they do. Picasso painted 58 versions of it in 1957. The artist's red cross was added later, after he had been made a knight.
+The Great Wave off Kanagawa|Tsunami_by_hokusai_19th_century.jpg|Hokusai's print hides Mount Fuji under the wave.|It is one of 36 views of Mount Fuji, made in about 1831 and sold cheaply in thousands of copies. The deep blue was a new pigment from Europe, Prussian blue. Such prints fascinated Van Gogh and Monet.
+Wanderer above the Sea of Fog|Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg|Friedrich's figure became the emblem of Romanticism.|We see him only from behind, so that we share his view. The landscape is put together from sketches of several places in Saxony. The Romantics looked to nature for feelings that reason could not explain.
 The Garden of Earthly Delights|The_Garden_of_earthly_delights.jpg|Bosch's three panels run from Eden to Hell.
 Impression, Sunrise|Monet_-_Impression,_Sunrise.jpg|This view of Le Havre gave Impressionism its name.
 A Sunday on La Grande Jatte|A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg|Seurat spent two years building it from dots.
-Liberty Leading the People|La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg|Delacroix marks the revolution of July 1830, not that of 1789.
+Liberty Leading the People|La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg|Delacroix marks the revolution of July 1830, not that of 1789.|Liberty is a real woman of the people and a symbol at once, and wears the cap given to freed slaves in Rome. The boy with pistols may have inspired Gavroche in Les Misérables. The government bought it and then hid it for years as too dangerous.
 The Arnolfini Portrait|The_Arnolfini_portrait_(1434).jpg|Van Eyck signed it on the wall and painted two visitors in the mirror.
 The School of Athens|"The_School_of_Athens"_by_Raffaello_Sanzio_da_Urbino.jpg|Raphael put Plato and Aristotle in the centre.
 The Third of May 1808|El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg|Goya shows Spaniards shot by Napoleon's troops.
 The Raft of the Medusa|JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg|Géricault interviewed survivors of the real shipwreck.
 The Hunters in the Snow|Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg|Bruegel painted it in 1565, during the Little Ice Age.
-The Tortoise Trainer|Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg|Osman Hamdi Bey also founded the Istanbul Archaeology Museums.
+The Tortoise Trainer|Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg|Osman Hamdi Bey also founded the Istanbul Archaeology Museums.|A man in old Ottoman dress tries to teach tortoises with a flute, a gentle joke about slow reforms. Osman Hamdi was also an archaeologist and brought the so-called Alexander Sarcophagus to Istanbul. It hangs in the city's Pera Museum.
 The Fighting Temeraire|The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg|Turner shows an old warship towed away by a steam tug.
 The Sleeping Gypsy|La_Bohémienne_endormie.jpg|Henri Rousseau was a self-taught toll collector.
 The Ambassadors|Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg|The smear in front is a skull that appears when seen from the side.
 @food|Name the dish|What is this food?|2|mc
-Paella|01_Paella_Valenciana_original.jpg|The original from Valencia has chicken, rabbit and beans, not seafood.
-Baklava|Baklava(1).png|Layers of filo, nuts and syrup were served in the Ottoman palace.
-Khachapuri|Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg|Georgia's cheese-filled bread is used as an informal price index.
-Injera|Injera_with_eight_kinds_of_stew.jpg|This Ethiopian flatbread is made from fermented teff.
-Ceviche|Cebiche_de_corvina.JPG|Lime juice firms up the raw fish without heat.
-Pad thai|Phat_Thai_kung_Chang_Khien_street_stall.jpg|Thailand's government promoted it in the 1930s and 40s.
-Goulash|Gulyas080.jpg|In Hungary, gulyás is closer to a soup than a stew.
+Paella|01_Paella_Valenciana_original.jpg|The original from Valencia has chicken, rabbit and beans, not seafood.|The name is that of the wide, flat pan. It was a meal for farm workers around Valencia, cooked over orange wood. The crust at the bottom, socarrat, is the best part for many. Mixed versions with chorizo annoy purists.
+Baklava|Baklava(1).png|Layers of filo, nuts and syrup were served in the Ottoman palace.|On the 15th of Ramadan the sultan gave trays of it to the Janissaries, who carried them off in a parade. Greeks, Turks, Arabs and Armenians all claim it. The Gaziantep kind has been protected in the EU since 2013.
+Khachapuri|Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg|Georgia's cheese-filled bread is used as an informal price index.|Each region has its own shape. The boat with an egg comes from Adjara on the Black Sea. Economists in Tbilisi compare the cost of its ingredients from month to month, like the Big Mac index.
+Injera|Injera_with_eight_kinds_of_stew.jpg|This Ethiopian flatbread is made from fermented teff.|The batter ferments for some days, which makes the bubbles and the slightly sour taste. People eat with the right hand from a shared plate, and feeding a friend by hand, gursha, is a sign of affection. Teff contains no gluten.
+Ceviche|Cebiche_de_corvina.JPG|Lime juice firms up the raw fish without heat.|The acid changes the protein as heat would but does not kill all germs, so the fish must be very fresh. Peru has a national holiday for it on 28 June. The leftover juice, called tiger's milk, is drunk as a cure for hangovers.
+Pad thai|Phat_Thai_kung_Chang_Khien_street_stall.jpg|Thailand's government promoted it in the 1930s and 40s.|The government wanted to build a national identity and to save rice, so it handed out recipes for noodles. The name simply means Thai-style fry. Tamarind gives the sour note, palm sugar the sweet and fish sauce the salty.
+Goulash|Gulyas080.jpg|In Hungary, gulyás is closer to a soup than a stew.|Herdsmen cooked it in kettles on the open plain and dried it for long trips. The thick stew that other countries call goulash is closer to what Hungarians call pörkölt. Paprika joined the dish only around 1800.
 Pierogi|Pierogi_z_masłem_-_2023.03.31.jpg|These Polish dumplings can be savoury or sweet.
-Shakshouka|Shakshuka_by_Calliopejen1.jpg|Eggs are poached in spiced tomato sauce across North Africa and the Middle East.
-Bibimbap|Dolsot-bibimbap.jpg|The Korean name means mixed rice.
-Lángos|Langos_Eger_Hungary.jpg|This Hungarian fried dough is usually eaten with sour cream and cheese.
-Poutine|Food_at_WIkimanian_2017_02.jpg|Fries, cheese curds and gravy come from rural Quebec in the 1950s.
-Durian|Durian_in_black.jpg|Many hotels in Southeast Asia ban it for its smell.
-Dragon fruit|Pitaya_cross_section_ed2.jpg|It grows on a cactus native to the Americas.
+Shakshouka|Shakshuka_by_Calliopejen1.jpg|Eggs are poached in spiced tomato sauce across North Africa and the Middle East.|The name is probably Berber or Arabic for a mixture. It came to Israel with Jews from Libya and Tunisia. The Turkish menemen is a close relative, in which the eggs are stirred in, and whether it needs onions is a national debate.
+Bibimbap|Dolsot-bibimbap.jpg|The Korean name means mixed rice.|The colours of the toppings stand for directions and elements. It is mixed only at the table, with red pepper paste. Served in a hot stone bowl, the rice turns crisp at the edge. The city of Jeonju is most famous for it.
+Lángos|Langos_Eger_Hungary.jpg|This Hungarian fried dough is usually eaten with sour cream and cheese.|The name comes from láng, flame, because it was once baked at the front of the bread oven. Today it is fried and sold at markets, baths and Lake Balaton. The basic topping is garlic water, then sour cream and cheese.
+Poutine|Food_at_WIkimanian_2017_02.jpg|Fries, cheese curds and gravy come from rural Quebec in the 1950s.|The name may come from a slang word for a mess. The fresh cheese curds should squeak between the teeth. It was mocked for decades and is now seen as Canada's national dish, though many in Quebec see it as theirs.
+Durian|Durian_in_black.jpg|Many hotels in Southeast Asia ban it for its smell.|The smell mixes onion, honey and drains, and comes from sulphur compounds. Fans love the creamy taste. Fruit bats pollinate the flowers at night. A falling one can weigh 3 kg, so farmers wear helmets.
+Dragon fruit|Pitaya_cross_section_ed2.jpg|It grows on a cactus native to the Americas.|The plant climbs like a vine and opens large white flowers for a single night, pollinated by moths and bats. The taste is mild. Vietnam grows most of it, though it came there only with the French.
 Rambutan|Rambutan_white_background_alt.jpg|The name comes from the Malay word for hair.
-Romanesco broccoli|Romanesco_broccoli_(Brassica_oleracea).jpg|Its spirals follow Fibonacci numbers.
-Star fruit|Averrhoa_carambola_ARS_k5735-7.jpg|People with kidney disease should avoid it, because it can be toxic to them.
+Romanesco broccoli|Romanesco_broccoli_(Brassica_oleracea).jpg|Its spirals follow Fibonacci numbers.|Each bud is made of smaller buds in the same shape, so it is a natural fractal. The number of spirals in each direction is usually 8 and 13. It has been grown around Rome since the 1500s and tastes slightly nutty.
+Star fruit|Averrhoa_carambola_ARS_k5735-7.jpg|People with kidney disease should avoid it, because it can be toxic to them.|Cut across, it gives five-pointed stars. For healthy people it is a light snack with vitamin C. For those with kidney disease a substance in it can build up and harm the brain, so doctors tell them to leave it alone.
 @space|Identify the object|What is this?|2|mc
-Jupiter|Jupiter_OPAL_2024.png|The Great Red Spot is a storm wider than Earth.
-Pluto|Pluto_in_True_Color_-_High-Res.png|Its pale heart is a plain of frozen nitrogen.
-Crab Nebula|Crab_Nebula.jpg|It is the remains of a supernova that Chinese astronomers saw in 1054.
-Horsehead Nebula|Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg|It is a dark cloud of dust in Orion.
-Pillars of Creation|Eagle_nebula_pillars.jpg|New stars are forming in these columns in the Eagle Nebula.
-Andromeda Galaxy|M31-Andromede-16-09-2023-Hamois.jpg|It is about 2.5 million light-years away and visible to the naked eye.
-Io|Io_highest_resolution_natural_color.png|This moon of Jupiter is the most volcanic body in the solar system.
-Enceladus|PIA17202_-_Approaching_Enceladus.jpg|Saturn's icy moon sprays water from cracks at its south pole.
-Ring Nebula|Webb_captures_detailed_beauty_of_Ring_Nebula_(NIRCam_image)_(weic2320b).jpg|It is a dying star's shed outer layers.
+Jupiter|Jupiter_OPAL_2024.png|The Great Red Spot is a storm wider than Earth.|The bands are clouds of ammonia blown in opposite directions. The Great Red Spot has been watched since at least the 1800s and is shrinking. The Juno probe has shown that storms at the poles stand in neat rings.
+Pluto|Pluto_in_True_Color_-_High-Res.png|Its pale heart is a plain of frozen nitrogen.|Clyde Tombaugh found it in 1930, and an 11-year-old English girl, Venetia Burney, suggested the name. Its moon Charon is half as wide as Pluto, so the two circle each other. The New Horizons probe revealed mountains of water ice.
+Crab Nebula|Crab_Nebula.jpg|It is the remains of a supernova that Chinese astronomers saw in 1054.|In the middle a pulsar, a star the size of a city, spins 30 times a second and lights up the gas. The nebula is still growing at about 1,500 km a second. It was the first entry in Charles Messier's catalogue.
+Horsehead Nebula|Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg|It is a dark cloud of dust in Orion.|Williamina Fleming spotted it on a photographic plate in 1888. She had started as a housekeeper to the head of Harvard's observatory. The cloud is about 1,400 light-years away and will be worn away in some five million years.
+Pillars of Creation|Eagle_nebula_pillars.jpg|New stars are forming in these columns in the Eagle Nebula.|They are several light-years tall. Hubble's picture of 1995 made them famous, and the Webb telescope later looked through the dust at the young stars within. They may already have been blown away by a nearby explosion.
+Andromeda Galaxy|M31-Andromede-16-09-2023-Hamois.jpg|It is about 2.5 million light-years away and visible to the naked eye.|It is the most distant thing most people can see without a telescope. It is moving towards us, and newer studies give about an even chance that it will merge with the Milky Way within ten billion years. The Persian astronomer al-Sufi described it in 964.
+Io|Io_highest_resolution_natural_color.png|This moon of Jupiter is the most volcanic body in the solar system.|The pull of Jupiter and other moons kneads it and melts the inside. More than 400 volcanoes throw sulphur up to 400 km high, which gives it its pizza colours. Linda Morabito saw the first eruption on a Voyager image in 1979.
+Enceladus|PIA17202_-_Approaching_Enceladus.jpg|Saturn's icy moon sprays water from cracks at its south pole.|Beneath the ice is a warm, salty ocean with organic molecules and phosphorus, so it is one of the best places to look for life. The spray forms one of Saturn's rings. It is only about 500 km wide.
+Ring Nebula|Webb_captures_detailed_beauty_of_Ring_Nebula_(NIRCam_image)_(weic2320b).jpg|It is a dying star's shed outer layers.|It is what our Sun may look like in some billions of years. The hot white dwarf in the centre makes the gas glow in different colours: oxygen and nitrogen, for example. It lies in the constellation Lyra.
 @music|Instruments|What instrument is this?|2|mc
-Theremin|Etherwave_Theremin_Kit.jpg|It is played without being touched.
-Didgeridoo|Australiandidgeridoos.jpg|Aboriginal Australians make it from tree trunks hollowed by termites.
-Sitar|Sitar,_late_19th_Century.jpg|Extra strings under the frets vibrate in sympathy.
-Oud|Ūd_MET_DP340079.jpg|The European lute descends from it, and so does the word.
-Balalaika|3_string_prim_balalaika.png|This Russian instrument has a triangular body and three strings.
-Hurdy-gurdy|Louvet_Drehleier.JPG|A hand-turned wheel rubs the strings like an endless bow.
-Bassoon|FoxBassoon.png|Its tube is about 2.5 metres long, folded in half.
-Erhu|Erhu_in_the_Mets.jpg|This Chinese fiddle has two strings with the bow between them.
-Kora|Kora_DSC_0355.JPG|West African griots play this 21-string harp-lute.
-Steelpan|Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg|It was invented in Trinidad from old oil drums.
-Harpsichord|ClavecinRuckers&Taskin.JPG|It plucks its strings, so it cannot play louder or softer by touch.
-Bağlama|Tamburasaz-Baglamasaz.jpg|This long-necked lute is at the heart of Turkish folk music.
+Theremin|Etherwave_Theremin_Kit.jpg|It is played without being touched.|The Soviet physicist Lev Termen invented it in 1920 while working on a gas meter. One hand controls pitch and the other loudness. It gave old science fiction films their eerie sound. Its inventor also built a listening device hidden in the US embassy.
+Didgeridoo|Australiandidgeridoos.jpg|Aboriginal Australians make it from tree trunks hollowed by termites.|Many languages in northern Australia have their own name for it, such as yidaki. It has been used for at least 1,500 years, in ceremonies as well as for fun. The player changes the sound with the tongue, cheeks and voice.
+Sitar|Sitar,_late_19th_Century.jpg|Extra strings under the frets vibrate in sympathy.|It can have about 20 strings, of which the player plucks six or seven. Its frets can be moved to suit each raga. Ravi Shankar made it known worldwide and taught George Harrison of the Beatles.
+Oud|Ūd_MET_DP340079.jpg|The European lute descends from it, and so does the word.|Its Arabic name means wood. It has no frets, so players can use the fine steps between notes that Arabic and Turkish music needs. Crusaders and Moorish Spain brought it to Europe, where it became the lute.
+Balalaika|3_string_prim_balalaika.png|This Russian instrument has a triangular body and three strings.|The three-sided body may have been the simplest for peasants to build. Church and tsars frowned on it, because it accompanied mocking songs. In the 1880s Vasily Andreyev improved it and founded the first orchestra.
+Hurdy-gurdy|Louvet_Drehleier.JPG|A hand-turned wheel rubs the strings like an endless bow.|One string drones like a bagpipe while keys shorten the others. It was used in medieval churches and later by beggars and at court. Hungary has its own tradition, the tekerőlant, and folk rock bands have brought it back.
+Bassoon|FoxBassoon.png|Its tube is about 2.5 metres long, folded in half.|It is made of maple, has over 20 keys and is played with a double reed that many players make themselves. Composers often use it for comic or grumpy characters: it plays the grandfather in Peter and the Wolf.
+Erhu|Erhu_in_the_Mets.jpg|This Chinese fiddle has two strings with the bow between them.|The sound box is traditionally covered with python skin. There is no fingerboard, so the player presses the strings in the air and can slide like a voice. It came to China from the northern steppe about 1,000 years ago.
+Kora|Kora_DSC_0355.JPG|West African griots play this 21-string harp-lute.|It is built from half of a large gourd covered with cow skin. Griots are hereditary singers and keepers of history, and the craft goes from parent to child. Toumani Diabaté came from a line of players said to go back over 70 generations.
+Steelpan|Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg|It was invented in Trinidad from old oil drums.|Colonial rulers had banned drums, so people played on bamboo and then on metal. Each dent is hammered to a note. It is among the very few acoustic instruments invented in the 20th century and is Trinidad's national instrument.
+Harpsichord|ClavecinRuckers&Taskin.JPG|It plucks its strings, so it cannot play louder or softer by touch.|Small plectra pluck the strings when a key is pressed. To change the loudness, builders added a second keyboard. Bach and Vivaldi wrote for it. After 1800 the piano pushed it aside, until players revived it a century later.
+Bağlama|Tamburasaz-Baglamasaz.jpg|This long-necked lute is at the heart of Turkish folk music.|It is also called saz. Travelling poets, the aşıks, have used it for centuries, and it is sacred in Alevi ceremonies. The frets allow notes between the piano keys. Neşet Ertaş was among its greatest masters.
 Koto|Japanese_Koto.jpg|This Japanese zither has 13 strings and movable bridges.

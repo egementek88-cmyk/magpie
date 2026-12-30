@@ -14,7 +14,7 @@ await run('pin', "q=>q.t=='pin'&&q.label?.startsWith('Istanbul')", async () => {
 await run('country', "q=>q.t=='country'&&q.d==1", async () => { await p.mouse.click(190, 400); await check() })
 await run('hl', "q=>q.v?.startsWith('hl:')&&q.g=='hl'", q => cell(q.o[0]))
 await run('route', "q=>q.v=='route:magellan'", q => cell(q.o[0]))
-await run('shape', "q=>q.v=='shape:IT'", q => cell(q.o[0])); await run('const', "q=>q.v=='const:Ori'", q => cell(q.o[0]))
+await run('shape', "q=>q.g=='shape'", q => cell(q.o[0])); await run('const', "q=>q.v=='const:Ori'", q => cell(q.o[0]))
 await run('elem', "q=>q.v?.startsWith('elem:Ag')", q => cell(q.o[0])); await run('audio', "q=>q.v=='audio:mel:ode'", q => cell(q.o[0]))
 await run('sort', "q=>q.t=='sort'&&q.c=='food'", async () => { for (let i = 0; i < 6; i++) { await p.click('.sorter .cell >> nth=0'); await p.waitForTimeout(60) } })
 await run('multi', "q=>q.t=='multi'&&q.c=='maths'", async () => { await p.click('.cell >> nth=0'); await p.click('.cell >> nth=1'); await check() })
