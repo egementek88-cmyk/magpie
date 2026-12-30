@@ -54,7 +54,7 @@ export function WorldMap(m: MapProps) {
     }
     const at = (ll: [number, number]) => proj([ll[1], ll[0]])!
     if (p.route) {
-      const r = ROUTES[p.route]; d = new Path2D(path({ type: 'LineString', coordinates: r.map(([a, b]) => [b, a]) } as any)!); g.lineCap = 'round'
+      const r = ROUTES[p.route], d = new Path2D(path({ type: 'LineString', coordinates: r.map(([a, b]) => [b, a]) } as any)!); g.lineCap = 'round'
       for (const [c, w] of [['#0F2350', 6], ['#FFC83D', 2.8]] as const) { g.strokeStyle = c; g.lineWidth = w / s.k; g.stroke(d) }
       const dot = (ll: number[], col: string) => { const q = at(ll as any); g.beginPath(); g.arc(q[0], q[1], 6 / s.k, 0, 7); g.fillStyle = col; g.fill(); g.lineWidth = 2 / s.k; g.strokeStyle = '#0F2350'; g.stroke() }; dot(r[0], '#fff'); dot(r.at(-1)!, '#E0403A')
     }
