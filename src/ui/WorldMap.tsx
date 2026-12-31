@@ -4,6 +4,7 @@ import { feature } from 'topojson-client'
 import type { Feature, MultiPolygon, Polygon } from 'geojson'
 import world from '../data/world.json'
 import names from '../data/names.json'
+import { FONT, MAP } from '#look/colors'
 import { Icon } from './Objects'
 import { ROUTES } from './routes'
 import { t } from '../lib/i18n'
@@ -66,35 +67,35 @@ export function WorldMap(m: MapProps) {
   }
   const draw = () => {
     const c = cv.current; if (!c) return; const g = c.getContext('2d')!, s = st.current, p = props.current, dpr = Math.min(3, devicePixelRatio || 1)
-    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#17307E'; g.fillRect(0, 0, s.w, s.h)
-    g.setTransform(dpr * s.k, 0, 0, dpr * s.k, dpr * s.x, dpr * s.y); const list = paths(); g.fillStyle = '#2A4BB8'; g.fill(sphere)
-    g.lineWidth = .8 / s.k; g.strokeStyle = '#17307E'; g.lineJoin = 'round'
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = MAP.off; g.fillRect(0, 0, s.w, s.h)
+    g.setTransform(dpr * s.k, 0, 0, dpr * s.k, dpr * s.x, dpr * s.y); const list = paths(); g.fillStyle = MAP.sea; g.fill(sphere)
+    g.lineWidth = .8 / s.k; g.strokeStyle = MAP.edge; g.lineJoin = 'round'
     for (const { id, p: d } of list) {
-      g.fillStyle = id === p.correct ? '#2FB37C' : id === p.picked && p.correct ? '#E0403A' : id === p.picked ? '#FFC83D' : p.hl?.includes(id) ? '#FFC83D' : '#D5EBE4'
+      g.fillStyle = id === p.correct ? MAP.ok : id === p.picked && p.correct ? MAP.no : id === p.picked ? MAP.pick : p.hl?.includes(id) ? MAP.pick : MAP.land
       g.fill(d); g.stroke(d)
     }
     if (p.names) { // widest countries first; a name is skipped when it would not fit or would touch another
       const r = 1 / s.k, room = 1.3 + Math.max(0, s.k - 2) * .16, put: number[][] = []
-      for (const ll of [p.pin, p.answer]) if (ll) { const q = proj([ll[1], ll[0]])!, X = q[0] * s.k + s.x, Y = q[1] * s.k + s.y; put.push([X - 13, Y - 36, X + 13, Y + 2]); if (ll === p.answer && p.answerLabel) { g.font = `700 ${14 * r}px "Atkinson Hyperlegible Next Variable", sans-serif`; const w = g.measureText(p.answerLabel).width * s.k / 2 + 4, cx = Math.min(Math.max(X, 8 + w), s.w - 8 - w); put.push([cx - w, Y, cx + w, Y + 26]) } }
+      for (const ll of [p.pin, p.answer]) if (ll) { const q = proj([ll[1], ll[0]])!, X = q[0] * s.k + s.x, Y = q[1] * s.k + s.y; put.push([X - 13, Y - 36, X + 13, Y + 2]); if (ll === p.answer && p.answerLabel) { g.font = `700 ${14 * r}px ${FONT}`; const w = g.measureText(p.answerLabel).width * s.k / 2 + 4, cx = Math.min(Math.max(X, 8 + w), s.w - 8 - w); put.push([cx - w, Y, cx + w, Y + 26]) } }
       g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'
       for (const c of labels()) {
         const X = c.x * s.k + s.x, Y = c.y * s.k + s.y; if (X < -60 || X > s.w + 60 || Y < -10 || Y > s.h + 10) continue
-        const px = Math.max(10.5, Math.min(15, c.w * s.k / c.name.length * 1.5)); g.font = `650 ${px * r}px "Atkinson Hyperlegible Next Variable", sans-serif`; const w = g.measureText(c.name).width * s.k; if (w > c.w * s.k * room) continue
+        const px = Math.max(10.5, Math.min(15, c.w * s.k / c.name.length * 1.5)); g.font = `650 ${px * r}px ${FONT}`; const w = g.measureText(c.name).width * s.k; if (w > c.w * s.k * room) continue
         const b = [X - w / 2 - 3, Y - px * .6, X + w / 2 + 3, Y + px * .6]; if (put.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue; put.push(b)
-        g.lineWidth = 3 * r; g.strokeStyle = '#ffffffc0'; g.strokeText(c.name, c.x, c.y); g.fillStyle = '#0F2350'; g.fillText(c.name, c.x, c.y)
+        g.lineWidth = 3 * r; g.strokeStyle = MAP.halo; g.strokeText(c.name, c.x, c.y); g.fillStyle = MAP.ink; g.fillText(c.name, c.x, c.y)
       }
       g.textBaseline = 'alphabetic'
     }
     const at = (ll: [number, number]) => proj([ll[1], ll[0]])!
     if (p.route) {
       const r = ROUTES[p.route], d = new Path2D(path({ type: 'LineString', coordinates: r.map(([a, b]) => [b, a]) } as any)!); g.lineCap = 'round'
-      for (const [c, w] of [['#0F2350', 6], ['#FFC83D', 2.8]] as const) { g.strokeStyle = c; g.lineWidth = w / s.k; g.stroke(d) }
-      const dot = (ll: number[], col: string) => { const q = at(ll as any); g.beginPath(); g.arc(q[0], q[1], 6 / s.k, 0, 7); g.fillStyle = col; g.fill(); g.lineWidth = 2 / s.k; g.strokeStyle = '#0F2350'; g.stroke() }; dot(r[0], '#fff'); dot(r.at(-1)!, '#E0403A')
+      for (const [c, w] of [[MAP.ink, 6], [MAP.pick, 2.8]] as const) { g.strokeStyle = c; g.lineWidth = w / s.k; g.stroke(d) }
+      const dot = (ll: number[], col: string) => { const q = at(ll as any); g.beginPath(); g.arc(q[0], q[1], 6 / s.k, 0, 7); g.fillStyle = col; g.fill(); g.lineWidth = 2 / s.k; g.strokeStyle = MAP.ink; g.stroke() }; dot(r[0], '#fff'); dot(r.at(-1)!, MAP.no)
     }
-    const mark = (ll: [number, number], col: string) => { const [x, y] = at(ll), r = 1 / s.k; g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(x - 14 * r, y - 17 * r, x - 11 * r, y - 34 * r, x, y - 34 * r); g.bezierCurveTo(x + 11 * r, y - 34 * r, x + 14 * r, y - 17 * r, x, y); g.fillStyle = col; g.fill(); g.lineWidth = 2.4 * r; g.strokeStyle = '#0F2350'; g.stroke(); g.beginPath(); g.arc(x, y - 22 * r, 4 * r, 0, 7); g.fillStyle = '#0F2350'; g.fill() }
+    const mark = (ll: [number, number], col: string) => { const [x, y] = at(ll), r = 1 / s.k; g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(x - 14 * r, y - 17 * r, x - 11 * r, y - 34 * r, x, y - 34 * r); g.bezierCurveTo(x + 11 * r, y - 34 * r, x + 14 * r, y - 17 * r, x, y); g.fillStyle = col; g.fill(); g.lineWidth = 2.4 * r; g.strokeStyle = MAP.ink; g.stroke(); g.beginPath(); g.arc(x, y - 22 * r, 4 * r, 0, 7); g.fillStyle = MAP.ink; g.fill() }
     if (p.answer && p.pin) { const a = at(p.pin), b = at(p.answer); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.setLineDash([5 / s.k, 5 / s.k]); g.lineWidth = 2.4 / s.k; g.strokeStyle = '#fff'; g.stroke(); g.setLineDash([]) }
-    if (p.pin) mark(p.pin, '#FFC83D'); if (p.answer) mark(p.answer, '#2FB37C')
-    if (p.answer && p.answerLabel) { const [x, y] = at(p.answer), r = 1 / s.k; g.font = `700 ${14 * r}px "Atkinson Hyperlegible Next Variable", sans-serif`; g.textAlign = 'center'; g.lineWidth = 4 * r; g.strokeStyle = '#0F2350'; g.lineJoin = 'round'; const tw = g.measureText(p.answerLabel).width / 2; const cx = Math.min(Math.max(x, (-s.x + 8) * r + tw), (s.w - s.x - 8) * r - tw); g.strokeText(p.answerLabel, cx, y + 18 * r); g.fillStyle = '#fff'; g.fillText(p.answerLabel, cx, y + 18 * r) }
+    if (p.pin) mark(p.pin, MAP.pick); if (p.answer) mark(p.answer, MAP.ok)
+    if (p.answer && p.answerLabel) { const [x, y] = at(p.answer), r = 1 / s.k; g.font = `700 ${14 * r}px ${FONT}`; g.textAlign = 'center'; g.lineWidth = 4 * r; g.strokeStyle = MAP.ink; g.lineJoin = 'round'; const tw = g.measureText(p.answerLabel).width / 2; const cx = Math.min(Math.max(x, (-s.x + 8) * r + tw), (s.w - s.x - 8) * r - tw); g.strokeText(p.answerLabel, cx, y + 18 * r); g.fillStyle = '#fff'; g.fillText(p.answerLabel, cx, y + 18 * r) }
   }
   const redraw = () => { cancelAnimationFrame(raf.current); raf.current = requestAnimationFrame(draw) }
   /** Move the view so that these map bounds fit, animated unless told otherwise. */

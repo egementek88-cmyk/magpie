@@ -16,7 +16,7 @@ export async function answer(p) {
 await p.click('.mixed'); const kinds = []; await p.waitForSelector('.question'); await p.waitForTimeout(200); await S('f1')
 for (let i = 0; i < 10; i++) { kinds.push(await answer(p)); await p.waitForSelector('.feedback'); if (i === 1) { await p.waitForTimeout(300); await S('f2') } await p.click('.btn.next') }
 await p.waitForSelector('.results'); await p.click('.results li button'); await p.waitForTimeout(200); await S('f3'); await p.click('.dock .ghost')
-await p.waitForTimeout(200); await S('f4'); await p.click('.daily'); for (let i = 0; i < 10; i++) { kinds.push(await answer(p)); await p.waitForSelector('.feedback'); await p.click('.btn.next') }
+await p.waitForTimeout(200); await S('f4'); await p.click('.daily, .sun'); for (let i = 0; i < 10; i++) { kinds.push(await answer(p)); await p.waitForSelector('.feedback'); await p.click('.btn.next') }
 await p.waitForSelector('.results'); await S('f5'); await p.click('text=Compare'); await p.waitForTimeout(300); await S('f6')
 await p.click('.make'); await p.waitForSelector('.setup'); await p.click('.setup .seg >> nth=0 >> button >> nth=0'); await p.waitForTimeout(300); await S('g1'); await p.click('.dock .btn')
 for (let i = 0; i < 5; i++) { await p.waitForSelector('.timer', { timeout: 15000 }); await p.waitForFunction(i => document.querySelector('.question') && !document.querySelector('.feedback'), i, { timeout: 15000 }); kinds.push(await answer(p)); if (i === 0) { await p.waitForTimeout(400); await S('g2') } await p.waitForSelector('.feedback', { timeout: 30000 }); if (i === 0) { await p.waitForTimeout(400); await S('g3') } await p.waitForSelector('.feedback', { state: 'detached', timeout: 15000 }) }

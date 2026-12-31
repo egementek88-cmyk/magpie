@@ -13,6 +13,8 @@ import { Bird, Icon, Obj } from '../ui/Objects'
 import { preload } from '../ui/Visual'
 import { lobbyOf } from './Friends'
 import { Feedback, LookBack } from './Quiz'
+import { Backdrop } from '#look'
+import { screen } from '#look/colors'
 
 export function Lobby({ code, bots }: { code: string; bots: boolean }) {
   const api = lobbyOf(bots), me = app.use(s => s.me)!, [s, setS] = useState<LobbyState | null>(null), [ans, setAns] = useState<{ i: number; r: any; s: number } | null>(null), [quit, setQuit] = useState(false), [lost, setLost] = useState(false), [left, setLeft] = useState(0)
@@ -47,7 +49,7 @@ export function Lobby({ code, bots }: { code: string; bots: boolean }) {
   if (!q) return <main className="lobby wait"><p className="loading">{t('This question is newer than your app. The next one is coming.')}</p></main>
   const c = cat(q.c), mine = ans?.i === s.index ? ans : null, shown = s.phase === 'reveal', sec = s.settings.seconds * 1000, my = s.players.find(p => p.id === me.id)
   const answer = (r: any) => { if (mine) return; const v = score(q, r); setAns({ i: s.index, r, s: v }); api.answer(code, s.index, v).catch(() => api.answer(code, s.index, v).catch(e => toast(explain(e)))) }
-  return <main className={'quiz live' + (c.dark ? ' dark' : '')} style={{ background: c.color }}>
+  return <main className={'quiz live' + (c.dark ? ' dark' : '')} style={{ background: screen(c) }}><Backdrop id={q.c} />
     <header className="qbar"><button className="ico" aria-label={t('Leave the lobby')} onClick={() => setQuit(true)}><Icon n="close" /></button><div className={'timer' + (!shown && left < 5000 ? ' low' : '')}><i style={{ width: (shown ? 0 : Math.min(1, left / sec) * 100) + '%' }} /><span>{shown ? t('{a} of {b}', { a: s.index + 1, b: s.total }) : Math.ceil(left / 1000)}</span></div><span className="qcat"><Obj id={q.c} /></span></header>{line}
     <div className="qscroll"><QuestionView key={s.index + q.id} q={q} shown={shown} answered={!!mine} response={mine?.r ?? null} onAnswer={answer} /></div>
     {!shown && <ul className="faces" aria-label={t('Who has answered')}>{s.players.map(p => <li key={p.id} className={(p.answered || (p.id === me.id && mine) ? 'in' : '') + (p.gone ? ' gone' : '')}><Face a={p.avatar} size={34} /></li>)}</ul>}

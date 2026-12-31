@@ -1,0 +1,5 @@
+/* The outlined objects of look A. */
+.obj * { stroke: var(--ink); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round }
+.obj .hollow .a, .obj .hollow .b, .obj .hollow .c { fill: rgba(255, 255, 255, .3) } .obj .solid .a { fill: #fff } .obj .solid .b { fill: var(--ob, #FFC83D) } .obj .solid .c { fill: var(--oc, #2546C8) }
+.dark .obj * { stroke: var(--ink) }
+.cabinet .dark .hollow .a, .cabinet .dark .hollow .b, .cabinet .dark .hollow .c, .category.dark .hollow .a, .category.dark .hollow .b { fill: rgba(255, 255, 255, .16) } .cabinet .dark .hollow *, .category.dark .cathead .hollow * { stroke: #fff } .cabinet .dark .solid *, .category.dark .cathead .solid *, .quiz.dark .qcat .obj * { stroke: #0A1838 }

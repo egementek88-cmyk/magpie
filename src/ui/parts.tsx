@@ -3,8 +3,9 @@ import type { Avatar } from '../lib/types'
 import { back } from '../app'
 import { Icon, Obj } from './Objects'
 import { t } from '../lib/i18n'
+import { faceColor } from '#look/colors'
 
-export const Face = ({ a, size = 44 }: { a: Avatar; size?: number }) => <span className="face" style={{ width: size, height: size, background: a.color }}><Obj id={a.icon} /></span>
+export const Face = ({ a, size = 44 }: { a: Avatar; size?: number }) => <span className="face" style={{ width: size, height: size, background: faceColor(a) }}><Obj id={a.icon} /></span>
 export const Bar = ({ title, right, onBack = back, close }: { title?: string; right?: ReactNode; onBack?: () => void; close?: boolean }) => <header className="bar"><button className="ico" onClick={onBack} aria-label={close ? t('Close') : t('Back')}><Icon n={close ? 'close' : 'back'} /></button><b>{title}</b><span>{right}</span></header>
 export function useLoad<T>(f: () => Promise<T>, deps: unknown[] = []): { data: T | null; error: unknown; reload: () => void } {
   const [s, set] = useState<{ data: T | null; error: unknown }>({ data: null, error: null }), [n, bump] = useState(0)

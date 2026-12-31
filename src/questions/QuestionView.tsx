@@ -9,6 +9,7 @@ import { WorldMap } from '../ui/WorldMap'
 import { Icon, Obj } from '../ui/Objects'
 import countries from '../data/countries.json'
 import { distanceKm } from '../lib/score'
+import { PAIRS } from '#look/colors'
 
 export const countryName = (cc: string) => (countries as Record<string, string>)[cc] ?? t('a disputed or dependent territory')
 
@@ -76,7 +77,7 @@ function Order({ q, shown, answered, response, onAnswer }: BP) {
     <div className="tray one">{items.map(x => { const i = sel.indexOf(x); return <button key={x} disabled={locked} className={'cell num' + (i >= 0 ? ' on' : '')} onClick={() => { fx('tap'); setSel(i >= 0 ? sel.filter(y => y !== x) : [...sel, x]) }}><b>{i >= 0 ? i + 1 : ''}</b><span>{x}</span></button> })}</div>
     {!locked && <Check on={done} go={() => onAnswer(sel)} />}</>
 }
-const PC = ['#FFC83D', '#8DB4FF', '#F7A8C4', '#86CC5E']
+const PC = PAIRS
 function Pairs({ q, shown, answered, response, onAnswer }: BP) {
   const L = q.a.map((x: string[]) => x[0]) as string[], R = useMemo(() => shuffle(q.a.map((x: string[]) => x[1]) as string[]), [q.id]), [m, setM] = useState<Record<string, string>>({}), [cur, setCur] = useState<string | null>(L[0]), locked = answered || shown
   const choose = (r: string) => { if (!cur) { const l = L.find(l => m[l] === r); if (l) { const n = { ...m }; delete n[l]; setM(n); setCur(l) } return } fx('tap'); const n = { ...m }; for (const l in n) if (n[l] === r) delete n[l]; n[cur] = r; setM(n); setCur(L.find(l => !n[l]) ?? null) }

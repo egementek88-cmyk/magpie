@@ -2,6 +2,10 @@
 
 Trivia for a group of friends, made for iPhone as a Home Screen web app. 23 categories, 12 kinds of question, a daily ten, spaced review, a leaderboard and live lobbies.
 
+## Two looks
+
+The game has two looks that share every question, rule and screen: **the tray** (`src/looks/tray`) and **the illustrated world** (`src/looks/world`). `npm run build` and `npm run preview` make the first; `VITE_LOOK=world npm run build` and `npm run preview:b` make the second. To keep only one, delete the other folder; to keep the world, also point the two `#look` lines in `package.json` at it.
+
 ## Run it
 
     npm install

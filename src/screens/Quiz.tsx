@@ -10,6 +10,8 @@ import { answerText, pinDistance, QuestionView } from '../questions/QuestionView
 import { Bar, Dialog } from '../ui/parts'
 import { Icon, Obj } from '../ui/Objects'
 import { preload } from '../ui/Visual'
+import { Backdrop, Cheer } from '#look'
+import { screen } from '#look/colors'
 
 export function verdict(q: Question, s: number, r: any) {
   if (r === null || r === undefined) return t('Out of time')
@@ -29,7 +31,7 @@ export function Explain({ q, brief, children }: { q: Question; brief?: boolean; 
 export function Feedback({ q, s, r, pts, brief, children }: { q: Question; s: number; r: any; pts?: string; brief?: boolean; children?: React.ReactNode }) {
   const [rep, setRep] = useState(false), [note, setNote] = useState(''), ans = answerText(q), ok = isRight(q, s)
   const send = async (n: string) => { try { await api.report(q.id, n); toast(t('Thanks. The report was sent.')); setRep(false) } catch (e) { toast(explain(e)) } }
-  return <section className={'feedback ' + (ok ? 'ok' : 'no')} aria-live="polite"><header><b>{verdict(q, s, r)}</b>{pts && <span>{pts}</span>}</header>
+  return <section className={'feedback ' + (ok ? 'ok' : 'no')} aria-live="polite"><header><b>{verdict(q, s, r)}</b>{pts && <span>{pts}</span>}<Cheer ok={ok} /></header>
     <div className="fbody">{ans && !['ord', 'pair', 'sort'].includes(q.t) && (!ok || q.t === 'pin' || q.t === 'sl') && <p className="ans">{ans}</p>}
       <Explain q={q} brief={brief}>{q.byName && <span>{t('Added by {n}', { n: q.byName })}</span>}{q.id !== 'draft' && <button onClick={() => setRep(true)}>{t('Report a mistake')}</button>}</Explain></div>
     {children}
@@ -64,8 +66,8 @@ export function Quiz({ v }: { v: V }) {
   useEffect(() => { if (shown) requestAnimationFrame(() => fbRef.current?.querySelector<HTMLButtonElement>('.btn.next')?.focus({ preventScroll: true })) }, [shown])
   if (!q) return null
   if (end) return <Results v={v} marks={marks} />
-  const c = v.mode === 'practice' && v.color !== '#4CC2AC' ? { color: v.color, dark: cat(q.c).dark && cat(q.c).color === v.color } : cat(q.c)
-  return <main className={'quiz' + (c.dark ? ' dark' : '')} style={{ background: c.color }}>
+  const c = cat(q.c)
+  return <main className={'quiz' + (c.dark ? ' dark' : '')} style={{ background: screen(c) }}><Backdrop id={q.c} />
     <header className="qbar"><button className="ico" aria-label={t('Leave this round')} onClick={() => marks.length || v.mode === 'daily' ? setQuit(true) : back()}><Icon n="close" /></button><div className="prog" role="progressbar" aria-valuemin={0} aria-valuemax={qs.length} aria-valuenow={i + 1}>{qs.map((_, j) => <i key={j} className={marks[j] ? marks[j].right ? 'ok' : 'no' : j === i ? 'cur' : ''} />)}</div><span className="qcat" title={t(cat(q.c).name)}><Obj id={q.c} /></span></header>
     <div className="qscroll">{ready ? <QuestionView key={q.id} q={q} shown={shown} answered={shown} response={r} onAnswer={answer} /> : <p className="loading">{t('Loading the picture')}</p>}</div>
     {shown && cur && <div ref={fbRef}><Feedback q={q} s={cur.s} r={r} pts={cur.pts ? plural(cur.pts, '+{n} point', '+{n} points') : undefined}><button className="btn next" onClick={next}>{i + 1 < qs.length ? t('Next') : t('See results')}</button></Feedback></div>}

@@ -1,12 +1,10 @@
 import { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource/caprasimo/latin-400.css'
-import '@fontsource/caprasimo/latin-ext-400.css'
-import '@fontsource-variable/atkinson-hyperlegible-next/index.css'
-import './styles.css'
 import { api, app, go, start, tab, type View } from './app'
 import { t } from './lib/i18n'
 import { Bird, Icon } from './ui/Objects'
+import '#look'
+import { THEME } from '#look/colors'
 import { preload } from './ui/Visual'
 import { allQ, pickRound, setPhotos } from './lib/pool'
 import { Auth } from './screens/Auth'
@@ -36,6 +34,7 @@ function App() {
   </div>
 }
 if (import.meta.env.MODE === 'test') (window as any).magpie = { app, go, allQ, api, pickRound }
+document.querySelector('meta[name=theme-color]')?.setAttribute('content', THEME)
 void start()
 // Find out once whether Wikimedia photos can load here.
 void preload('photo:Taj_Mahal_(Edited).jpeg').then(ok => setPhotos(ok))

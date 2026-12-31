@@ -4,11 +4,12 @@ import { t } from '../lib/i18n'
 import { setSound, soundOn, fx } from '../lib/sound'
 import { Dialog, Face, useLoad } from '../ui/parts'
 import { AvatarPicker } from './Auth'
+import { faceColor } from '#look/colors'
 
 export function You() {
   const me = app.use(s => s.me)!, invite = app.use(s => s.invite), b = useLoad(() => api.leaderboard()), r = b.data?.find(x => x.id === me.id), [edit, setEdit] = useState(false), [name, setName] = useState(me.name), [av, setAv] = useState(me.avatar), [snd, setSnd] = useState(soundOn), [out, setOut] = useState(false)
   const save = async () => { if (name.trim().length < 2) return toast(t('Use at least 2 characters for your name.')); try { await api.updateProfile(name.trim(), av); app.set({ me: { ...me, name: name.trim(), avatar: av } }); setEdit(false) } catch (e) { toast(explain(e)) } }
-  return <main className="you"><div className="phead" style={{ background: me.avatar.color }}><Face a={me.avatar} size={92} /><h1>{me.name}</h1><button className="btn small" onClick={() => setEdit(true)}>{t('Edit profile')}</button></div>
+  return <main className="you"><div className="phead" style={{ background: faceColor(me.avatar) }}><Face a={me.avatar} size={92} /><h1>{me.name}</h1><button className="btn small" onClick={() => setEdit(true)}>{t('Edit profile')}</button></div>
     <dl className="stats"><div><dt>{t('Rating')}</dt><dd>{r?.rating ?? 0}</dd></div><div><dt>{t('This week')}</dt><dd>{r?.week ?? 0}</dd></div><div><dt>{t('Known')}</dt><dd>{r?.mastered ?? 0}</dd></div><div><dt>{t('Streak')}</dt><dd>{r?.streak ?? 0}</dd></div></dl>
     <ul className="settings"><li><button onClick={() => go({ n: 'person', id: me.id })}><span>{t('See your profile as friends do')}</span></button></li>
       <li><button role="switch" aria-checked={snd} onClick={() => { setSound(!snd); setSnd(!snd); if (!snd) fx('right') }}><span>{t('Sound effects')}</span><i className="switch" /></button></li>
