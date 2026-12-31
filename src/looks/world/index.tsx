@@ -22,8 +22,8 @@ const ZONES: { id: keyof typeof H; name: string; Land: React.ComponentType; bird
   { id: 'space', name: 'Space', Land: SpaceLand, bird: ['space', 47, 300], at: [['space', 24, 100, 128], ['tech', 76, 200, 122], ['maths', 24, 370, 118]] },
   { id: 'sky', name: 'Sky', Land: SkyLand, bird: ['bare', 82, 268], at: [['current', 70, 92, 136], ['philosophy', 25, 226, 116], ['music', 70, 380, 122]] },
   { id: 'land', name: 'Land', Land: LandLand, bird: ['bare', 50, 560], at: [['geography', 24, 200, 118], ['religion', 75, 292, 124], ['nature', 22, 452, 128], ['sports', 78, 500, 116]] },
-  { id: 'city', name: 'City', Land: CityLand, bird: ['bare', 51, 800], at: [['art', 24, 128, 118], ['politics', 76, 134, 112], ['economics', 24, 336, 118], ['film', 76, 340, 118], ['games', 24, 548, 114], ['food', 76, 540, 114], ['english', 25, 744, 116], ['everyday', 77, 744, 104]] },
-  { id: 'sea', name: 'Sea', Land: SeaLand, bird: ['dive', 56, 262], at: [['turkish', 74, 96, 120], ['language', 27, 160, 144]] },
+  { id: 'city', name: 'City', Land: CityLand, bird: ['bare', 74, 800], at: [['art', 24, 128, 118], ['politics', 76, 134, 112], ['economics', 24, 336, 118], ['film', 76, 340, 118], ['games', 24, 548, 114], ['food', 76, 540, 114], ['english', 26, 744, 120]] },
+  { id: 'sea', name: 'Sea', Land: SeaLand, bird: ['dive', 56, 262], at: [['everyday', 74, 96, 108], ['language', 27, 160, 144]] },
   { id: 'below', name: 'Below', Land: BelowLand, bird: ['mine', 60, 330], at: [['history', 76, 116, 112], ['science', 26, 280, 114], ['body', 50, 640, 150]] },
 ]
 export function HomeView(p: HomeProps) {

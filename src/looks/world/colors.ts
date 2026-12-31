@@ -5,7 +5,7 @@ export const SKY: Record<string, [string, string, string, string]> = {
   geography: ['#123A7A', '#1F7FC0', '#6FE0C0', '#2E9BD6'], history: ['#4A1A4E', '#A63A5A', '#FFA45C', '#D0603F'], science: ['#10245E', '#1D6FB8', '#4FE3D0', '#1FA6B8'],
   space: ['#0A0428', '#2A1470', '#8A3CC8', '#5A34C8'], nature: ['#0B4A4A', '#179068', '#B8E86A', '#23A36B'], body: ['#4A0F3E', '#B8285E', '#FF8A7A', '#E0476E'],
   tech: ['#1B1464', '#4B3FD0', '#5FC8FF', '#5B57E8'], maths: ['#2A1060', '#7A2EC0', '#FFB45C', '#9A45DC'], art: ['#5A1440', '#D0405A', '#FFC06A', '#EE6A4A'],
-  language: ['#12386E', '#2C7CB8', '#FFD9A0', '#3B8ED0'], english: ['#0F2C6E', '#2F5FD8', '#A8D4FF', '#3D6FE8'], turkish: ['#4E0F34', '#C02846', '#FFA070', '#D23A4E'],
+  language: ['#12386E', '#2C7CB8', '#FFD9A0', '#3B8ED0'], english: ['#0F2C6E', '#2F5FD8', '#A8D4FF', '#3D6FE8'],
   philosophy: ['#2C1260', '#7E3CB8', '#FF9CC8', '#A45BD8'], religion: ['#123060', '#3C78C8', '#FFE0A0', '#D99A2E'], politics: ['#3A1250', '#B03C88', '#FFB0A8', '#C8509A'],
   economics: ['#0B4048', '#14886E', '#FFE07A', '#1E9E74'], film: ['#30104E', '#8E2468', '#FF7A5C', '#C8385E'], music: ['#1E0F5A', '#6A2CC4', '#FF7AC0', '#7C3FE0'],
   sports: ['#0E3F5E', '#1E8AA0', '#FFCF5C', '#F08A2C'], games: ['#1A1B6E', '#2F78D8', '#7CF0E0', '#2F86E0'], food: ['#521828', '#D85A30', '#FFD070', '#F07A32'],

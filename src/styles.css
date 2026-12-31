@@ -48,7 +48,7 @@ main { padding: calc(var(--top) + 14px) 16px calc(var(--bot) + 96px) }
 .cabinet span { font-size: 13.500px; line-height: 1.15; font-weight: 650; min-height: 2.3em; display: grid; place-items: center } .cabinet b { position: absolute; top: 6px; right: 8px; font-size: 13px; font-weight: 700 } .cabinet .dark { color: #fff }  .cabinet .dark .obj .hollow *, .cathead .obj .hollow * { }
 
 
-.cabinet .surprise { background: var(--sun) } .cabinet .surprise svg { flex: 1; width: 66%; min-height: 0; margin-bottom: 4px } .cabinet button.surprise:active svg { transform: translateY(-3px) rotate(-4deg) } .cabinet div.surprise { justify-content: center } .cabinet div.surprise svg { flex: none }
+.cabinet .surprise { background: var(--sun) } .cabinet .surprise:last-child:nth-child(3n + 2) { grid-column: span 2; aspect-ratio: auto } .cabinet .surprise:last-child:nth-child(3n + 2) svg { width: 34% } .cabinet .surprise svg { flex: 1; width: 66%; min-height: 0; margin-bottom: 4px } .cabinet button.surprise:active svg { transform: translateY(-3px) rotate(-4deg) } .cabinet div.surprise { justify-content: center } .cabinet div.surprise svg { flex: none }
 
 /* category */
 .bar { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; text-align: center; margin: -4px -6px 6px } .category { min-height: 100dvh; padding-bottom: 0 } .category.dark > .bar, .category.dark .cathead { color: #fff }

@@ -15,7 +15,7 @@ function add(q) {
 }
 // Explanations are written as "short ++ longer". The longer part sits behind "Look into it".
 const split = q => { const i = q.ex.indexOf(' ++ '); return i < 0 ? q : { ...q, ex: q.ex.slice(0, i).trim(), m: q.ex.slice(i + 4).trim() } };
-const CHECKS = 'cia nasa oscars worldcup wordnet trwordnet elements naturalearth flags'.split(' ');
+const CHECKS = 'cia nasa oscars worldcup wordnet elements naturalearth flags'.split(' ');
 const wiki = t => /^https?:/.test(t) ? t : 'w:' + t;
 
 /* ---------- hand-written packs ---------- */
@@ -170,12 +170,14 @@ for (const l of fs.readFileSync(root + 'content/photos.psv', 'utf8').split('\n')
   const known = new Set(fs.readFileSync(root + 'content/reference/accepted.txt', 'utf8').split('\n').filter(Boolean)); for (const b of seenBad) if (![...known].some(x => b.startsWith(x.split(' # ')[0]))) errors.push('differs from reference data: ' + b) }
 
 /* ---------- balance: every category gets about the same number, the rest waits in reserve ---------- */
-const TARGET = 85, CAP = { currency: 6, constellation: 12, element: 10 }, GEO = { flag: 3, flagpick: 1, capital: 3, pincap: 2, tapmap: 3, hl: 1, shape: 2, border: 2, area: 1, group: 5, route: 2, photo: 12 };
+const TARGET = 145, CAP = { photo: 20, currency: 6, constellation: 12, element: 10 }, GEO = { flag: 3, flagpick: 1, capital: 3, pincap: 2, tapmap: 3, hl: 1, shape: 2, border: 2, area: 1, group: 5, route: 4, photo: 10 };
 const written = new Set(Object.values(details)), own1 = q => q.g === 'photo' || written.has(q.m) ? 0 : 1; // questions with a hand-written detail come first
 const reserve = []; { const byCat = {}; for (const q of out) (byCat[q.c] ??= []).push(q); const keep = new Set();
-  for (const [c, qs] of Object.entries(byCat)) { const own = qs.filter(q => !q.g); own.forEach(q => keep.add(q)); let room = TARGET - own.length;
+  for (const [c, qs] of Object.entries(byCat)) { const own = qs.filter(q => !q.g); own.forEach(q => keep.add(q)); let room = TARGET + (c === 'geography' ? 12 : 0) - own.length; if (c !== 'geography') room = Math.max(room, 20); // pictures, routes and maps always get at least 20 places
+    
     const gen = qs.filter(q => q.g && q.m).sort((a, b) => own1(a) - own1(b) || a.d - b.d || (a.id < b.id ? -1 : 1)); const used = {};
-    for (const q of gen) { if (room <= 0) break; const name = q.g === 'photo' ? '' : q.o?.[0] ?? q.a; if (c === 'geography' && ((used[q.g] ?? 0) >= (GEO[q.g] ?? 0) * TARGET / 60 || used['=' + name])) continue; if ((used[q.g] ?? 0) >= (CAP[q.g] ?? 99)) continue; keep.add(q); used[q.g] = (used[q.g] ?? 0) + 1; if (name) used['=' + name] = 1; room-- } }
+    if (c === 'geography') { const n = {}, turn = new Map(gen.map(q => [q, (n[q.g] = (n[q.g] ?? 0) + 1) / (GEO[q.g] ?? 1)])); gen.sort((a, b) => turn.get(a) - turn.get(b)) } // every kind of map question gets its share
+    for (const q of gen) { if (room <= 0) break; const name = q.g === 'photo' ? '' : q.o?.[0] ?? q.a; if (c === 'geography' && ((used[q.g] ?? 0) >= (GEO[q.g] ?? 0) * TARGET / 60 || used['=' + name])) continue; if (c !== 'geography' && (used[q.g] ?? 0) >= (CAP[q.g] ?? 99)) continue; keep.add(q); used[q.g] = (used[q.g] ?? 0) + 1; if (name) used['=' + name] = 1; room-- } }
   for (let i = out.length - 1; i >= 0; i--) if (!keep.has(out[i])) reserve.push(...out.splice(i, 1)) }
 
 /* ---------- map + flags ---------- */
