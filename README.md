@@ -39,7 +39,7 @@ The text after ` ++ ` appears when a player taps **Look into it**, and every que
 
 Run `npm run content` after editing. Flags, capitals, borders, maps and constellations are generated from open data in `tools/build-content.mjs`. Friends can also add questions inside the app; the admin approves them.
 
-Every category is held to about 60 questions. Extra flags, capitals, borders and pictures wait in reserve: raise `TARGET` in the builder to release them. The build stops if capitals, borders, areas, currencies or elements disagree with the data in `content/reference`; accepted differences are listed in `accepted.txt`.
+Every category holds about 80 to 90 questions (current affairs about 40). Extra flags, capitals, borders and pictures wait in reserve: raise `TARGET` in the builder to release them. The build stops if capitals, borders, areas, currencies or elements disagree with the data in `content/reference`; accepted differences are listed in `accepted.txt`.
 
 Changing the wording of a prompt or answer gives the question a new id, so players meet it as new. Fixing an explanation does not.
 

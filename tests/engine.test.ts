@@ -17,5 +17,5 @@ for (const q of pool) {
   per[q.c] = (per[q.c] ?? 0) + 1; assert.ok(q.m?.length >= 60, 'no longer explanation: ' + q.q); assert.ok(!/ \+\+ /.test(q.ex + q.m), q.q)
   const refs = refsOf(q); assert.ok(refs.some(r => !/wiki/i.test(r.url + r.name) || r.name === 'Turkish WordNet'), 'only Wikipedia: ' + q.q); refs.some(r => r.kind === 'checked') ? tally.checked++ : tally.other++
 }
-assert.deepEqual(Object.keys(per).sort(), CATS.map(c => c.id).sort()); for (const [c, n] of Object.entries(per)) assert.ok(c === 'current' ? n >= 25 : n >= 58 && n <= 62, `${c} has ${n}`)
+assert.deepEqual(Object.keys(per).sort(), CATS.map(c => c.id).sort()); for (const [c, n] of Object.entries(per)) assert.ok(c === 'current' ? n >= 25 : n >= 75 && n <= 92, `${c} has ${n}`)
 console.log(`pool: ${Object.keys(per).length} categories of ${Math.min(...Object.entries(per).filter(x => x[0] !== 'current').map(x => x[1]))} to ${Math.max(...Object.values(per))} questions (current affairs ${per.current}); ${tally.checked} compared with an independent source, ${tally.other} with a reference to look them up`)
