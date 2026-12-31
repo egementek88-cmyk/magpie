@@ -21,7 +21,7 @@ Without Supabase keys the app runs on one device, with bots instead of online lo
 2. In **Authentication > Sign In / Providers > Email**, turn off **Confirm email**. The free plan can send only a few emails an hour, so confirmations would block friends.
 3. In this repository, open **Settings > Secrets and variables > Actions > Variables** and add `SUPABASE_URL` and `SUPABASE_ANON_KEY` (project settings, API). The anon key is meant to be public; the database rules protect the data.
 4. Optional nightly backup: add the service role key as the *secret* `SUPABASE_SERVICE_KEY`. Never put it in a variable or in the code.
-5. In **Settings > Pages**, choose **GitHub Actions** as the source. Then run the **Launch** workflow under **Actions**. On a free GitHub account, Pages needs a public repository.
+5. In **Settings > Pages**, choose **GitHub Actions** as the source. Then run the **Launch** workflow under **Actions** and pick a look. On a free GitHub account, Pages needs a public repository.
 6. In Supabase, set **Authentication > URL Configuration > Site URL** to the address of your page, so password reset links work.
 7. Open the page and create **your own account first**: the first player becomes the admin, and that device copies the question pool into the database. The invite code for friends is on your **You** tab.
 

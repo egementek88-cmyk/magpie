@@ -1,12 +1,18 @@
 name: Launch
 # Runs only when someone presses "Run workflow" on GitHub. Nothing goes live by itself.
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { look: { description: 'Which look: world (illustrated) or tray (cabinet)', type: choice, options: [world, tray], default: world } } } }
 permissions: { contents: read, pages: write, id-token: write }
 jobs:
   launch:
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: "${{ steps.page.outputs.page_url }}" }
     steps:
+      - name: Check that the Supabase address and key are set
+        env: { URL: "${{ vars.SUPABASE_URL }}", KEY: "${{ vars.SUPABASE_ANON_KEY }}" }
+        run: |
+          case "$URL" in https://*.supabase.co) ;; *) echo "::error::Add the variable SUPABASE_URL, for example https://abcd.supabase.co"; exit 1;; esac
+          [ -n "$KEY" ] || { echo "::error::Add the variable SUPABASE_ANON_KEY"; exit 1; }
+          case "$KEY" in sb_secret_*) echo "::error::That is the secret key. Use the anon or publishable key, and replace the secret one in Supabase"; exit 1;; esac
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
@@ -16,7 +22,7 @@ jobs:
       - run: node tools/fetch-photos.mjs
       - run: npm test
       - run: npm run build
-        env: { VITE_SUPABASE_URL: "${{ vars.SUPABASE_URL }}", VITE_SUPABASE_ANON_KEY: "${{ vars.SUPABASE_ANON_KEY }}" }
+        env: { VITE_SUPABASE_URL: "${{ vars.SUPABASE_URL }}", VITE_SUPABASE_ANON_KEY: "${{ vars.SUPABASE_ANON_KEY }}", VITE_LOOK: "${{ inputs.look }}" }
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
       - id: page
